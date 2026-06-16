@@ -1,0 +1,9 @@
+N=21 published: best=26 med=26 MF=8.48 theta=-1.235e-03 O1terms=2660
+N=21 corrected: best=26 med=26 MF=8.48 theta=-1.221e-03 O1terms=2660
+N=23 published: best=47 med=47 MF=5.63 theta=-1.132e-03 O1terms=3542
+N=23 corrected: best=47 med=47 MF=5.63 theta=-1.122e-03 O1terms=3542
+N=25 published: best=36 med=44 MF=7.10 theta=-1.047e-03 O1terms=4600
+N=25 corrected: best=36 med=44 MF=7.10 theta=-1.039e-03 O1terms=4600
+N=27 published: best=37 med=65 MF=5.61 theta=-9.743e-04 O1terms=5850
+N=27 corrected: best=37 med=65 MF=5.61 theta=-9.677e-04 O1terms=5850
+END

@@ -1,0 +1,17 @@
+n=14: diag.min=19 LABS_opt=19 match=True Theta_tot=-1.8134e-03
+   T=  0.0: best=19 med=19 MF=5.16  (4.8s)
+   T=  0.5: best=19 med=19 MF=5.16  (4.8s)
+   T=  1.0: best=19 med=19 MF=5.16  (4.7s)
+   T=  2.0: best=19 med=19 MF=5.16  (4.5s)
+   T=  4.0: best=19 med=27 MF=3.63  (4.4s)
+   T=  8.0: best=27 med=27 MF=3.63  (4.3s)
+   T= 16.0: best=19 med=19 MF=5.16  (4.3s)
+n=16: diag.min=24 LABS_opt=24 match=True Theta_tot=-1.5854e-03
+   T=  0.0: best=24 med=24 MF=5.33  (22.5s)
+   T=  0.5: best=24 med=24 MF=5.33  (23.3s)
+   T=  1.0: best=24 med=24 MF=5.33  (23.3s)
+   T=  2.0: best=24 med=24 MF=5.33  (22.5s)
+   T=  4.0: best=24 med=24 MF=5.33  (22.4s)
+   T=  8.0: best=24 med=24 MF=5.33  (22.4s)
+   T= 16.0: best=24 med=24 MF=5.33  (22.4s)
+END

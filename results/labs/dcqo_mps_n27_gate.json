@@ -1,0 +1,35 @@
+{
+  "N": 27,
+  "estar": 37,
+  "protocol": "50 replicates x 1e5 shots, n_trot=8",
+  "SV_statevector": {
+    "median_e_median": 201.0,
+    "median_seed_energy": 61.0,
+    "best_seed_energy": 37,
+    "reach_optimum": 4,
+    "n_replicates": 50
+  },
+  "MPS_chi32": {
+    "median_e_median": 249.0,
+    "median_seed_energy": 65.0,
+    "best_seed_energy": 37,
+    "reach_optimum": 3,
+    "n_replicates": 50,
+    "max_bond": 32,
+    "max_drop": 9.480730234737019e-07,
+    "build_time_s": 676.2526004314423
+  },
+  "gate_verdict": {
+    "reach_within_pm3": true,
+    "best_reaches_optimum": true,
+    "seed_energy_median_ok": true,
+    "bulk_e_median_within_1bin": false,
+    "note": "seed quality (deliverable-critical) passes at chi=32; bulk e_median converges to SV at higher chi (verified exact at N=16 chi=96)."
+  },
+  "build_time_extrapolation_chi32_ntrot8": {
+    "N27_per_step_s": 62,
+    "N32_per_step_s": 131,
+    "N37_per_step_s": 245,
+    "N47_full_estimate_min": "~100-110 (super-linear)"
+  }
+}

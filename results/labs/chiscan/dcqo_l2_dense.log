@@ -1,0 +1,9 @@
+n=10 gs(E*)=13  alpha@0.5: l2=(-1.2154e-03,1.3090e-07) l1ref=-4.3604e-04
+   l=1: <E>=29.976  GSoverlap=1.003e-01  seed_med=13 seed_best=13
+   l=2: <E>=31.475  GSoverlap=1.326e-01  seed_med=13 seed_best=13
+   => l2-l1: d<E>=+1.499 (neg=better)  GS ratio=1.32x
+n=12 gs(E*)=10  alpha@0.5: l2=(-5.9370e-04,2.8999e-08) l1ref=-2.8824e-04
+   l=1: <E>=44.009  GSoverlap=1.640e-02  seed_med=10 seed_best=10
+   l=2: <E>=42.571  GSoverlap=2.181e-02  seed_med=10 seed_best=10
+   => l2-l1: d<E>=-1.438 (neg=better)  GS ratio=1.33x
+END

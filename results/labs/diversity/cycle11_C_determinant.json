@@ -1,0 +1,356 @@
+{
+  "meta": {
+    "cycle": 11,
+    "purpose": "C-determinant: predict prefactor C from a single measurable landscape descriptor",
+    "date": "2026-06-15",
+    "C_source": "committed (cycle5 LABS / cycle9 MaxCut / PDCA SK); not recomputed",
+    "M_instances": 16,
+    "K": 100,
+    "budget_B": 3000000,
+    "n_rugged_samples": 400,
+    "wall_s": 2.0031652450561523
+  },
+  "sanity": {
+    "LABS_deg_n8": 7.0,
+    "LABS_deg_full": 30.0,
+    "LABS_deg_max_possible": 30,
+    "SK_deg": 35.0,
+    "SK_expected_Nminus1": 35,
+    "NPP_deg": 31.0,
+    "NPP_expected_Nminus1": 31,
+    "MaxCut_deg": {
+      "d3": {
+        "mean_deg": 3.0,
+        "min": 3,
+        "max": 3,
+        "expected": 3
+      },
+      "d4": {
+        "mean_deg": 4.0,
+        "min": 4,
+        "max": 4,
+        "expected": 4
+      },
+      "d6": {
+        "mean_deg": 6.0,
+        "min": 6,
+        "max": 6,
+        "expected": 6
+      },
+      "d10": {
+        "mean_deg": 10.0,
+        "min": 10,
+        "max": 10,
+        "expected": 10
+      },
+      "d20": {
+        "mean_deg": 20.0,
+        "min": 20,
+        "max": 20,
+        "expected": 20
+      }
+    }
+  },
+  "configs": {
+    "LABS": {
+      "N": 31,
+      "C": 0.587,
+      "eff_degree": 30.0,
+      "eff_degree_norm": 0.967741935483871,
+      "B": 20.875,
+      "B_over_K": 0.20875,
+      "B_samples": [
+        20,
+        22,
+        21,
+        23,
+        22,
+        22,
+        20,
+        20,
+        21,
+        21,
+        21,
+        22,
+        21,
+        19,
+        19,
+        20
+      ],
+      "ruggedness": 0.49451612903225806
+    },
+    "SK": {
+      "N": 36,
+      "C": 2.2,
+      "eff_degree": 35.0,
+      "eff_degree_norm": 0.9722222222222222,
+      "B": 44.125,
+      "B_over_K": 0.44125,
+      "B_samples": [
+        40,
+        30,
+        40,
+        35,
+        43,
+        30,
+        66,
+        41,
+        48,
+        40,
+        33,
+        73,
+        44,
+        32,
+        46,
+        65
+      ],
+      "ruggedness": 0.5033333333333333
+    },
+    "NPP": {
+      "N": 32,
+      "C": null,
+      "eff_degree": 31.0,
+      "eff_degree_norm": 0.96875,
+      "B": 99.125,
+      "B_over_K": 0.99125,
+      "B_samples": [
+        98,
+        100,
+        99,
+        98,
+        99,
+        100,
+        98,
+        100,
+        99,
+        99,
+        99,
+        99,
+        100,
+        100,
+        100,
+        98
+      ],
+      "ruggedness": 0.504765625,
+      "note": "C unstable/class-dependent; omitted from fit"
+    },
+    "MaxCut_d3": {
+      "N": 80,
+      "d": 3,
+      "C": 0.135,
+      "eff_degree": 3.0,
+      "eff_degree_norm": 0.0375,
+      "B": 11.0625,
+      "B_over_K": 0.110625,
+      "B_samples": [
+        11,
+        12,
+        14,
+        10,
+        10,
+        11,
+        12,
+        12,
+        11,
+        11,
+        11,
+        12,
+        11,
+        10,
+        10,
+        9
+      ],
+      "ruggedness": 0.5024375
+    },
+    "MaxCut_d4": {
+      "N": 80,
+      "d": 4,
+      "C": 0.08,
+      "eff_degree": 4.0,
+      "eff_degree_norm": 0.05,
+      "B": 6.4375,
+      "B_over_K": 0.064375,
+      "B_samples": [
+        7,
+        7,
+        6,
+        7,
+        5,
+        7,
+        6,
+        6,
+        6,
+        5,
+        9,
+        7,
+        7,
+        4,
+        6,
+        8
+      ],
+      "ruggedness": 0.318125
+    },
+    "MaxCut_d6": {
+      "N": 80,
+      "d": 6,
+      "C": 0.162,
+      "eff_degree": 6.0,
+      "eff_degree_norm": 0.075,
+      "B": 6.125,
+      "B_over_K": 0.06125,
+      "B_samples": [
+        4,
+        7,
+        5,
+        5,
+        7,
+        6,
+        9,
+        5,
+        7,
+        5,
+        7,
+        8,
+        7,
+        5,
+        7,
+        4
+      ],
+      "ruggedness": 0.34856250000000005
+    },
+    "MaxCut_d10": {
+      "N": 80,
+      "d": 10,
+      "C": 0.471,
+      "eff_degree": 10.0,
+      "eff_degree_norm": 0.125,
+      "B": 6.25,
+      "B_over_K": 0.0625,
+      "B_samples": [
+        6,
+        7,
+        4,
+        8,
+        6,
+        6,
+        7,
+        6,
+        7,
+        5,
+        7,
+        6,
+        6,
+        6,
+        6,
+        7
+      ],
+      "ruggedness": 0.37909374999999995
+    },
+    "MaxCut_d20": {
+      "N": 80,
+      "d": 20,
+      "C": 1.325,
+      "eff_degree": 20.0,
+      "eff_degree_norm": 0.25,
+      "B": 7.75,
+      "B_over_K": 0.0775,
+      "B_samples": [
+        8,
+        8,
+        8,
+        7,
+        9,
+        7,
+        10,
+        7,
+        8,
+        8,
+        6,
+        6,
+        7,
+        8,
+        10,
+        7
+      ],
+      "ruggedness": 0.4181875
+    }
+  },
+  "correlations": {
+    "eff_degree": {
+      "spearman_r": 0.9285714285714288,
+      "spearman_p": 0.002519472403794688,
+      "pearson_r": 0.8303293214934542,
+      "pearson_p": 0.020740015100034224,
+      "loglog": {
+        "loglog_pearson_r": 0.9154753265668159,
+        "loglog_pearson_p": 0.0038102927874108785,
+        "fit_exponent_b": 1.1483399035732669,
+        "fit_A": 0.025998777798016574
+      }
+    },
+    "eff_degree_norm": {
+      "spearman_r": 0.9285714285714288,
+      "spearman_p": 0.002519472403794688,
+      "pearson_r": 0.6779724952807376,
+      "pearson_p": 0.0941536709433751,
+      "loglog": {
+        "loglog_pearson_r": 0.8492104307820816,
+        "loglog_pearson_p": 0.015608692738608886,
+        "fit_exponent_b": 0.7808712913753673,
+        "fit_A": 1.5606330571064373
+      }
+    },
+    "B": {
+      "spearman_r": 0.5357142857142858,
+      "spearman_p": 0.21521745567801284,
+      "pearson_r": 0.8000761420349958,
+      "pearson_p": 0.03072152722099115,
+      "loglog": {
+        "loglog_pearson_r": 0.6258857877130934,
+        "loglog_pearson_p": 0.1327013025796994,
+        "fit_exponent_b": 1.0220120375230224,
+        "fit_A": 0.03376888805694385
+      }
+    },
+    "B_over_K": {
+      "spearman_r": 0.5357142857142858,
+      "spearman_p": 0.21521745567801284,
+      "pearson_r": 0.8000761420349959,
+      "pearson_p": 0.030721527220991054,
+      "loglog": {
+        "loglog_pearson_r": 0.6258857877130934,
+        "loglog_pearson_p": 0.1327013025796994,
+        "fit_exponent_b": 1.0220120375230222,
+        "fit_A": 3.737152630953401
+      }
+    },
+    "ruggedness": {
+      "spearman_r": 0.6071428571428572,
+      "spearman_p": 0.14823116148116158,
+      "pearson_r": 0.48978397610395774,
+      "pearson_p": 0.2645493277447404,
+      "loglog": {
+        "loglog_pearson_r": 0.5516769752208253,
+        "loglog_pearson_p": 0.1991972540089068,
+        "fit_exponent_b": 3.599778297222277,
+        "fit_A": 9.111219239161652
+      }
+    }
+  },
+  "best_descriptor": "eff_degree",
+  "labs_outlier_diagnostic": {
+    "maxcut_degree_fit": {
+      "exponent_b": 1.4068466634318215,
+      "A": 0.01728221611139513
+    },
+    "LABS_eff_degree": 30.0,
+    "LABS_C_actual": 0.587,
+    "LABS_C_predicted_from_maxcut_degree_law": 2.0686286740167654,
+    "LABS_residual_ratio_actual_over_pred": 0.2837628654059943,
+    "SK_eff_degree": 35.0,
+    "SK_C_actual": 2.2,
+    "SK_C_predicted_from_maxcut_degree_law": 2.5696052323093714,
+    "SK_residual_ratio_actual_over_pred": 0.8561626402133384
+  },
+  "verdict": "CORRELATED-NOT-UNIVERSAL: C tracks eff_degree (|spearman|=0.93) but LABS is an outlier (actual/pred = 0.28x off the degree-law) -> honest class-dependence, connectivity correlates but no single universal descriptor captures C."
+}
