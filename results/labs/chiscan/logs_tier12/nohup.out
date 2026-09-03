@@ -1,0 +1,6 @@
+[2026-07-02 08:36:14] === Tier 1-2 chi-ladder orchestrator start (TS=20260702_083614) ===
+[2026-07-02 08:36:14] work=/home/kazuryu/labs_tier12  py=/home/kazuryu/labs/.venv/bin/python  budget=200000000  repl=50 seed=50
+[2026-07-02 08:36:14] phase A chi64 build  PID=17281  -> /home/kazuryu/labs_tier12/logs_tier12/chi64_build_20260702_083614.log
+[2026-07-02 08:36:14] phase B chi16 inject PID=17286  -> /home/kazuryu/labs_tier12/logs_tier12/inject_chi16_20260702_083614.log
+[2026-07-02 08:36:14] phase C chi64 inject-waiter PID=17292 -> /home/kazuryu/labs_tier12/logs_tier12/inject_chi64_20260702_083614.log
+[2026-07-02 08:36:14] all phases launched. A=17281 B=17286 C=17292

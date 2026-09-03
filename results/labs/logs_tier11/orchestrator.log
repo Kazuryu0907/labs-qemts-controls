@@ -1,0 +1,14 @@
+[2026-07-02 08:11:39] === Tier1-1 orchestrator START (pid=616532) ===
+[2026-07-02 08:11:39] STAGE_A_NS=[28 29 30 31 32 33 34 35 36 37]  BENCH_B_NS=30,31,32,33,34,35,36,37  BENCH_C_NS=27,28,29
+[2026-07-02 08:11:39] chi=32 ntrot=8 shots=100000 repl=50 seed=50 budget=50000000
+[2026-07-02 08:11:39] --- STAGE A start (theta || MPS build, N=[28 29 30 31 32 33 34 35 36 37]) ---
+[2026-07-02 08:11:39] STAGE A producer pid=616547 consumer pid=616548 ; waiting ...
+[2026-07-02 14:00:57] --- STAGE A complete ---
+[2026-07-02 14:00:57] all required MPS seed files present (27..37)
+[2026-07-02 14:00:57] --- STAGE B start: bench QD N=30,31,32,33,34,35,36,37 ---
+[2026-07-02 14:10:19] --- STAGE B done rc=0 -> inject_mps_QD_n30-37.json ---
+[2026-07-02 14:10:19] --- STAGE C(i) start: bench EM N=30,31,32,33,34,35,36,37 ---
+[2026-07-02 14:19:56] --- STAGE C(i) done rc=0 -> inject_mps_EM_n30-37.json ---
+[2026-07-02 14:19:56] --- STAGE C(ii) start: bench QD N=27,28,29 (MPS seeds) ---
+[2026-07-02 14:20:21] --- STAGE C(ii) done rc=0 -> inject_mps_QD_n27-29.json ---
+[2026-07-02 14:20:21] === Tier1-1 orchestrator ALL DONE ===

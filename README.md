@@ -26,7 +26,14 @@ seeds.
 pip install numpy scipy numba
 pytest labs/                      # validation suite (spec-faithful)
 python labs/make_paper_figs.py    # regenerate paper figures
+python labs/analyze_jackknife.py  # CIs / P values as reported in the paper
 ```
+
+Quantities pooled over several sizes N (kappa fits, band geometric means, the
+pooled crossover ratio) are reported with a delete-one jackknife over N, because
+a bootstrap that resamples replicates only leaves out the 0.23 dex scatter of the
+per-N medians around the log-linear model. Single-N quantities keep the two-stage
+replicate bootstrap. `analyze_jackknife.py` reproduces every such number.
 
 ## Cite
 See `CITATION` / the paper. Code MIT, data CC-BY-4.0.

@@ -320,9 +320,29 @@ def run_cond(args):
             for s in range(S):
                 inj_per_run[r * S + s, :] = injected[r, :]
 
-        (reached, evals, steps_arr, best, totals, _d) = mn.run_many_inject(
-            n, es, run_seeds, inj_per_run, True,
-            100, 0.9, pmut, 2, 50, 10, args.budget)
+        # --- replicate チャンク実行 + 周期 progress(print のみの変更) ---
+        # run_seeds/inj_per_run は run ごとに独立なのでチャンク分割は bit-exact
+        # (run_many_inject は prange(m) で各 run を run_seeds[i] から初期化する)。
+        CH_REPL = 5  # 進捗行 = R/CH_REPL 本/条件/N
+        m_total = R * S
+        reached = np.zeros(m_total, dtype=np.bool_)
+        evals = np.zeros(m_total, dtype=np.int64)
+        steps_arr = np.zeros(m_total, dtype=np.int64)
+        best = np.zeros(m_total, dtype=np.int64)
+        totals = np.zeros(m_total, dtype=np.int64)
+        for r0 in range(0, R, CH_REPL):
+            r1 = min(r0 + CH_REPL, R)
+            lo, hi = r0 * S, r1 * S
+            (reached[lo:hi], evals[lo:hi], steps_arr[lo:hi],
+             best[lo:hi], totals[lo:hi], _d) = mn.run_many_inject(
+                n, es, run_seeds[lo:hi], inj_per_run[lo:hi], True,
+                100, 0.9, pmut, 2, 50, 10, args.budget)
+            _el = time.time() - t0
+            _eta = _el / hi * (m_total - hi)
+            print(f"  [progress N={n} {cond}] runs {hi}/{m_total} "
+                  f"({100.0 * hi / m_total:.0f}%)  reach so far "
+                  f"{100.0 * reached[:hi].mean():.1f}%  elapsed={_el:.0f}s  "
+                  f"ETA={_eta:.0f}s", flush=True)
 
         ev = evals.reshape(R, S)
         stp = steps_arr.reshape(R, S)

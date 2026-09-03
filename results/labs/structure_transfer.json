@@ -1,0 +1,420 @@
+{
+  "ns": [
+    18,
+    20
+  ],
+  "n_graphs": 3,
+  "n_seeds": 60,
+  "K": 4,
+  "inner": 2,
+  "budget": 600000,
+  "B": 1500,
+  "classes_params": {
+    "ER_maxcut": {
+      "kind": "natural",
+      "params": {
+        "p": 0.5
+      }
+    },
+    "BA_maxcut": {
+      "kind": "natural",
+      "params": {
+        "m": 2
+      }
+    },
+    "planted_maxcut": {
+      "kind": "planted",
+      "params": {
+        "p_in": 0.1,
+        "p_out": 0.6
+      }
+    }
+  },
+  "note": "\u8a08\u6e2c\u5668\u306f _bench_structure_boundary.py \u3068\u540c\u4e00\u30023 graph \u3092 per-graph z(energy) \u3067 pool\u3002 overlap \u306f\u5546\u5316 max(agree,n-agree)/n\u3002funnel(\u03bb) \u6ce8\u5165\u306a\u3057(\u69cb\u9020\u306f\u30b0\u30e9\u30d5\u56fa\u6709)\u3002",
+  "result": {
+    "ER_maxcut": {
+      "18": {
+        "b_energy": 0.2643,
+        "b_overlap": -1.4783,
+        "b_overlap_CI": [
+          -1.7312,
+          -1.1936
+        ],
+        "partial_r_overlap": -0.6836,
+        "sig": "SIG",
+        "reach_frac": 1.0,
+        "ovl_range": [
+          0.5,
+          1.0
+        ],
+        "per_graph": [
+          {
+            "graph": 0,
+            "e_star": -25,
+            "b_energy": 0.5834,
+            "b_overlap": -1.4837,
+            "partial_r_overlap": -0.608,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 1,
+            "e_star": -29,
+            "b_energy": 0.1247,
+            "b_overlap": -1.5547,
+            "partial_r_overlap": -0.7317,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 2,
+            "e_star": -24,
+            "b_energy": 0.1674,
+            "b_overlap": -1.1445,
+            "partial_r_overlap": -0.6445,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              0.944
+            ]
+          }
+        ]
+      },
+      "20": {
+        "b_energy": -0.2413,
+        "b_overlap": -2.3602,
+        "b_overlap_CI": [
+          -2.6854,
+          -1.99
+        ],
+        "partial_r_overlap": -0.7046,
+        "sig": "SIG",
+        "reach_frac": 1.0,
+        "ovl_range": [
+          0.5,
+          1.0
+        ],
+        "per_graph": [
+          {
+            "graph": 0,
+            "e_star": -35,
+            "b_energy": -0.3718,
+            "b_overlap": -2.1101,
+            "partial_r_overlap": -0.7528,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 1,
+            "e_star": -33,
+            "b_energy": 0.0871,
+            "b_overlap": -2.7096,
+            "partial_r_overlap": -0.7036,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 2,
+            "e_star": -35,
+            "b_energy": -0.4791,
+            "b_overlap": -2.2442,
+            "partial_r_overlap": -0.7549,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "BA_maxcut": {
+      "18": {
+        "b_energy": 0.6609,
+        "b_overlap": -1.2722,
+        "b_overlap_CI": [
+          -1.6854,
+          -0.9136
+        ],
+        "partial_r_overlap": -0.4916,
+        "sig": "SIG",
+        "reach_frac": 1.0,
+        "ovl_range": [
+          0.5,
+          1.0
+        ],
+        "per_graph": [
+          {
+            "graph": 0,
+            "e_star": -17,
+            "b_energy": 0.9749,
+            "b_overlap": -0.3784,
+            "partial_r_overlap": -0.2633,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 1,
+            "e_star": -19,
+            "b_energy": 0.1897,
+            "b_overlap": -2.0431,
+            "partial_r_overlap": -0.7043,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              0.944
+            ]
+          },
+          {
+            "graph": 2,
+            "e_star": -21,
+            "b_energy": 0.388,
+            "b_overlap": -1.778,
+            "partial_r_overlap": -0.5969,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          }
+        ]
+      },
+      "20": {
+        "b_energy": 0.4755,
+        "b_overlap": -1.7432,
+        "b_overlap_CI": [
+          -2.2452,
+          -1.2587
+        ],
+        "partial_r_overlap": -0.4848,
+        "sig": "SIG",
+        "reach_frac": 1.0,
+        "ovl_range": [
+          0.5,
+          1.0
+        ],
+        "per_graph": [
+          {
+            "graph": 0,
+            "e_star": -19,
+            "b_energy": -0.2479,
+            "b_overlap": -1.3743,
+            "partial_r_overlap": -0.6133,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 1,
+            "e_star": -21,
+            "b_energy": 0.4191,
+            "b_overlap": -3.4948,
+            "partial_r_overlap": -0.8053,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 2,
+            "e_star": -21,
+            "b_energy": 1.0187,
+            "b_overlap": -0.3733,
+            "partial_r_overlap": -0.2943,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "planted_maxcut": {
+      "18": {
+        "b_energy": 0.6307,
+        "b_overlap": -0.8972,
+        "b_overlap_CI": [
+          -1.1238,
+          -0.6951
+        ],
+        "partial_r_overlap": -0.4356,
+        "sig": "SIG",
+        "reach_frac": 1.0,
+        "ovl_range": [
+          0.5,
+          1.0
+        ],
+        "per_graph": [
+          {
+            "graph": 0,
+            "e_star": -39,
+            "b_energy": 0.4075,
+            "b_overlap": -0.9749,
+            "partial_r_overlap": -0.4718,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 1,
+            "e_star": -40,
+            "b_energy": 0.9129,
+            "b_overlap": -0.7788,
+            "partial_r_overlap": -0.4446,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 2,
+            "e_star": -42,
+            "b_energy": 0.5581,
+            "b_overlap": -0.9284,
+            "partial_r_overlap": -0.38,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          }
+        ]
+      },
+      "20": {
+        "b_energy": 0.5157,
+        "b_overlap": -0.6908,
+        "b_overlap_CI": [
+          -0.8474,
+          -0.5443
+        ],
+        "partial_r_overlap": -0.3709,
+        "sig": "SIG",
+        "reach_frac": 1.0,
+        "ovl_range": [
+          0.5,
+          1.0
+        ],
+        "per_graph": [
+          {
+            "graph": 0,
+            "e_star": -52,
+            "b_energy": 0.7354,
+            "b_overlap": -0.6287,
+            "partial_r_overlap": -0.3011,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 1,
+            "e_star": -49,
+            "b_energy": 0.5484,
+            "b_overlap": -0.59,
+            "partial_r_overlap": -0.3244,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 2,
+            "e_star": -49,
+            "b_energy": 0.3724,
+            "b_overlap": -0.7331,
+            "partial_r_overlap": -0.4521,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "labs_z_reference": {
+    "18": {
+      "0.0": {
+        "b_overlap": 0.2654,
+        "b_overlap_CI": [
+          -0.9544,
+          1.3799
+        ],
+        "partial_r_overlap": 0.0901,
+        "reach_frac": 1.0
+      },
+      "32.0": {
+        "b_overlap": -0.519,
+        "b_overlap_CI": [
+          -0.8503,
+          -0.01
+        ],
+        "partial_r_overlap": -0.5196,
+        "reach_frac": 1.0
+      },
+      "128.0": {
+        "b_overlap": -0.4957,
+        "b_overlap_CI": [
+          -0.8166,
+          0.0122
+        ],
+        "partial_r_overlap": -0.5064,
+        "reach_frac": 1.0
+      }
+    },
+    "20": {
+      "0.0": {
+        "b_overlap": 0.9732,
+        "b_overlap_CI": [
+          -0.6119,
+          2.3176
+        ],
+        "partial_r_overlap": 0.3121,
+        "reach_frac": 0.883
+      },
+      "32.0": {
+        "b_overlap": -0.8156,
+        "b_overlap_CI": [
+          -1.0152,
+          -0.5902
+        ],
+        "partial_r_overlap": -0.8475,
+        "reach_frac": 1.0
+      },
+      "128.0": {
+        "b_overlap": -0.7234,
+        "b_overlap_CI": [
+          -0.8826,
+          -0.5378
+        ],
+        "partial_r_overlap": -0.9593,
+        "reach_frac": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+[tier12b] inject QD chi48 start Thu Jul  2 13:16:40 JST 2026
+[warmup/JIT 0.2s]
+=== condition QD (replicate=50, seed=50, budget=200000000) ===
+  N    E*        Q50eval     Q50step  reach% seedE_med  seedMF  fbk      sec
+  [progress N=41 QD] runs 250/2500 (10%)  reach so far 92.0%  elapsed=114s  ETA=1030s
+  [progress N=41 QD] runs 500/2500 (20%)  reach so far 93.0%  elapsed=219s  ETA=876s
+  [progress N=41 QD] runs 750/2500 (30%)  reach so far 92.8%  elapsed=316s  ETA=738s
+  [progress N=41 QD] runs 1000/2500 (40%)  reach so far 93.1%  elapsed=413s  ETA=620s
+  [progress N=41 QD] runs 1250/2500 (50%)  reach so far 93.4%  elapsed=512s  ETA=512s
+  [progress N=41 QD] runs 1500/2500 (60%)  reach so far 93.4%  elapsed=620s  ETA=413s
+  [progress N=41 QD] runs 1750/2500 (70%)  reach so far 93.1%  elapsed=715s  ETA=307s
+  [progress N=41 QD] runs 2000/2500 (80%)  reach so far 93.3%  elapsed=803s  ETA=201s
+  [progress N=41 QD] runs 2250/2500 (90%)  reach so far 93.5%  elapsed=908s  ETA=101s
+  [progress N=41 QD] runs 2500/2500 (100%)  reach so far 93.4%  elapsed=1004s  ETA=0s
+ 41   108       51656904     1259924   93.4%     208.0   4.041    0   1004.4
+
+[QD] eval-TTS  kappa=nan R^2=nan
+[QD] step-TTS  kappa=nan R^2=nan
+wall 1004s
+wrote inject_mps_QD_n41_chi48.json
+[tier12b] inject QD chi48 done rc=0 Thu Jul  2 13:33:25 JST 2026
+[tier12b] inject EM chi48 start Thu Jul  2 13:33:25 JST 2026
+[warmup/JIT 0.2s]
+=== condition EM (replicate=50, seed=50, budget=200000000) ===
+  N    E*        Q50eval     Q50step  reach% seedE_med  seedMF  fbk      sec
+  [progress N=41 EM] runs 250/2500 (10%)  reach so far 95.2%  elapsed=110s  ETA=990s
+  [progress N=41 EM] runs 500/2500 (20%)  reach so far 96.0%  elapsed=190s  ETA=761s
+  [progress N=41 EM] runs 750/2500 (30%)  reach so far 94.3%  elapsed=301s  ETA=703s
+  [progress N=41 EM] runs 1000/2500 (40%)  reach so far 93.9%  elapsed=400s  ETA=600s
+  [progress N=41 EM] runs 1250/2500 (50%)  reach so far 93.9%  elapsed=496s  ETA=496s
+  [progress N=41 EM] runs 1500/2500 (60%)  reach so far 93.7%  elapsed=601s  ETA=401s
+  [progress N=41 EM] runs 1750/2500 (70%)  reach so far 93.6%  elapsed=708s  ETA=303s
+  [progress N=41 EM] runs 2000/2500 (80%)  reach so far 93.5%  elapsed=816s  ETA=204s
+  [progress N=41 EM] runs 2250/2500 (90%)  reach so far 93.5%  elapsed=914s  ETA=102s
+  [progress N=41 EM] runs 2500/2500 (100%)  reach so far 93.4%  elapsed=1015s  ETA=0s
+ 41   108       53084238     1294738   93.4%     200.0   4.202    0   1014.8
+
+[EM] eval-TTS  kappa=nan R^2=nan
+[EM] step-TTS  kappa=nan R^2=nan
+wall 1015s
+wrote inject_mps_EM_n41_chi48.json
+[tier12b] inject EM chi48 done rc=0 Thu Jul  2 13:50:20 JST 2026
+[tier12b] ALL DONE Thu Jul  2 13:50:20 JST 2026

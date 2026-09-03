@@ -1,0 +1,16 @@
+
+N=18 E*=25 MF*=6.48 (lf direct; LABS ΔE~tens)
+  lf=   0.0: b_overlap=+0.265 CI[-0.954,+1.380] ns | partial_r=+0.090 | b_energy=+0.295 | reach=1.00
+  lf=   2.0: b_overlap=+0.272 CI[-0.953,+1.411] ns | partial_r=+0.092 | b_energy=+0.202 | reach=1.00
+  lf=   8.0: b_overlap=-0.047 CI[-1.021,+0.860] ns | partial_r=-0.020 | b_energy=+0.268 | reach=1.00
+  lf=  32.0: b_overlap=-0.519 CI[-0.850,-0.010] SIG | partial_r=-0.520 | b_energy=+0.140 | reach=1.00
+  lf= 128.0: b_overlap=-0.496 CI[-0.817,+0.012] ns | partial_r=-0.506 | b_energy=+0.126 | reach=1.00
+
+N=20 E*=26 MF*=7.69 (lf direct; LABS ΔE~tens)
+  lf=   0.0: b_overlap=+0.973 CI[-0.612,+2.318] ns | partial_r=+0.312 | b_energy=+0.247 | reach=0.88
+  lf=   2.0: b_overlap=+0.846 CI[-0.758,+2.264] ns | partial_r=+0.270 | b_energy=+0.279 | reach=0.76
+  lf=   8.0: b_overlap=+0.026 CI[-1.120,+1.164] ns | partial_r=+0.011 | b_energy=+0.131 | reach=1.00
+  lf=  32.0: b_overlap=-0.816 CI[-1.015,-0.590] SIG | partial_r=-0.847 | b_energy=+0.087 | reach=1.00
+  lf= 128.0: b_overlap=-0.723 CI[-0.883,-0.538] SIG | partial_r=-0.959 | b_energy=+0.008 | reach=1.00
+
+wrote structure_boundary.json

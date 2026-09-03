@@ -1,0 +1,10 @@
+
+N=19 E*=29 MF*=6.22 skew_score(s*)=0.33
+  (B) restricted TTS=1200000 (reach 0/16) vs full TTS=53219 (reach 16/16) ratio=22.548
+  (A) skew-seed / EM-random TTS ratio=1.085 | b_skew=+1.431 CI[+0.693,+2.306] sig+ | b_energy=+0.491
+
+N=21 E*=26 MF*=8.48 skew_score(s*)=1.00
+  (B) restricted TTS=2266 (reach 16/16) vs full TTS=138978 (reach 16/16) ratio=0.016
+  (A) skew-seed / EM-random TTS ratio=1.401 | b_skew=-0.713 CI[-1.549,+0.058] ns | b_energy=+0.758
+
+wrote skew_algorithm.json

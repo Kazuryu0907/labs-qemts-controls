@@ -1,0 +1,5 @@
+   [precompute] light alpha (build_O1 only), theta_tot=-6.62751602e-04 外部指定 — 交換子スキップ
+   [precompute] build_O1 done, n_terms(O1)=21320
+   [mps build] step 1/8  123/170560 terms (0.1%)  bond=64/64  max_drop=1.2e-21  elapsed=61s  ETA=85207s
+   [mps build] step 1/8  124/170560 terms (0.1%)  bond=64/64  max_drop=1.2e-21  elapsed=104s  ETA=142591s
+   [mps build] step 1/8  125/170560 terms (0.1%)  bond=64/64  max_drop=1.2e-21  elapsed=148s  ETA=201454s

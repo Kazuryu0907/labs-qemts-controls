@@ -1,0 +1,1151 @@
+[2026-07-02 08:12:59] [consumer] build N=28 theta=-0.0009419748081422101 start
+   [precompute] light alpha (build_O1 only), theta_tot=-9.41974808e-04 外部指定 — 交換子スキップ
+   [precompute] build_O1 done, n_terms(O1)=6552
+   [mps build] step 1/8  324/52416 terms (0.6%)  bond=32/32  max_drop=1.3e-10  elapsed=20s  ETA=3227s
+   [mps build] step 1/8  557/52416 terms (1.1%)  bond=32/32  max_drop=2.3e-10  elapsed=40s  ETA=3731s
+   [mps build] step 1/8  846/52416 terms (1.6%)  bond=32/32  max_drop=9.5e-10  elapsed=60s  ETA=3666s
+   [mps build] step 1/8  1108/52416 terms (2.1%)  bond=32/32  max_drop=4.1e-09  elapsed=80s  ETA=3711s
+   [mps build] step 1/8  1387/52416 terms (2.6%)  bond=32/32  max_drop=7.6e-09  elapsed=100s  ETA=3686s
+   [mps build] step 1/8  1667/52416 terms (3.2%)  bond=32/32  max_drop=1.5e-08  elapsed=120s  ETA=3660s
+   [mps build] step 1/8  1931/52416 terms (3.7%)  bond=32/32  max_drop=8.7e-07  elapsed=140s  ETA=3671s
+   [mps build] step 1/8  2202/52416 terms (4.2%)  bond=32/32  max_drop=8.7e-07  elapsed=160s  ETA=3659s
+   [mps build] step 1/8  2536/52416 terms (4.8%)  bond=32/32  max_drop=8.9e-07  elapsed=180s  ETA=3550s
+   [mps build] step 1/8  2858/52416 terms (5.5%)  bond=32/32  max_drop=8.9e-07  elapsed=201s  ETA=3479s
+   [mps build] step 1/8  3149/52416 terms (6.0%)  bond=32/32  max_drop=8.9e-07  elapsed=221s  ETA=3455s
+   [mps build] step 1/8  3433/52416 terms (6.5%)  bond=32/32  max_drop=8.9e-07  elapsed=241s  ETA=3437s
+   [mps build] step 1/8  3753/52416 terms (7.2%)  bond=32/32  max_drop=8.9e-07  elapsed=261s  ETA=3385s
+   [mps build] step 1/8  4042/52416 terms (7.7%)  bond=32/32  max_drop=8.9e-07  elapsed=281s  ETA=3364s
+   [mps build] step 1/8  4315/52416 terms (8.2%)  bond=32/32  max_drop=8.9e-07  elapsed=301s  ETA=3358s
+   [mps build] step 1/8  4531/52416 terms (8.6%)  bond=32/32  max_drop=8.9e-07  elapsed=321s  ETA=3395s
+   [mps build] step 1/8  4799/52416 terms (9.2%)  bond=32/32  max_drop=8.9e-07  elapsed=341s  ETA=3386s
+   [mps build] step 1/8  5077/52416 terms (9.7%)  bond=32/32  max_drop=8.9e-07  elapsed=361s  ETA=3369s
+   [mps build] step 1/8  5368/52416 terms (10.2%)  bond=32/32  max_drop=8.9e-07  elapsed=381s  ETA=3342s
+   [mps build] step 1/8  5550/52416 terms (10.6%)  bond=32/32  max_drop=8.9e-07  elapsed=401s  ETA=3390s
+   [mps build] step 1/8  5807/52416 terms (11.1%)  bond=32/32  max_drop=8.9e-07  elapsed=421s  ETA=3383s
+   [mps build] step 1/8  6043/52416 terms (11.5%)  bond=32/32  max_drop=8.9e-07  elapsed=442s  ETA=3388s
+   [mps build] step 1/8  6261/52416 terms (11.9%)  bond=32/32  max_drop=8.9e-07  elapsed=462s  ETA=3402s
+   [mps build] step 1/8  6469/52416 terms (12.3%)  bond=32/32  max_drop=8.9e-07  elapsed=482s  ETA=3422s
+   [mps build] === Trotter step 1/8 done (485s) ===
+   [mps build] step 2/8  6783/52416 terms (12.9%)  bond=32/32  max_drop=8.9e-07  elapsed=502s  ETA=3376s
+   [mps build] step 2/8  7010/52416 terms (13.4%)  bond=32/32  max_drop=8.9e-07  elapsed=522s  ETA=3380s
+   [mps build] step 2/8  7292/52416 terms (13.9%)  bond=32/32  max_drop=8.9e-07  elapsed=542s  ETA=3355s
+   [mps build] step 2/8  7521/52416 terms (14.3%)  bond=32/32  max_drop=8.9e-07  elapsed=562s  ETA=3356s
+   [mps build] step 2/8  7778/52416 terms (14.8%)  bond=32/32  max_drop=8.9e-07  elapsed=582s  ETA=3342s
+   [mps build] step 2/8  8038/52416 terms (15.3%)  bond=32/32  max_drop=8.9e-07  elapsed=602s  ETA=3326s
+   [mps build] step 2/8  8280/52416 terms (15.8%)  bond=32/32  max_drop=8.9e-07  elapsed=622s  ETA=3318s
+   [mps build] step 2/8  8532/52416 terms (16.3%)  bond=32/32  max_drop=8.9e-07  elapsed=642s  ETA=3305s
+   [mps build] step 2/8  8855/52416 terms (16.9%)  bond=32/32  max_drop=8.9e-07  elapsed=662s  ETA=3259s
+   [mps build] step 2/8  9121/52416 terms (17.4%)  bond=32/32  max_drop=8.9e-07  elapsed=682s  ETA=3240s
+   [mps build] step 2/8  9371/52416 terms (17.9%)  bond=32/32  max_drop=8.9e-07  elapsed=703s  ETA=3227s
+   [mps build] step 2/8  9644/52416 terms (18.4%)  bond=32/32  max_drop=8.9e-07  elapsed=723s  ETA=3205s
+   [mps build] step 2/8  9878/52416 terms (18.8%)  bond=32/32  max_drop=8.9e-07  elapsed=743s  ETA=3198s
+   [mps build] step 2/8  10134/52416 terms (19.3%)  bond=32/32  max_drop=8.9e-07  elapsed=763s  ETA=3183s
+   [mps build] step 2/8  10438/52416 terms (19.9%)  bond=32/32  max_drop=8.9e-07  elapsed=783s  ETA=3148s
+   [mps build] step 2/8  10739/52416 terms (20.5%)  bond=32/32  max_drop=8.9e-07  elapsed=803s  ETA=3116s
+   [mps build] step 2/8  11003/52416 terms (21.0%)  bond=32/32  max_drop=8.9e-07  elapsed=823s  ETA=3098s
+   [mps build] step 2/8  11273/52416 terms (21.5%)  bond=32/32  max_drop=8.9e-07  elapsed=843s  ETA=3077s
+   [mps build] step 2/8  11536/52416 terms (22.0%)  bond=32/32  max_drop=8.9e-07  elapsed=863s  ETA=3059s
+   [mps build] step 2/8  11768/52416 terms (22.5%)  bond=32/32  max_drop=8.9e-07  elapsed=883s  ETA=3051s
+   [mps build] step 2/8  12019/52416 terms (22.9%)  bond=32/32  max_drop=8.9e-07  elapsed=904s  ETA=3037s
+   [mps build] step 2/8  12256/52416 terms (23.4%)  bond=32/32  max_drop=8.9e-07  elapsed=924s  ETA=3026s
+   [mps build] step 2/8  12445/52416 terms (23.7%)  bond=32/32  max_drop=8.9e-07  elapsed=944s  ETA=3031s
+   [mps build] step 2/8  12673/52416 terms (24.2%)  bond=32/32  max_drop=8.9e-07  elapsed=964s  ETA=3022s
+   [mps build] step 2/8  12936/52416 terms (24.7%)  bond=32/32  max_drop=8.9e-07  elapsed=984s  ETA=3003s
+   [mps build] === Trotter step 2/8 done (1000s) ===
+   [mps build] step 3/8  13175/52416 terms (25.1%)  bond=32/32  max_drop=8.9e-07  elapsed=1004s  ETA=2991s
+   [mps build] step 3/8  13421/52416 terms (25.6%)  bond=32/32  max_drop=8.9e-07  elapsed=1024s  ETA=2976s
+   [mps build] step 3/8  13639/52416 terms (26.0%)  bond=32/32  max_drop=8.9e-07  elapsed=1044s  ETA=2969s
+   [mps build] step 3/8  13853/52416 terms (26.4%)  bond=32/32  max_drop=8.9e-07  elapsed=1064s  ETA=2963s
+   [mps build] step 3/8  14079/52416 terms (26.9%)  bond=32/32  max_drop=8.9e-07  elapsed=1084s  ETA=2953s
+   [mps build] step 3/8  14321/52416 terms (27.3%)  bond=32/32  max_drop=8.9e-07  elapsed=1104s  ETA=2938s
+   [mps build] step 3/8  14576/52416 terms (27.8%)  bond=32/32  max_drop=8.9e-07  elapsed=1125s  ETA=2919s
+   [mps build] step 3/8  14847/52416 terms (28.3%)  bond=32/32  max_drop=8.9e-07  elapsed=1145s  ETA=2897s
+   [mps build] step 3/8  15088/52416 terms (28.8%)  bond=32/32  max_drop=8.9e-07  elapsed=1165s  ETA=2882s
+   [mps build] step 3/8  15330/52416 terms (29.2%)  bond=32/32  max_drop=8.9e-07  elapsed=1185s  ETA=2866s
+   [mps build] step 3/8  15651/52416 terms (29.9%)  bond=32/32  max_drop=8.9e-07  elapsed=1205s  ETA=2830s
+   [mps build] step 3/8  15927/52416 terms (30.4%)  bond=32/32  max_drop=8.9e-07  elapsed=1225s  ETA=2806s
+   [mps build] step 3/8  16209/52416 terms (30.9%)  bond=32/32  max_drop=8.9e-07  elapsed=1245s  ETA=2781s
+   [mps build] step 3/8  16453/52416 terms (31.4%)  bond=32/32  max_drop=8.9e-07  elapsed=1265s  ETA=2765s
+   [mps build] step 3/8  16642/52416 terms (31.7%)  bond=32/32  max_drop=8.9e-07  elapsed=1285s  ETA=2763s
+   [mps build] step 3/8  16895/52416 terms (32.2%)  bond=32/32  max_drop=8.9e-07  elapsed=1305s  ETA=2744s
+   [mps build] step 3/8  17157/52416 terms (32.7%)  bond=32/32  max_drop=8.9e-07  elapsed=1325s  ETA=2723s
+   [mps build] step 3/8  17483/52416 terms (33.4%)  bond=32/32  max_drop=8.9e-07  elapsed=1345s  ETA=2688s
+   [mps build] step 3/8  17756/52416 terms (33.9%)  bond=32/32  max_drop=8.9e-07  elapsed=1365s  ETA=2665s
+   [mps build] step 3/8  18002/52416 terms (34.3%)  bond=32/32  max_drop=8.9e-07  elapsed=1385s  ETA=2648s
+   [mps build] step 3/8  18261/52416 terms (34.8%)  bond=32/32  max_drop=8.9e-07  elapsed=1405s  ETA=2629s
+   [mps build] step 3/8  18497/52416 terms (35.3%)  bond=32/32  max_drop=8.9e-07  elapsed=1426s  ETA=2614s
+   [mps build] step 3/8  18743/52416 terms (35.8%)  bond=32/32  max_drop=8.9e-07  elapsed=1446s  ETA=2597s
+   [mps build] step 3/8  18982/52416 terms (36.2%)  bond=32/32  max_drop=8.9e-07  elapsed=1466s  ETA=2582s
+   [mps build] step 3/8  19216/52416 terms (36.7%)  bond=32/32  max_drop=8.9e-07  elapsed=1486s  ETA=2567s
+   [mps build] step 3/8  19429/52416 terms (37.1%)  bond=32/32  max_drop=8.9e-07  elapsed=1506s  ETA=2557s
+   [mps build] === Trotter step 3/8 done (1524s) ===
+   [mps build] step 4/8  19708/52416 terms (37.6%)  bond=32/32  max_drop=8.9e-07  elapsed=1526s  ETA=2533s
+   [mps build] step 4/8  19952/52416 terms (38.1%)  bond=32/32  max_drop=8.9e-07  elapsed=1546s  ETA=2516s
+   [mps build] step 4/8  20169/52416 terms (38.5%)  bond=32/32  max_drop=8.9e-07  elapsed=1566s  ETA=2504s
+   [mps build] step 4/8  20409/52416 terms (38.9%)  bond=32/32  max_drop=8.9e-07  elapsed=1586s  ETA=2487s
+   [mps build] step 4/8  20642/52416 terms (39.4%)  bond=32/32  max_drop=8.9e-07  elapsed=1606s  ETA=2472s
+   [mps build] step 4/8  20867/52416 terms (39.8%)  bond=32/32  max_drop=8.9e-07  elapsed=1626s  ETA=2459s
+   [mps build] step 4/8  21095/52416 terms (40.2%)  bond=32/32  max_drop=8.9e-07  elapsed=1646s  ETA=2445s
+   [mps build] step 4/8  21364/52416 terms (40.8%)  bond=32/32  max_drop=8.9e-07  elapsed=1667s  ETA=2423s
+   [mps build] step 4/8  21604/52416 terms (41.2%)  bond=32/32  max_drop=8.9e-07  elapsed=1687s  ETA=2406s
+   [mps build] step 4/8  21840/52416 terms (41.7%)  bond=32/32  max_drop=8.9e-07  elapsed=1707s  ETA=2389s
+   [mps build] step 4/8  22100/52416 terms (42.2%)  bond=32/32  max_drop=8.9e-07  elapsed=1727s  ETA=2369s
+   [mps build] step 4/8  22384/52416 terms (42.7%)  bond=32/32  max_drop=8.9e-07  elapsed=1747s  ETA=2344s
+   [mps build] step 4/8  22684/52416 terms (43.3%)  bond=32/32  max_drop=8.9e-07  elapsed=1767s  ETA=2316s
+   [mps build] step 4/8  22974/52416 terms (43.8%)  bond=32/32  max_drop=8.9e-07  elapsed=1787s  ETA=2290s
+   [mps build] step 4/8  23254/52416 terms (44.4%)  bond=32/32  max_drop=8.9e-07  elapsed=1807s  ETA=2266s
+   [mps build] step 4/8  23543/52416 terms (44.9%)  bond=32/32  max_drop=8.9e-07  elapsed=1827s  ETA=2241s
+   [mps build] step 4/8  23799/52416 terms (45.4%)  bond=32/32  max_drop=8.9e-07  elapsed=1847s  ETA=2221s
+   [mps build] step 4/8  24050/52416 terms (45.9%)  bond=32/32  max_drop=8.9e-07  elapsed=1867s  ETA=2202s
+   [mps build] step 4/8  24324/52416 terms (46.4%)  bond=32/32  max_drop=8.9e-07  elapsed=1887s  ETA=2180s
+   [mps build] step 4/8  24592/52416 terms (46.9%)  bond=32/32  max_drop=8.9e-07  elapsed=1907s  ETA=2158s
+   [mps build] step 4/8  24853/52416 terms (47.4%)  bond=32/32  max_drop=8.9e-07  elapsed=1928s  ETA=2138s
+   [mps build] step 4/8  25084/52416 terms (47.9%)  bond=32/32  max_drop=8.9e-07  elapsed=1948s  ETA=2122s
+   [mps build] step 4/8  25325/52416 terms (48.3%)  bond=32/32  max_drop=8.9e-07  elapsed=1968s  ETA=2105s
+   [mps build] step 4/8  25540/52416 terms (48.7%)  bond=32/32  max_drop=8.9e-07  elapsed=1988s  ETA=2092s
+   [mps build] step 4/8  25744/52416 terms (49.1%)  bond=32/32  max_drop=8.9e-07  elapsed=2008s  ETA=2080s
+   [mps build] step 4/8  25939/52416 terms (49.5%)  bond=32/32  max_drop=8.9e-07  elapsed=2028s  ETA=2070s
+   [mps build] step 4/8  26167/52416 terms (49.9%)  bond=32/32  max_drop=8.9e-07  elapsed=2048s  ETA=2055s
+   [mps build] === Trotter step 4/8 done (2049s) ===
+   [mps build] step 5/8  26422/52416 terms (50.4%)  bond=32/32  max_drop=8.9e-07  elapsed=2068s  ETA=2035s
+   [mps build] step 5/8  26664/52416 terms (50.9%)  bond=32/32  max_drop=8.9e-07  elapsed=2088s  ETA=2017s
+   [mps build] step 5/8  26899/52416 terms (51.3%)  bond=32/32  max_drop=8.9e-07  elapsed=2108s  ETA=2000s
+   [mps build] step 5/8  27149/52416 terms (51.8%)  bond=32/32  max_drop=8.9e-07  elapsed=2128s  ETA=1981s
+   [mps build] step 5/8  27366/52416 terms (52.2%)  bond=32/32  max_drop=8.9e-07  elapsed=2148s  ETA=1967s
+   [mps build] step 5/8  27598/52416 terms (52.7%)  bond=32/32  max_drop=8.9e-07  elapsed=2168s  ETA=1950s
+   [mps build] step 5/8  27833/52416 terms (53.1%)  bond=32/32  max_drop=8.9e-07  elapsed=2188s  ETA=1933s
+   [mps build] step 5/8  28121/52416 terms (53.6%)  bond=32/32  max_drop=8.9e-07  elapsed=2208s  ETA=1908s
+   [mps build] step 5/8  28345/52416 terms (54.1%)  bond=32/32  max_drop=8.9e-07  elapsed=2228s  ETA=1892s
+   [mps build] step 5/8  28620/52416 terms (54.6%)  bond=32/32  max_drop=8.9e-07  elapsed=2249s  ETA=1870s
+   [mps build] step 5/8  28850/52416 terms (55.0%)  bond=32/32  max_drop=8.9e-07  elapsed=2269s  ETA=1853s
+   [mps build] step 5/8  29122/52416 terms (55.6%)  bond=32/32  max_drop=8.9e-07  elapsed=2289s  ETA=1831s
+   [mps build] step 5/8  29414/52416 terms (56.1%)  bond=32/32  max_drop=8.9e-07  elapsed=2309s  ETA=1805s
+   [mps build] step 5/8  29667/52416 terms (56.6%)  bond=32/32  max_drop=8.9e-07  elapsed=2329s  ETA=1786s
+   [mps build] step 5/8  29955/52416 terms (57.1%)  bond=32/32  max_drop=8.9e-07  elapsed=2349s  ETA=1761s
+   [mps build] step 5/8  30239/52416 terms (57.7%)  bond=32/32  max_drop=8.9e-07  elapsed=2369s  ETA=1737s
+   [mps build] step 5/8  30499/52416 terms (58.2%)  bond=32/32  max_drop=8.9e-07  elapsed=2389s  ETA=1717s
+   [mps build] step 5/8  30726/52416 terms (58.6%)  bond=32/32  max_drop=8.9e-07  elapsed=2409s  ETA=1701s
+   [mps build] step 5/8  30951/52416 terms (59.0%)  bond=32/32  max_drop=8.9e-07  elapsed=2429s  ETA=1685s
+   [mps build] step 5/8  31219/52416 terms (59.6%)  bond=32/32  max_drop=8.9e-07  elapsed=2449s  ETA=1663s
+   [mps build] step 5/8  31439/52416 terms (60.0%)  bond=32/32  max_drop=8.9e-07  elapsed=2469s  ETA=1648s
+   [mps build] step 5/8  31688/52416 terms (60.5%)  bond=32/32  max_drop=8.9e-07  elapsed=2489s  ETA=1628s
+   [mps build] step 5/8  31925/52416 terms (60.9%)  bond=32/32  max_drop=8.9e-07  elapsed=2509s  ETA=1611s
+   [mps build] step 5/8  32183/52416 terms (61.4%)  bond=32/32  max_drop=8.9e-07  elapsed=2529s  ETA=1590s
+   [mps build] step 5/8  32414/52416 terms (61.8%)  bond=32/32  max_drop=8.9e-07  elapsed=2549s  ETA=1573s
+   [mps build] step 5/8  32625/52416 terms (62.2%)  bond=32/32  max_drop=8.9e-07  elapsed=2569s  ETA=1559s
+   [mps build] === Trotter step 5/8 done (2579s) ===
+   [mps build] step 6/8  32905/52416 terms (62.8%)  bond=32/32  max_drop=8.9e-07  elapsed=2589s  ETA=1535s
+   [mps build] step 6/8  33106/52416 terms (63.2%)  bond=32/32  max_drop=8.9e-07  elapsed=2610s  ETA=1522s
+   [mps build] step 6/8  33318/52416 terms (63.6%)  bond=32/32  max_drop=8.9e-07  elapsed=2630s  ETA=1507s
+   [mps build] step 6/8  33553/52416 terms (64.0%)  bond=32/32  max_drop=8.9e-07  elapsed=2650s  ETA=1490s
+   [mps build] step 6/8  33814/52416 terms (64.5%)  bond=32/32  max_drop=8.9e-07  elapsed=2670s  ETA=1469s
+   [mps build] step 6/8  34049/52416 terms (65.0%)  bond=32/32  max_drop=8.9e-07  elapsed=2690s  ETA=1451s
+   [mps build] step 6/8  34300/52416 terms (65.4%)  bond=32/32  max_drop=8.9e-07  elapsed=2710s  ETA=1431s
+   [mps build] step 6/8  34540/52416 terms (65.9%)  bond=32/32  max_drop=8.9e-07  elapsed=2730s  ETA=1413s
+   [mps build] step 6/8  34792/52416 terms (66.4%)  bond=32/32  max_drop=8.9e-07  elapsed=2750s  ETA=1393s
+   [mps build] step 6/8  35052/52416 terms (66.9%)  bond=32/32  max_drop=8.9e-07  elapsed=2770s  ETA=1372s
+   [mps build] step 6/8  35269/52416 terms (67.3%)  bond=32/32  max_drop=8.9e-07  elapsed=2790s  ETA=1356s
+   [mps build] step 6/8  35562/52416 terms (67.8%)  bond=32/32  max_drop=8.9e-07  elapsed=2810s  ETA=1332s
+   [mps build] step 6/8  35850/52416 terms (68.4%)  bond=32/32  max_drop=8.9e-07  elapsed=2830s  ETA=1308s
+   [mps build] step 6/8  36117/52416 terms (68.9%)  bond=32/32  max_drop=8.9e-07  elapsed=2850s  ETA=1286s
+   [mps build] step 6/8  36418/52416 terms (69.5%)  bond=32/32  max_drop=8.9e-07  elapsed=2870s  ETA=1261s
+   [mps build] step 6/8  36663/52416 terms (69.9%)  bond=32/32  max_drop=8.9e-07  elapsed=2890s  ETA=1242s
+   [mps build] step 6/8  36919/52416 terms (70.4%)  bond=32/32  max_drop=8.9e-07  elapsed=2910s  ETA=1222s
+   [mps build] step 6/8  37175/52416 terms (70.9%)  bond=32/32  max_drop=8.9e-07  elapsed=2931s  ETA=1201s
+   [mps build] step 6/8  37426/52416 terms (71.4%)  bond=32/32  max_drop=8.9e-07  elapsed=2951s  ETA=1182s
+   [mps build] step 6/8  37718/52416 terms (72.0%)  bond=32/32  max_drop=8.9e-07  elapsed=2971s  ETA=1158s
+   [mps build] step 6/8  37965/52416 terms (72.4%)  bond=32/32  max_drop=8.9e-07  elapsed=2991s  ETA=1138s
+   [mps build] step 6/8  38214/52416 terms (72.9%)  bond=32/32  max_drop=8.9e-07  elapsed=3011s  ETA=1119s
+   [mps build] step 6/8  38447/52416 terms (73.3%)  bond=32/32  max_drop=8.9e-07  elapsed=3031s  ETA=1101s
+   [mps build] step 6/8  38673/52416 terms (73.8%)  bond=32/32  max_drop=8.9e-07  elapsed=3051s  ETA=1084s
+   [mps build] step 6/8  38879/52416 terms (74.2%)  bond=32/32  max_drop=8.9e-07  elapsed=3071s  ETA=1069s
+   [mps build] step 6/8  39144/52416 terms (74.7%)  bond=32/32  max_drop=8.9e-07  elapsed=3091s  ETA=1048s
+   [mps build] === Trotter step 6/8 done (3103s) ===
+   [mps build] step 7/8  39409/52416 terms (75.2%)  bond=32/32  max_drop=8.9e-07  elapsed=3111s  ETA=1027s
+   [mps build] step 7/8  39632/52416 terms (75.6%)  bond=32/32  max_drop=8.9e-07  elapsed=3131s  ETA=1010s
+   [mps build] step 7/8  39864/52416 terms (76.1%)  bond=32/32  max_drop=8.9e-07  elapsed=3151s  ETA=992s
+   [mps build] step 7/8  40107/52416 terms (76.5%)  bond=32/32  max_drop=8.9e-07  elapsed=3171s  ETA=973s
+   [mps build] step 7/8  40358/52416 terms (77.0%)  bond=32/32  max_drop=8.9e-07  elapsed=3191s  ETA=953s
+   [mps build] step 7/8  40573/52416 terms (77.4%)  bond=32/32  max_drop=8.9e-07  elapsed=3211s  ETA=937s
+   [mps build] step 7/8  40815/52416 terms (77.9%)  bond=32/32  max_drop=8.9e-07  elapsed=3231s  ETA=918s
+   [mps build] step 7/8  41119/52416 terms (78.4%)  bond=32/32  max_drop=8.9e-07  elapsed=3252s  ETA=893s
+   [mps build] step 7/8  41407/52416 terms (79.0%)  bond=32/32  max_drop=8.9e-07  elapsed=3272s  ETA=870s
+   [mps build] step 7/8  41667/52416 terms (79.5%)  bond=32/32  max_drop=8.9e-07  elapsed=3292s  ETA=849s
+   [mps build] step 7/8  41909/52416 terms (80.0%)  bond=32/32  max_drop=8.9e-07  elapsed=3312s  ETA=830s
+   [mps build] step 7/8  42189/52416 terms (80.5%)  bond=32/32  max_drop=8.9e-07  elapsed=3332s  ETA=808s
+   [mps build] step 7/8  42455/52416 terms (81.0%)  bond=32/32  max_drop=8.9e-07  elapsed=3352s  ETA=787s
+   [mps build] step 7/8  42696/52416 terms (81.5%)  bond=32/32  max_drop=8.9e-07  elapsed=3372s  ETA=768s
+   [mps build] step 7/8  42987/52416 terms (82.0%)  bond=32/32  max_drop=8.9e-07  elapsed=3392s  ETA=744s
+   [mps build] step 7/8  43270/52416 terms (82.6%)  bond=32/32  max_drop=8.9e-07  elapsed=3412s  ETA=721s
+   [mps build] step 7/8  43545/52416 terms (83.1%)  bond=32/32  max_drop=8.9e-07  elapsed=3432s  ETA=699s
+   [mps build] step 7/8  43789/52416 terms (83.5%)  bond=32/32  max_drop=8.9e-07  elapsed=3453s  ETA=680s
+   [mps build] step 7/8  44074/52416 terms (84.1%)  bond=32/32  max_drop=8.9e-07  elapsed=3473s  ETA=657s
+   [mps build] step 7/8  44320/52416 terms (84.6%)  bond=32/32  max_drop=8.9e-07  elapsed=3493s  ETA=638s
+   [mps build] step 7/8  44528/52416 terms (85.0%)  bond=32/32  max_drop=8.9e-07  elapsed=3513s  ETA=622s
+   [mps build] step 7/8  44752/52416 terms (85.4%)  bond=32/32  max_drop=8.9e-07  elapsed=3533s  ETA=605s
+   [mps build] step 7/8  44978/52416 terms (85.8%)  bond=32/32  max_drop=8.9e-07  elapsed=3553s  ETA=588s
+   [mps build] step 7/8  45206/52416 terms (86.2%)  bond=32/32  max_drop=8.9e-07  elapsed=3573s  ETA=570s
+   [mps build] step 7/8  45435/52416 terms (86.7%)  bond=32/32  max_drop=8.9e-07  elapsed=3593s  ETA=552s
+   [mps build] step 7/8  45652/52416 terms (87.1%)  bond=32/32  max_drop=8.9e-07  elapsed=3613s  ETA=535s
+   [mps build] === Trotter step 7/8 done (3630s) ===
+   [mps build] step 8/8  45920/52416 terms (87.6%)  bond=32/32  max_drop=8.9e-07  elapsed=3633s  ETA=514s
+   [mps build] step 8/8  46147/52416 terms (88.0%)  bond=32/32  max_drop=8.9e-07  elapsed=3654s  ETA=496s
+   [mps build] step 8/8  46351/52416 terms (88.4%)  bond=32/32  max_drop=8.9e-07  elapsed=3674s  ETA=481s
+   [mps build] step 8/8  46568/52416 terms (88.8%)  bond=32/32  max_drop=8.9e-07  elapsed=3694s  ETA=464s
+   [mps build] step 8/8  47767/52416 terms (91.1%)  bond=32/32  max_drop=8.9e-07  elapsed=3714s  ETA=361s
+   [mps build] step 8/8  49336/52416 terms (94.1%)  bond=32/32  max_drop=8.9e-07  elapsed=3734s  ETA=233s
+   [mps build] step 8/8  50980/52416 terms (97.3%)  bond=32/32  max_drop=8.9e-07  elapsed=3754s  ETA=106s
+   [mps build] step 8/8  52364/52416 terms (99.9%)  bond=32/32  max_drop=8.9e-07  elapsed=3774s  ETA=4s
+   [mps build] === Trotter step 8/8 done (3774s) ===
+   [mps] build done, sampling 50 replicates x 100000 shots ...
+   [seed 1/50] E=78 MF=5.026 e_median=270  elapsed=6s ETA=299s
+   [seed 2/50] E=74 MF=5.297 e_median=270  elapsed=12s ETA=290s
+   [seed 3/50] E=86 MF=4.558 e_median=270  elapsed=18s ETA=283s
+   [seed 5/50] E=82 MF=4.780 e_median=270  elapsed=31s ETA=278s
+   [seed 10/50] E=82 MF=4.780 e_median=270  elapsed=61s ETA=244s
+   [seed 15/50] E=70 MF=5.600 e_median=270  elapsed=91s ETA=212s
+   [seed 20/50] E=66 MF=5.939 e_median=270  elapsed=121s ETA=182s
+   [seed 25/50] E=78 MF=5.026 e_median=270  elapsed=151s ETA=151s
+   [seed 30/50] E=74 MF=5.297 e_median=270  elapsed=181s ETA=121s
+   [seed 35/50] E=66 MF=5.939 e_median=270  elapsed=211s ETA=91s
+   [seed 40/50] E=66 MF=5.939 e_median=270  elapsed=241s ETA=60s
+   [seed 45/50] E=78 MF=5.026 e_median=270  elapsed=272s ETA=30s
+   [seed 50/50] E=66 MF=5.939 e_median=270  elapsed=302s ETA=0s
+N=28 chi=32 ntrot=8  Theta_tot=-0.000942  max_bond=32  max_drop=8.86e-07  build=3774.3s
+best seed: E=50  MF=7.8400  (E*=50)
+median(e_median)=270  #reach_opt=1
+wrote dcqo_mps_seeds_n28.json
+[2026-07-02 09:20:55] [consumer] build N=28 done rc=0 -> dcqo_mps_seeds_n28.json
+[2026-07-02 09:20:55] [consumer] build N=29 theta=-0.0009118223039744747 start
+   [precompute] light alpha (build_O1 only), theta_tot=-9.11822304e-04 外部指定 — 交換子スキップ
+   [precompute] build_O1 done, n_terms(O1)=7308
+   [mps build] step 1/8  1516/58464 terms (2.6%)  bond=32/32  max_drop=1.4e-08  elapsed=20s  ETA=752s
+   [mps build] step 1/8  3023/58464 terms (5.2%)  bond=32/32  max_drop=8.3e-07  elapsed=40s  ETA=734s
+   [mps build] step 1/8  4587/58464 terms (7.8%)  bond=32/32  max_drop=8.3e-07  elapsed=60s  ETA=705s
+   [mps build] step 1/8  6091/58464 terms (10.4%)  bond=32/32  max_drop=8.3e-07  elapsed=80s  ETA=688s
+   [mps build] === Trotter step 1/8 done (99s) ===
+   [mps build] step 2/8  7387/58464 terms (12.6%)  bond=32/32  max_drop=8.3e-07  elapsed=100s  ETA=692s
+   [mps build] step 2/8  8753/58464 terms (15.0%)  bond=32/32  max_drop=8.3e-07  elapsed=120s  ETA=682s
+   [mps build] step 2/8  10262/58464 terms (17.6%)  bond=32/32  max_drop=8.3e-07  elapsed=140s  ETA=658s
+   [mps build] step 2/8  11809/58464 terms (20.2%)  bond=32/32  max_drop=8.3e-07  elapsed=160s  ETA=632s
+   [mps build] step 2/8  13290/58464 terms (22.7%)  bond=32/32  max_drop=8.3e-07  elapsed=180s  ETA=612s
+   [mps build] step 2/8  14598/58464 terms (25.0%)  bond=32/32  max_drop=8.3e-07  elapsed=200s  ETA=601s
+   [mps build] === Trotter step 2/8 done (200s) ===
+   [mps build] step 3/8  15951/58464 terms (27.3%)  bond=32/32  max_drop=8.3e-07  elapsed=220s  ETA=587s
+   [mps build] step 3/8  17453/58464 terms (29.9%)  bond=32/32  max_drop=8.3e-07  elapsed=240s  ETA=564s
+   [mps build] step 3/8  19067/58464 terms (32.6%)  bond=32/32  max_drop=8.3e-07  elapsed=260s  ETA=537s
+   [mps build] step 3/8  20474/58464 terms (35.0%)  bond=32/32  max_drop=8.3e-07  elapsed=280s  ETA=520s
+   [mps build] step 3/8  21793/58464 terms (37.3%)  bond=32/32  max_drop=8.3e-07  elapsed=300s  ETA=505s
+   [mps build] === Trotter step 3/8 done (302s) ===
+   [mps build] step 4/8  23189/58464 terms (39.7%)  bond=32/32  max_drop=8.3e-07  elapsed=320s  ETA=487s
+   [mps build] step 4/8  24627/58464 terms (42.1%)  bond=32/32  max_drop=8.3e-07  elapsed=340s  ETA=467s
+   [mps build] step 4/8  26205/58464 terms (44.8%)  bond=32/32  max_drop=8.3e-07  elapsed=360s  ETA=443s
+   [mps build] step 4/8  27745/58464 terms (47.5%)  bond=32/32  max_drop=8.3e-07  elapsed=380s  ETA=421s
+   [mps build] step 4/8  29032/58464 terms (49.7%)  bond=32/32  max_drop=8.3e-07  elapsed=400s  ETA=406s
+   [mps build] === Trotter step 4/8 done (403s) ===
+   [mps build] step 5/8  30410/58464 terms (52.0%)  bond=32/32  max_drop=8.3e-07  elapsed=420s  ETA=388s
+   [mps build] step 5/8  31893/58464 terms (54.6%)  bond=32/32  max_drop=8.3e-07  elapsed=440s  ETA=367s
+   [mps build] step 5/8  33433/58464 terms (57.2%)  bond=32/32  max_drop=8.3e-07  elapsed=460s  ETA=345s
+   [mps build] step 5/8  34928/58464 terms (59.7%)  bond=32/32  max_drop=8.3e-07  elapsed=480s  ETA=324s
+   [mps build] step 5/8  36266/58464 terms (62.0%)  bond=32/32  max_drop=8.3e-07  elapsed=500s  ETA=306s
+   [mps build] === Trotter step 5/8 done (504s) ===
+   [mps build] step 6/8  37595/58464 terms (64.3%)  bond=32/32  max_drop=8.3e-07  elapsed=520s  ETA=289s
+   [mps build] step 6/8  39064/58464 terms (66.8%)  bond=32/32  max_drop=8.3e-07  elapsed=540s  ETA=268s
+   [mps build] step 6/8  40655/58464 terms (69.5%)  bond=32/32  max_drop=8.3e-07  elapsed=560s  ETA=245s
+   [mps build] step 6/8  42134/58464 terms (72.1%)  bond=32/32  max_drop=8.3e-07  elapsed=580s  ETA=225s
+   [mps build] step 6/8  43495/58464 terms (74.4%)  bond=32/32  max_drop=8.3e-07  elapsed=600s  ETA=207s
+   [mps build] === Trotter step 6/8 done (606s) ===
+   [mps build] step 7/8  44858/58464 terms (76.7%)  bond=32/32  max_drop=8.3e-07  elapsed=620s  ETA=188s
+   [mps build] step 7/8  46214/58464 terms (79.0%)  bond=32/32  max_drop=8.3e-07  elapsed=640s  ETA=170s
+   [mps build] step 7/8  47790/58464 terms (81.7%)  bond=32/32  max_drop=8.3e-07  elapsed=660s  ETA=147s
+   [mps build] step 7/8  49325/58464 terms (84.4%)  bond=32/32  max_drop=8.3e-07  elapsed=680s  ETA=126s
+   [mps build] step 7/8  50633/58464 terms (86.6%)  bond=32/32  max_drop=8.3e-07  elapsed=700s  ETA=108s
+   [mps build] === Trotter step 7/8 done (708s) ===
+   [mps build] step 8/8  51977/58464 terms (88.9%)  bond=32/32  max_drop=8.3e-07  elapsed=720s  ETA=90s
+   [mps build] step 8/8  53422/58464 terms (91.4%)  bond=32/32  max_drop=8.3e-07  elapsed=740s  ETA=70s
+   [mps build] step 8/8  54907/58464 terms (93.9%)  bond=32/32  max_drop=8.3e-07  elapsed=760s  ETA=49s
+   [mps build] step 8/8  56474/58464 terms (96.6%)  bond=32/32  max_drop=8.3e-07  elapsed=780s  ETA=27s
+   [mps build] step 8/8  57792/58464 terms (98.9%)  bond=32/32  max_drop=8.3e-07  elapsed=800s  ETA=9s
+   [mps build] === Trotter step 8/8 done (811s) ===
+   [mps] build done, sampling 50 replicates x 100000 shots ...
+   [seed 1/50] E=78 MF=5.391 e_median=298  elapsed=6s ETA=317s
+   [seed 2/50] E=90 MF=4.672 e_median=298  elapsed=13s ETA=307s
+   [seed 3/50] E=82 MF=5.128 e_median=298  elapsed=19s ETA=300s
+   [seed 5/50] E=82 MF=5.128 e_median=298  elapsed=32s ETA=289s
+   [seed 10/50] E=86 MF=4.890 e_median=298  elapsed=64s ETA=256s
+   [seed 15/50] E=78 MF=5.391 e_median=298  elapsed=96s ETA=224s
+   [seed 20/50] E=74 MF=5.682 e_median=298  elapsed=128s ETA=191s
+   [seed 25/50] E=90 MF=4.672 e_median=298  elapsed=159s ETA=159s
+   [seed 30/50] E=70 MF=6.007 e_median=298  elapsed=191s ETA=128s
+   [seed 35/50] E=86 MF=4.890 e_median=298  elapsed=223s ETA=96s
+   [seed 40/50] E=86 MF=4.890 e_median=298  elapsed=255s ETA=64s
+   [seed 45/50] E=82 MF=5.128 e_median=298  elapsed=287s ETA=32s
+   [seed 50/50] E=78 MF=5.391 e_median=298  elapsed=319s ETA=0s
+N=29 chi=32 ntrot=8  Theta_tot=-0.000912  max_bond=32  max_drop=8.30e-07  build=811.2s
+best seed: E=66  MF=6.3712  (E*=62)
+median(e_median)=298  #reach_opt=0
+wrote dcqo_mps_seeds_n29.json
+[2026-07-02 09:39:45] [consumer] build N=29 done rc=0 -> dcqo_mps_seeds_n29.json
+[2026-07-02 09:39:45] [consumer] build N=30 theta=-0.0008836364360770909 start
+   [precompute] light alpha (build_O1 only), theta_tot=-8.83636436e-04 外部指定 — 交換子スキップ
+   [precompute] build_O1 done, n_terms(O1)=8120
+   [mps build] step 1/8  1407/64960 terms (2.2%)  bond=32/32  max_drop=1.1e-08  elapsed=20s  ETA=904s
+   [mps build] step 1/8  2846/64960 terms (4.4%)  bond=32/32  max_drop=7.8e-07  elapsed=40s  ETA=873s
+   [mps build] step 1/8  4325/64960 terms (6.7%)  bond=32/32  max_drop=7.8e-07  elapsed=60s  ETA=841s
+   [mps build] step 1/8  5810/64960 terms (8.9%)  bond=32/32  max_drop=7.8e-07  elapsed=80s  ETA=815s
+   [mps build] step 1/8  7153/64960 terms (11.0%)  bond=32/32  max_drop=7.8e-07  elapsed=100s  ETA=808s
+   [mps build] === Trotter step 1/8 done (116s) ===
+   [mps build] step 2/8  8408/64960 terms (12.9%)  bond=32/32  max_drop=7.8e-07  elapsed=120s  ETA=807s
+   [mps build] step 2/8  9717/64960 terms (15.0%)  bond=32/32  max_drop=7.8e-07  elapsed=140s  ETA=796s
+   [mps build] step 2/8  11055/64960 terms (17.0%)  bond=32/32  max_drop=7.8e-07  elapsed=160s  ETA=780s
+   [mps build] step 2/8  12535/64960 terms (19.3%)  bond=32/32  max_drop=7.8e-07  elapsed=180s  ETA=753s
+   [mps build] step 2/8  13989/64960 terms (21.5%)  bond=32/32  max_drop=7.8e-07  elapsed=200s  ETA=729s
+   [mps build] step 2/8  15322/64960 terms (23.6%)  bond=32/32  max_drop=7.8e-07  elapsed=220s  ETA=713s
+   [mps build] === Trotter step 2/8 done (235s) ===
+   [mps build] step 3/8  16568/64960 terms (25.5%)  bond=32/32  max_drop=7.8e-07  elapsed=240s  ETA=701s
+   [mps build] step 3/8  17853/64960 terms (27.5%)  bond=32/32  max_drop=7.8e-07  elapsed=260s  ETA=686s
+   [mps build] step 3/8  19262/64960 terms (29.7%)  bond=32/32  max_drop=7.8e-07  elapsed=280s  ETA=665s
+   [mps build] step 3/8  20752/64960 terms (31.9%)  bond=32/32  max_drop=7.8e-07  elapsed=300s  ETA=639s
+   [mps build] step 3/8  22232/64960 terms (34.2%)  bond=32/32  max_drop=7.8e-07  elapsed=320s  ETA=615s
+   [mps build] step 3/8  23554/64960 terms (36.3%)  bond=32/32  max_drop=7.8e-07  elapsed=340s  ETA=598s
+   [mps build] === Trotter step 3/8 done (354s) ===
+   [mps build] step 4/8  24774/64960 terms (38.1%)  bond=32/32  max_drop=7.8e-07  elapsed=360s  ETA=584s
+   [mps build] step 4/8  26114/64960 terms (40.2%)  bond=32/32  max_drop=7.8e-07  elapsed=380s  ETA=565s
+   [mps build] step 4/8  27558/64960 terms (42.4%)  bond=32/32  max_drop=7.8e-07  elapsed=400s  ETA=543s
+   [mps build] step 4/8  29052/64960 terms (44.7%)  bond=32/32  max_drop=7.8e-07  elapsed=420s  ETA=519s
+   [mps build] step 4/8  30510/64960 terms (47.0%)  bond=32/32  max_drop=7.8e-07  elapsed=440s  ETA=497s
+   [mps build] step 4/8  31827/64960 terms (49.0%)  bond=32/32  max_drop=7.8e-07  elapsed=460s  ETA=479s
+   [mps build] === Trotter step 4/8 done (471s) ===
+   [mps build] step 5/8  33078/64960 terms (50.9%)  bond=32/32  max_drop=7.8e-07  elapsed=480s  ETA=463s
+   [mps build] step 5/8  34421/64960 terms (53.0%)  bond=32/32  max_drop=7.8e-07  elapsed=500s  ETA=444s
+   [mps build] step 5/8  35879/64960 terms (55.2%)  bond=32/32  max_drop=7.8e-07  elapsed=520s  ETA=422s
+   [mps build] step 5/8  37368/64960 terms (57.5%)  bond=32/32  max_drop=7.8e-07  elapsed=540s  ETA=399s
+   [mps build] step 5/8  38815/64960 terms (59.8%)  bond=32/32  max_drop=7.8e-07  elapsed=560s  ETA=377s
+   [mps build] step 5/8  40099/64960 terms (61.7%)  bond=32/32  max_drop=7.8e-07  elapsed=580s  ETA=360s
+   [mps build] === Trotter step 5/8 done (588s) ===
+   [mps build] step 6/8  41378/64960 terms (63.7%)  bond=32/32  max_drop=7.8e-07  elapsed=600s  ETA=342s
+   [mps build] step 6/8  42728/64960 terms (65.8%)  bond=32/32  max_drop=7.8e-07  elapsed=620s  ETA=323s
+   [mps build] step 6/8  44197/64960 terms (68.0%)  bond=32/32  max_drop=7.8e-07  elapsed=640s  ETA=301s
+   [mps build] step 6/8  45676/64960 terms (70.3%)  bond=32/32  max_drop=7.8e-07  elapsed=660s  ETA=279s
+   [mps build] step 6/8  47111/64960 terms (72.5%)  bond=32/32  max_drop=7.8e-07  elapsed=680s  ETA=258s
+   [mps build] step 6/8  48363/64960 terms (74.5%)  bond=32/32  max_drop=7.8e-07  elapsed=700s  ETA=240s
+   [mps build] === Trotter step 6/8 done (706s) ===
+   [mps build] step 7/8  49618/64960 terms (76.4%)  bond=32/32  max_drop=7.8e-07  elapsed=720s  ETA=223s
+   [mps build] step 7/8  50992/64960 terms (78.5%)  bond=32/32  max_drop=7.8e-07  elapsed=740s  ETA=203s
+   [mps build] step 7/8  52482/64960 terms (80.8%)  bond=32/32  max_drop=7.8e-07  elapsed=760s  ETA=181s
+   [mps build] step 7/8  53936/64960 terms (83.0%)  bond=32/32  max_drop=7.8e-07  elapsed=780s  ETA=159s
+   [mps build] step 7/8  55356/64960 terms (85.2%)  bond=32/32  max_drop=7.8e-07  elapsed=800s  ETA=139s
+   [mps build] step 7/8  56628/64960 terms (87.2%)  bond=32/32  max_drop=7.8e-07  elapsed=820s  ETA=121s
+   [mps build] === Trotter step 7/8 done (824s) ===
+   [mps build] step 8/8  57905/64960 terms (89.1%)  bond=32/32  max_drop=7.8e-07  elapsed=840s  ETA=102s
+   [mps build] step 8/8  59279/64960 terms (91.3%)  bond=32/32  max_drop=7.8e-07  elapsed=860s  ETA=82s
+   [mps build] step 8/8  60767/64960 terms (93.5%)  bond=32/32  max_drop=7.8e-07  elapsed=880s  ETA=61s
+   [mps build] step 8/8  62252/64960 terms (95.8%)  bond=32/32  max_drop=7.8e-07  elapsed=900s  ETA=39s
+   [mps build] step 8/8  63651/64960 terms (98.0%)  bond=32/32  max_drop=7.8e-07  elapsed=920s  ETA=19s
+   [mps build] step 8/8  64865/64960 terms (99.9%)  bond=32/32  max_drop=7.8e-07  elapsed=940s  ETA=1s
+   [mps build] === Trotter step 8/8 done (941s) ===
+   [mps] build done, sampling 50 replicates x 100000 shots ...
+   [seed 1/50] E=83 MF=5.422 e_median=331  elapsed=7s ETA=328s
+   [seed 2/50] E=91 MF=4.945 e_median=331  elapsed=13s ETA=319s
+   [seed 3/50] E=99 MF=4.545 e_median=331  elapsed=20s ETA=313s
+   [seed 5/50] E=83 MF=5.422 e_median=331  elapsed=34s ETA=303s
+   [seed 10/50] E=91 MF=4.945 e_median=331  elapsed=67s ETA=269s
+   [seed 15/50] E=99 MF=4.545 e_median=331  elapsed=101s ETA=235s
+   [seed 20/50] E=91 MF=4.945 e_median=331  elapsed=134s ETA=202s
+   [seed 25/50] E=91 MF=4.945 e_median=331  elapsed=168s ETA=168s
+   [seed 30/50] E=83 MF=5.422 e_median=331  elapsed=202s ETA=134s
+   [seed 35/50] E=99 MF=4.545 e_median=331  elapsed=235s ETA=101s
+   [seed 40/50] E=99 MF=4.545 e_median=331  elapsed=269s ETA=67s
+   [seed 45/50] E=91 MF=4.945 e_median=331  elapsed=302s ETA=34s
+   [seed 50/50] E=99 MF=4.545 e_median=331  elapsed=336s ETA=0s
+N=30 chi=32 ntrot=8  Theta_tot=-0.000884  max_bond=32  max_drop=7.80e-07  build=941.5s
+best seed: E=75  MF=6.0000  (E*=59)
+median(e_median)=331  #reach_opt=0
+wrote dcqo_mps_seeds_n30.json
+[2026-07-02 10:01:02] [consumer] build N=30 done rc=0 -> dcqo_mps_seeds_n30.json
+[2026-07-02 10:01:02] [consumer] build N=31 theta=-0.000857288967942889 start
+   [precompute] light alpha (build_O1 only), theta_tot=-8.57288968e-04 外部指定 — 交換子スキップ
+   [precompute] build_O1 done, n_terms(O1)=8990
+   [mps build] step 1/8  1361/71920 terms (1.9%)  bond=32/32  max_drop=7.2e-07  elapsed=20s  ETA=1038s
+   [mps build] step 1/8  2691/71920 terms (3.7%)  bond=32/32  max_drop=7.3e-07  elapsed=40s  ETA=1030s
+   [mps build] step 1/8  4148/71920 terms (5.8%)  bond=32/32  max_drop=7.3e-07  elapsed=60s  ETA=981s
+   [mps build] step 1/8  5600/71920 terms (7.8%)  bond=32/32  max_drop=7.3e-07  elapsed=80s  ETA=948s
+   [mps build] step 1/8  7013/71920 terms (9.8%)  bond=32/32  max_drop=7.3e-07  elapsed=100s  ETA=927s
+   [mps build] step 1/8  8211/71920 terms (11.4%)  bond=32/32  max_drop=7.3e-07  elapsed=120s  ETA=933s
+   [mps build] === Trotter step 1/8 done (133s) ===
+   [mps build] step 2/8  9430/71920 terms (13.1%)  bond=32/32  max_drop=7.3e-07  elapsed=140s  ETA=929s
+   [mps build] step 2/8  10708/71920 terms (14.9%)  bond=32/32  max_drop=7.3e-07  elapsed=160s  ETA=916s
+   [mps build] step 2/8  12034/71920 terms (16.7%)  bond=32/32  max_drop=7.3e-07  elapsed=180s  ETA=897s
+   [mps build] step 2/8  13491/71920 terms (18.8%)  bond=32/32  max_drop=7.3e-07  elapsed=200s  ETA=867s
+   [mps build] step 2/8  14946/71920 terms (20.8%)  bond=32/32  max_drop=7.3e-07  elapsed=220s  ETA=839s
+   [mps build] step 2/8  16293/71920 terms (22.7%)  bond=32/32  max_drop=7.3e-07  elapsed=240s  ETA=820s
+   [mps build] step 2/8  17493/71920 terms (24.3%)  bond=32/32  max_drop=7.3e-07  elapsed=260s  ETA=810s
+   [mps build] === Trotter step 2/8 done (268s) ===
+   [mps build] step 3/8  18732/71920 terms (26.0%)  bond=32/32  max_drop=7.3e-07  elapsed=280s  ETA=796s
+   [mps build] step 3/8  19975/71920 terms (27.8%)  bond=32/32  max_drop=7.3e-07  elapsed=300s  ETA=781s
+   [mps build] step 3/8  21369/71920 terms (29.7%)  bond=32/32  max_drop=7.3e-07  elapsed=320s  ETA=758s
+   [mps build] step 3/8  22833/71920 terms (31.7%)  bond=32/32  max_drop=7.3e-07  elapsed=340s  ETA=732s
+   [mps build] step 3/8  24225/71920 terms (33.7%)  bond=32/32  max_drop=7.3e-07  elapsed=360s  ETA=709s
+   [mps build] step 3/8  25573/71920 terms (35.6%)  bond=32/32  max_drop=7.3e-07  elapsed=380s  ETA=689s
+   [mps build] step 3/8  26776/71920 terms (37.2%)  bond=32/32  max_drop=7.3e-07  elapsed=400s  ETA=675s
+   [mps build] === Trotter step 3/8 done (404s) ===
+   [mps build] step 4/8  27962/71920 terms (38.9%)  bond=32/32  max_drop=7.3e-07  elapsed=420s  ETA=661s
+   [mps build] step 4/8  29272/71920 terms (40.7%)  bond=32/32  max_drop=7.3e-07  elapsed=440s  ETA=642s
+   [mps build] step 4/8  30695/71920 terms (42.7%)  bond=32/32  max_drop=7.3e-07  elapsed=460s  ETA=618s
+   [mps build] step 4/8  32113/71920 terms (44.7%)  bond=32/32  max_drop=7.3e-07  elapsed=480s  ETA=595s
+   [mps build] step 4/8  33505/71920 terms (46.6%)  bond=32/32  max_drop=7.3e-07  elapsed=500s  ETA=574s
+   [mps build] step 4/8  34832/71920 terms (48.4%)  bond=32/32  max_drop=7.3e-07  elapsed=520s  ETA=554s
+   [mps build] === Trotter step 4/8 done (540s) ===
+   [mps build] step 5/8  36001/71920 terms (50.1%)  bond=32/32  max_drop=7.3e-07  elapsed=540s  ETA=539s
+   [mps build] step 5/8  37223/71920 terms (51.8%)  bond=32/32  max_drop=7.3e-07  elapsed=560s  ETA=522s
+   [mps build] step 5/8  38564/71920 terms (53.6%)  bond=32/32  max_drop=7.3e-07  elapsed=580s  ETA=502s
+   [mps build] step 5/8  39962/71920 terms (55.6%)  bond=32/32  max_drop=7.3e-07  elapsed=601s  ETA=480s
+   [mps build] step 5/8  41428/71920 terms (57.6%)  bond=32/32  max_drop=7.3e-07  elapsed=621s  ETA=457s
+   [mps build] step 5/8  42810/71920 terms (59.5%)  bond=32/32  max_drop=7.3e-07  elapsed=641s  ETA=436s
+   [mps build] step 5/8  44071/71920 terms (61.3%)  bond=32/32  max_drop=7.3e-07  elapsed=661s  ETA=417s
+   [mps build] === Trotter step 5/8 done (676s) ===
+   [mps build] step 6/8  45270/71920 terms (62.9%)  bond=32/32  max_drop=7.3e-07  elapsed=681s  ETA=401s
+   [mps build] step 6/8  46521/71920 terms (64.7%)  bond=32/32  max_drop=7.3e-07  elapsed=701s  ETA=382s
+   [mps build] step 6/8  47840/71920 terms (66.5%)  bond=32/32  max_drop=7.3e-07  elapsed=721s  ETA=363s
+   [mps build] step 6/8  49288/71920 terms (68.5%)  bond=32/32  max_drop=7.3e-07  elapsed=741s  ETA=340s
+   [mps build] step 6/8  50748/71920 terms (70.6%)  bond=32/32  max_drop=7.3e-07  elapsed=761s  ETA=317s
+   [mps build] step 6/8  52061/71920 terms (72.4%)  bond=32/32  max_drop=7.3e-07  elapsed=781s  ETA=298s
+   [mps build] step 6/8  53311/71920 terms (74.1%)  bond=32/32  max_drop=7.3e-07  elapsed=801s  ETA=279s
+   [mps build] === Trotter step 6/8 done (811s) ===
+   [mps build] step 7/8  54527/71920 terms (75.8%)  bond=32/32  max_drop=7.3e-07  elapsed=821s  ETA=262s
+   [mps build] step 7/8  55745/71920 terms (77.5%)  bond=32/32  max_drop=7.3e-07  elapsed=841s  ETA=244s
+   [mps build] step 7/8  57129/71920 terms (79.4%)  bond=32/32  max_drop=7.3e-07  elapsed=861s  ETA=223s
+   [mps build] step 7/8  58581/71920 terms (81.5%)  bond=32/32  max_drop=7.3e-07  elapsed=881s  ETA=201s
+   [mps build] step 7/8  59955/71920 terms (83.4%)  bond=32/32  max_drop=7.3e-07  elapsed=901s  ETA=180s
+   [mps build] step 7/8  61277/71920 terms (85.2%)  bond=32/32  max_drop=7.3e-07  elapsed=921s  ETA=160s
+   [mps build] step 7/8  62462/71920 terms (86.8%)  bond=32/32  max_drop=7.3e-07  elapsed=941s  ETA=142s
+   [mps build] === Trotter step 7/8 done (949s) ===
+   [mps build] step 8/8  63625/71920 terms (88.5%)  bond=32/32  max_drop=7.3e-07  elapsed=961s  ETA=125s
+   [mps build] step 8/8  64900/71920 terms (90.2%)  bond=32/32  max_drop=7.3e-07  elapsed=981s  ETA=106s
+   [mps build] step 8/8  66293/71920 terms (92.2%)  bond=32/32  max_drop=7.3e-07  elapsed=1001s  ETA=85s
+   [mps build] step 8/8  67715/71920 terms (94.2%)  bond=32/32  max_drop=7.3e-07  elapsed=1021s  ETA=63s
+   [mps build] step 8/8  69110/71920 terms (96.1%)  bond=32/32  max_drop=7.3e-07  elapsed=1041s  ETA=42s
+   [mps build] step 8/8  70036/71920 terms (97.4%)  bond=32/32  max_drop=7.3e-07  elapsed=1061s  ETA=29s
+   [mps build] step 8/8  71267/71920 terms (99.1%)  bond=32/32  max_drop=7.3e-07  elapsed=1081s  ETA=10s
+   [mps build] === Trotter step 8/8 done (1092s) ===
+   [mps] build done, sampling 50 replicates x 100000 shots ...
+   [seed 1/50] E=95 MF=5.058 e_median=359  elapsed=7s ETA=352s
+   [seed 2/50] E=99 MF=4.854 e_median=359  elapsed=14s ETA=338s
+   [seed 3/50] E=103 MF=4.665 e_median=359  elapsed=21s ETA=329s
+   [seed 5/50] E=111 MF=4.329 e_median=359  elapsed=35s ETA=318s
+   [seed 10/50] E=103 MF=4.665 e_median=359  elapsed=70s ETA=281s
+   [seed 15/50] E=95 MF=5.058 e_median=359  elapsed=105s ETA=245s
+   [seed 20/50] E=95 MF=5.058 e_median=359  elapsed=140s ETA=210s
+   [seed 25/50] E=95 MF=5.058 e_median=359  elapsed=175s ETA=175s
+   [seed 30/50] E=87 MF=5.523 e_median=359  elapsed=210s ETA=140s
+   [seed 35/50] E=99 MF=4.854 e_median=359  elapsed=245s ETA=105s
+   [seed 40/50] E=115 MF=4.178 e_median=359  elapsed=281s ETA=70s
+   [seed 45/50] E=99 MF=4.854 e_median=359  elapsed=316s ETA=35s
+   [seed 50/50] E=95 MF=5.058 e_median=359  elapsed=351s ETA=0s
+N=31 chi=32 ntrot=8  Theta_tot=-0.000857  max_bond=32  max_drop=7.34e-07  build=1092.4s
+best seed: E=71  MF=6.7676  (E*=67)
+median(e_median)=359  #reach_opt=0
+wrote dcqo_mps_seeds_n31.json
+[2026-07-02 10:25:06] [consumer] build N=31 done rc=0 -> dcqo_mps_seeds_n31.json
+[2026-07-02 10:25:06] [consumer] build N=32 theta=-0.0008325367906627765 start
+   [precompute] light alpha (build_O1 only), theta_tot=-8.32536791e-04 外部指定 — 交換子スキップ
+   [precompute] build_O1 done, n_terms(O1)=9920
+   [mps build] step 1/8  1298/79360 terms (1.6%)  bond=32/32  max_drop=6.7e-07  elapsed=20s  ETA=1204s
+   [mps build] step 1/8  2591/79360 terms (3.3%)  bond=32/32  max_drop=6.9e-07  elapsed=40s  ETA=1186s
+   [mps build] step 1/8  3953/79360 terms (5.0%)  bond=32/32  max_drop=6.9e-07  elapsed=60s  ETA=1145s
+   [mps build] step 1/8  5398/79360 terms (6.8%)  bond=32/32  max_drop=6.9e-07  elapsed=80s  ETA=1097s
+   [mps build] step 1/8  6797/79360 terms (8.6%)  bond=32/32  max_drop=6.9e-07  elapsed=100s  ETA=1068s
+   [mps build] step 1/8  8080/79360 terms (10.2%)  bond=32/32  max_drop=6.9e-07  elapsed=120s  ETA=1059s
+   [mps build] step 1/8  9230/79360 terms (11.6%)  bond=32/32  max_drop=6.9e-07  elapsed=140s  ETA=1064s
+   [mps build] === Trotter step 1/8 done (152s) ===
+   [mps build] step 2/8  10379/79360 terms (13.1%)  bond=32/32  max_drop=6.9e-07  elapsed=160s  ETA=1064s
+   [mps build] step 2/8  11545/79360 terms (14.5%)  bond=32/32  max_drop=6.9e-07  elapsed=180s  ETA=1058s
+   [mps build] step 2/8  12848/79360 terms (16.2%)  bond=32/32  max_drop=6.9e-07  elapsed=200s  ETA=1036s
+   [mps build] step 2/8  14248/79360 terms (18.0%)  bond=32/32  max_drop=6.9e-07  elapsed=220s  ETA=1006s
+   [mps build] step 2/8  15647/79360 terms (19.7%)  bond=32/32  max_drop=6.9e-07  elapsed=240s  ETA=978s
+   [mps build] step 2/8  17032/79360 terms (21.5%)  bond=32/32  max_drop=6.9e-07  elapsed=260s  ETA=952s
+   [mps build] step 2/8  18301/79360 terms (23.1%)  bond=32/32  max_drop=6.9e-07  elapsed=280s  ETA=935s
+   [mps build] step 2/8  19410/79360 terms (24.5%)  bond=32/32  max_drop=6.9e-07  elapsed=300s  ETA=927s
+   [mps build] === Trotter step 2/8 done (308s) ===
+   [mps build] step 3/8  20575/79360 terms (25.9%)  bond=32/32  max_drop=6.9e-07  elapsed=320s  ETA=915s
+   [mps build] step 3/8  21791/79360 terms (27.5%)  bond=32/32  max_drop=6.9e-07  elapsed=340s  ETA=899s
+   [mps build] step 3/8  23040/79360 terms (29.0%)  bond=32/32  max_drop=6.9e-07  elapsed=360s  ETA=881s
+   [mps build] step 3/8  24431/79360 terms (30.8%)  bond=32/32  max_drop=6.9e-07  elapsed=380s  ETA=855s
+   [mps build] step 3/8  25847/79360 terms (32.6%)  bond=32/32  max_drop=6.9e-07  elapsed=400s  ETA=829s
+   [mps build] step 3/8  27159/79360 terms (34.2%)  bond=32/32  max_drop=6.9e-07  elapsed=420s  ETA=808s
+   [mps build] step 3/8  28421/79360 terms (35.8%)  bond=32/32  max_drop=6.9e-07  elapsed=440s  ETA=789s
+   [mps build] step 3/8  29568/79360 terms (37.3%)  bond=32/32  max_drop=6.9e-07  elapsed=460s  ETA=775s
+   [mps build] === Trotter step 3/8 done (464s) ===
+   [mps build] step 4/8  30731/79360 terms (38.7%)  bond=32/32  max_drop=6.9e-07  elapsed=480s  ETA=760s
+   [mps build] step 4/8  31943/79360 terms (40.3%)  bond=32/32  max_drop=6.9e-07  elapsed=500s  ETA=743s
+   [mps build] step 4/8  33245/79360 terms (41.9%)  bond=32/32  max_drop=6.9e-07  elapsed=520s  ETA=722s
+   [mps build] step 4/8  34536/79360 terms (43.5%)  bond=32/32  max_drop=6.9e-07  elapsed=540s  ETA=701s
+   [mps build] step 4/8  35941/79360 terms (45.3%)  bond=32/32  max_drop=6.9e-07  elapsed=560s  ETA=677s
+   [mps build] step 4/8  37280/79360 terms (47.0%)  bond=32/32  max_drop=6.9e-07  elapsed=580s  ETA=655s
+   [mps build] step 4/8  38484/79360 terms (48.5%)  bond=32/32  max_drop=6.9e-07  elapsed=600s  ETA=638s
+   [mps build] step 4/8  39586/79360 terms (49.9%)  bond=32/32  max_drop=6.9e-07  elapsed=620s  ETA=623s
+   [mps build] === Trotter step 4/8 done (621s) ===
+   [mps build] step 5/8  40815/79360 terms (51.4%)  bond=32/32  max_drop=6.9e-07  elapsed=640s  ETA=605s
+   [mps build] step 5/8  42026/79360 terms (53.0%)  bond=32/32  max_drop=6.9e-07  elapsed=660s  ETA=587s
+   [mps build] step 5/8  43381/79360 terms (54.7%)  bond=32/32  max_drop=6.9e-07  elapsed=680s  ETA=564s
+   [mps build] step 5/8  44791/79360 terms (56.4%)  bond=32/32  max_drop=6.9e-07  elapsed=700s  ETA=541s
+   [mps build] step 5/8  46161/79360 terms (58.2%)  bond=32/32  max_drop=6.9e-07  elapsed=720s  ETA=518s
+   [mps build] step 5/8  47482/79360 terms (59.8%)  bond=32/32  max_drop=6.9e-07  elapsed=740s  ETA=497s
+   [mps build] step 5/8  48676/79360 terms (61.3%)  bond=32/32  max_drop=6.9e-07  elapsed=760s  ETA=479s
+   [mps build] === Trotter step 5/8 done (777s) ===
+   [mps build] step 6/8  49796/79360 terms (62.7%)  bond=32/32  max_drop=6.9e-07  elapsed=780s  ETA=463s
+   [mps build] step 6/8  50980/79360 terms (64.2%)  bond=32/32  max_drop=6.9e-07  elapsed=800s  ETA=446s
+   [mps build] step 6/8  52250/79360 terms (65.8%)  bond=32/32  max_drop=6.9e-07  elapsed=820s  ETA=426s
+   [mps build] step 6/8  53612/79360 terms (67.6%)  bond=32/32  max_drop=6.9e-07  elapsed=841s  ETA=404s
+   [mps build] step 6/8  55016/79360 terms (69.3%)  bond=32/32  max_drop=6.9e-07  elapsed=861s  ETA=381s
+   [mps build] step 6/8  56404/79360 terms (71.1%)  bond=32/32  max_drop=6.9e-07  elapsed=881s  ETA=358s
+   [mps build] step 6/8  57704/79360 terms (72.7%)  bond=32/32  max_drop=6.9e-07  elapsed=901s  ETA=338s
+   [mps build] step 6/8  58838/79360 terms (74.1%)  bond=32/32  max_drop=6.9e-07  elapsed=921s  ETA=321s
+   [mps build] === Trotter step 6/8 done (933s) ===
+   [mps build] step 7/8  59984/79360 terms (75.6%)  bond=32/32  max_drop=6.9e-07  elapsed=941s  ETA=304s
+   [mps build] step 7/8  61189/79360 terms (77.1%)  bond=32/32  max_drop=6.9e-07  elapsed=961s  ETA=285s
+   [mps build] step 7/8  62433/79360 terms (78.7%)  bond=32/32  max_drop=6.9e-07  elapsed=981s  ETA=266s
+   [mps build] step 7/8  63818/79360 terms (80.4%)  bond=32/32  max_drop=6.9e-07  elapsed=1001s  ETA=244s
+   [mps build] step 7/8  65249/79360 terms (82.2%)  bond=32/32  max_drop=6.9e-07  elapsed=1021s  ETA=221s
+   [mps build] step 7/8  66543/79360 terms (83.8%)  bond=32/32  max_drop=6.9e-07  elapsed=1041s  ETA=200s
+   [mps build] step 7/8  67806/79360 terms (85.4%)  bond=32/32  max_drop=6.9e-07  elapsed=1061s  ETA=181s
+   [mps build] step 7/8  68989/79360 terms (86.9%)  bond=32/32  max_drop=6.9e-07  elapsed=1081s  ETA=162s
+   [mps build] === Trotter step 7/8 done (1089s) ===
+   [mps build] step 8/8  70127/79360 terms (88.4%)  bond=32/32  max_drop=6.9e-07  elapsed=1101s  ETA=145s
+   [mps build] step 8/8  71332/79360 terms (89.9%)  bond=32/32  max_drop=6.9e-07  elapsed=1121s  ETA=126s
+   [mps build] step 8/8  72657/79360 terms (91.6%)  bond=32/32  max_drop=6.9e-07  elapsed=1141s  ETA=105s
+   [mps build] step 8/8  73996/79360 terms (93.2%)  bond=32/32  max_drop=6.9e-07  elapsed=1161s  ETA=84s
+   [mps build] step 8/8  75399/79360 terms (95.0%)  bond=32/32  max_drop=6.9e-07  elapsed=1181s  ETA=62s
+   [mps build] step 8/8  76749/79360 terms (96.7%)  bond=32/32  max_drop=6.9e-07  elapsed=1201s  ETA=41s
+   [mps build] step 8/8  77974/79360 terms (98.3%)  bond=32/32  max_drop=6.9e-07  elapsed=1221s  ETA=22s
+   [mps build] step 8/8  79146/79360 terms (99.7%)  bond=32/32  max_drop=6.9e-07  elapsed=1241s  ETA=3s
+   [mps build] === Trotter step 8/8 done (1245s) ===
+   [mps] build done, sampling 50 replicates x 100000 shots ...
+   [seed 1/50] E=108 MF=4.741 e_median=384  elapsed=7s ETA=361s
+   [seed 2/50] E=116 MF=4.414 e_median=384  elapsed=15s ETA=362s
+   [seed 3/50] E=116 MF=4.414 e_median=384  elapsed=22s ETA=352s
+   [seed 5/50] E=108 MF=4.741 e_median=384  elapsed=37s ETA=335s
+   [seed 10/50] E=116 MF=4.414 e_median=384  elapsed=74s ETA=295s
+   [seed 15/50] E=104 MF=4.923 e_median=384  elapsed=110s ETA=257s
+   [seed 20/50] E=116 MF=4.414 e_median=384  elapsed=147s ETA=221s
+   [seed 25/50] E=108 MF=4.741 e_median=384  elapsed=184s ETA=184s
+   [seed 30/50] E=108 MF=4.741 e_median=384  elapsed=221s ETA=147s
+   [seed 35/50] E=116 MF=4.414 e_median=384  elapsed=257s ETA=110s
+   [seed 40/50] E=112 MF=4.571 e_median=384  elapsed=294s ETA=74s
+   [seed 45/50] E=116 MF=4.414 e_median=384  elapsed=331s ETA=37s
+   [seed 50/50] E=120 MF=4.267 e_median=384  elapsed=368s ETA=0s
+N=32 chi=32 ntrot=8  Theta_tot=-0.000833  max_bond=32  max_drop=6.93e-07  build=1244.7s
+best seed: E=84  MF=6.0952  (E*=64)
+median(e_median)=384  #reach_opt=0
+wrote dcqo_mps_seeds_n32.json
+[2026-07-02 10:51:58] [consumer] build N=32 done rc=0 -> dcqo_mps_seeds_n32.json
+[2026-07-02 10:51:58] [consumer] build N=33 theta=-0.000809245069631016 start
+   [precompute] light alpha (build_O1 only), theta_tot=-8.09245070e-04 外部指定 — 交換子スキップ
+   [precompute] build_O1 done, n_terms(O1)=10912
+   [mps build] step 1/8  1220/87296 terms (1.4%)  bond=32/32  max_drop=6.4e-07  elapsed=20s  ETA=1412s
+   [mps build] step 1/8  2455/87296 terms (2.8%)  bond=32/32  max_drop=6.5e-07  elapsed=40s  ETA=1383s
+   [mps build] step 1/8  3794/87296 terms (4.3%)  bond=32/32  max_drop=6.5e-07  elapsed=60s  ETA=1321s
+   [mps build] step 1/8  5114/87296 terms (5.9%)  bond=32/32  max_drop=6.5e-07  elapsed=80s  ETA=1286s
+   [mps build] step 1/8  6525/87296 terms (7.5%)  bond=32/32  max_drop=6.5e-07  elapsed=100s  ETA=1238s
+   [mps build] step 1/8  7826/87296 terms (9.0%)  bond=32/32  max_drop=6.5e-07  elapsed=120s  ETA=1219s
+   [mps build] step 1/8  9037/87296 terms (10.4%)  bond=32/32  max_drop=6.5e-07  elapsed=140s  ETA=1213s
+   [mps build] step 1/8  10192/87296 terms (11.7%)  bond=32/32  max_drop=6.5e-07  elapsed=160s  ETA=1211s
+   [mps build] === Trotter step 1/8 done (173s) ===
+   [mps build] step 2/8  11325/87296 terms (13.0%)  bond=32/32  max_drop=6.5e-07  elapsed=180s  ETA=1208s
+   [mps build] step 2/8  12440/87296 terms (14.3%)  bond=32/32  max_drop=6.5e-07  elapsed=200s  ETA=1204s
+   [mps build] step 2/8  13658/87296 terms (15.6%)  bond=32/32  max_drop=6.5e-07  elapsed=220s  ETA=1187s
+   [mps build] step 2/8  14988/87296 terms (17.2%)  bond=32/32  max_drop=6.5e-07  elapsed=240s  ETA=1158s
+   [mps build] step 2/8  16329/87296 terms (18.7%)  bond=32/32  max_drop=6.5e-07  elapsed=260s  ETA=1130s
+   [mps build] step 2/8  17691/87296 terms (20.3%)  bond=32/32  max_drop=6.5e-07  elapsed=280s  ETA=1102s
+   [mps build] step 2/8  18990/87296 terms (21.8%)  bond=32/32  max_drop=6.5e-07  elapsed=300s  ETA=1079s
+   [mps build] step 2/8  20205/87296 terms (23.1%)  bond=32/32  max_drop=6.5e-07  elapsed=320s  ETA=1063s
+   [mps build] step 2/8  21268/87296 terms (24.4%)  bond=32/32  max_drop=6.5e-07  elapsed=340s  ETA=1056s
+   [mps build] === Trotter step 2/8 done (350s) ===
+   [mps build] step 3/8  22421/87296 terms (25.7%)  bond=32/32  max_drop=6.5e-07  elapsed=360s  ETA=1042s
+   [mps build] step 3/8  23541/87296 terms (27.0%)  bond=32/32  max_drop=6.5e-07  elapsed=380s  ETA=1030s
+   [mps build] step 3/8  24774/87296 terms (28.4%)  bond=32/32  max_drop=6.5e-07  elapsed=400s  ETA=1010s
+   [mps build] step 3/8  26122/87296 terms (29.9%)  bond=32/32  max_drop=6.5e-07  elapsed=420s  ETA=984s
+   [mps build] step 3/8  27490/87296 terms (31.5%)  bond=32/32  max_drop=6.5e-07  elapsed=440s  ETA=958s
+   [mps build] step 3/8  28796/87296 terms (33.0%)  bond=32/32  max_drop=6.5e-07  elapsed=460s  ETA=935s
+   [mps build] step 3/8  30135/87296 terms (34.5%)  bond=32/32  max_drop=6.5e-07  elapsed=480s  ETA=911s
+   [mps build] step 3/8  31292/87296 terms (35.8%)  bond=32/32  max_drop=6.5e-07  elapsed=500s  ETA=896s
+   [mps build] step 3/8  32367/87296 terms (37.1%)  bond=32/32  max_drop=6.5e-07  elapsed=520s  ETA=883s
+   [mps build] === Trotter step 3/8 done (527s) ===
+   [mps build] step 4/8  33522/87296 terms (38.4%)  bond=32/32  max_drop=6.5e-07  elapsed=540s  ETA=867s
+   [mps build] step 4/8  34698/87296 terms (39.7%)  bond=32/32  max_drop=6.5e-07  elapsed=560s  ETA=849s
+   [mps build] step 4/8  35919/87296 terms (41.1%)  bond=32/32  max_drop=6.5e-07  elapsed=580s  ETA=830s
+   [mps build] step 4/8  37256/87296 terms (42.7%)  bond=32/32  max_drop=6.5e-07  elapsed=600s  ETA=806s
+   [mps build] step 4/8  38611/87296 terms (44.2%)  bond=32/32  max_drop=6.5e-07  elapsed=620s  ETA=782s
+   [mps build] step 4/8  39964/87296 terms (45.8%)  bond=32/32  max_drop=6.5e-07  elapsed=640s  ETA=758s
+   [mps build] step 4/8  41207/87296 terms (47.2%)  bond=32/32  max_drop=6.5e-07  elapsed=660s  ETA=739s
+   [mps build] step 4/8  42397/87296 terms (48.6%)  bond=32/32  max_drop=6.5e-07  elapsed=680s  ETA=721s
+   [mps build] step 4/8  43454/87296 terms (49.8%)  bond=32/32  max_drop=6.5e-07  elapsed=700s  ETA=707s
+   [mps build] === Trotter step 4/8 done (704s) ===
+   [mps build] step 5/8  44623/87296 terms (51.1%)  bond=32/32  max_drop=6.5e-07  elapsed=720s  ETA=689s
+   [mps build] step 5/8  45787/87296 terms (52.5%)  bond=32/32  max_drop=6.5e-07  elapsed=740s  ETA=671s
+   [mps build] step 5/8  47022/87296 terms (53.9%)  bond=32/32  max_drop=6.5e-07  elapsed=760s  ETA=651s
+   [mps build] step 5/8  48364/87296 terms (55.4%)  bond=32/32  max_drop=6.5e-07  elapsed=781s  ETA=628s
+   [mps build] step 5/8  49737/87296 terms (57.0%)  bond=32/32  max_drop=6.5e-07  elapsed=801s  ETA=605s
+   [mps build] step 5/8  51006/87296 terms (58.4%)  bond=32/32  max_drop=6.5e-07  elapsed=821s  ETA=584s
+   [mps build] step 5/8  52307/87296 terms (59.9%)  bond=32/32  max_drop=6.5e-07  elapsed=841s  ETA=562s
+   [mps build] step 5/8  53441/87296 terms (61.2%)  bond=32/32  max_drop=6.5e-07  elapsed=861s  ETA=545s
+   [mps build] step 5/8  54480/87296 terms (62.4%)  bond=32/32  max_drop=6.5e-07  elapsed=881s  ETA=530s
+   [mps build] === Trotter step 5/8 done (881s) ===
+   [mps build] step 6/8  55656/87296 terms (63.8%)  bond=32/32  max_drop=6.5e-07  elapsed=901s  ETA=512s
+   [mps build] step 6/8  56861/87296 terms (65.1%)  bond=32/32  max_drop=6.5e-07  elapsed=921s  ETA=493s
+   [mps build] step 6/8  58105/87296 terms (66.6%)  bond=32/32  max_drop=6.5e-07  elapsed=941s  ETA=473s
+   [mps build] step 6/8  59457/87296 terms (68.1%)  bond=32/32  max_drop=6.5e-07  elapsed=961s  ETA=450s
+   [mps build] step 6/8  60814/87296 terms (69.7%)  bond=32/32  max_drop=6.5e-07  elapsed=981s  ETA=427s
+   [mps build] step 6/8  62146/87296 terms (71.2%)  bond=32/32  max_drop=6.5e-07  elapsed=1001s  ETA=405s
+   [mps build] step 6/8  63358/87296 terms (72.6%)  bond=32/32  max_drop=6.5e-07  elapsed=1021s  ETA=386s
+   [mps build] step 6/8  64514/87296 terms (73.9%)  bond=32/32  max_drop=6.5e-07  elapsed=1041s  ETA=367s
+   [mps build] === Trotter step 6/8 done (1059s) ===
+   [mps build] step 7/8  65611/87296 terms (75.2%)  bond=32/32  max_drop=6.5e-07  elapsed=1061s  ETA=351s
+   [mps build] step 7/8  66756/87296 terms (76.5%)  bond=32/32  max_drop=6.5e-07  elapsed=1081s  ETA=333s
+   [mps build] step 7/8  67948/87296 terms (77.8%)  bond=32/32  max_drop=6.5e-07  elapsed=1101s  ETA=313s
+   [mps build] step 7/8  69190/87296 terms (79.3%)  bond=32/32  max_drop=6.5e-07  elapsed=1121s  ETA=293s
+   [mps build] step 7/8  70559/87296 terms (80.8%)  bond=32/32  max_drop=6.5e-07  elapsed=1141s  ETA=271s
+   [mps build] step 7/8  71937/87296 terms (82.4%)  bond=32/32  max_drop=6.5e-07  elapsed=1161s  ETA=248s
+   [mps build] step 7/8  73186/87296 terms (83.8%)  bond=32/32  max_drop=6.5e-07  elapsed=1181s  ETA=228s
+   [mps build] step 7/8  74465/87296 terms (85.3%)  bond=32/32  max_drop=6.5e-07  elapsed=1201s  ETA=207s
+   [mps build] step 7/8  75587/87296 terms (86.6%)  bond=32/32  max_drop=6.5e-07  elapsed=1221s  ETA=189s
+   [mps build] === Trotter step 7/8 done (1236s) ===
+   [mps build] step 8/8  76662/87296 terms (87.8%)  bond=32/32  max_drop=6.5e-07  elapsed=1241s  ETA=172s
+   [mps build] step 8/8  77795/87296 terms (89.1%)  bond=32/32  max_drop=6.5e-07  elapsed=1261s  ETA=154s
+   [mps build] step 8/8  79024/87296 terms (90.5%)  bond=32/32  max_drop=6.5e-07  elapsed=1281s  ETA=134s
+   [mps build] step 8/8  80292/87296 terms (92.0%)  bond=32/32  max_drop=6.5e-07  elapsed=1301s  ETA=113s
+   [mps build] step 8/8  81650/87296 terms (93.5%)  bond=32/32  max_drop=6.5e-07  elapsed=1321s  ETA=91s
+   [mps build] step 8/8  82997/87296 terms (95.1%)  bond=32/32  max_drop=6.5e-07  elapsed=1341s  ETA=69s
+   [mps build] step 8/8  84313/87296 terms (96.6%)  bond=32/32  max_drop=6.5e-07  elapsed=1361s  ETA=48s
+   [mps build] step 8/8  85496/87296 terms (97.9%)  bond=32/32  max_drop=6.5e-07  elapsed=1381s  ETA=29s
+   [mps build] step 8/8  86624/87296 terms (99.2%)  bond=32/32  max_drop=6.5e-07  elapsed=1401s  ETA=11s
+   [mps build] === Trotter step 8/8 done (1414s) ===
+   [mps] build done, sampling 50 replicates x 100000 shots ...
+   [seed 1/50] E=108 MF=5.042 e_median=420  elapsed=8s ETA=397s
+   [seed 2/50] E=88 MF=6.188 e_median=420  elapsed=16s ETA=376s
+   [seed 3/50] E=128 MF=4.254 e_median=420  elapsed=23s ETA=364s
+   [seed 5/50] E=116 MF=4.694 e_median=420  elapsed=39s ETA=349s
+   [seed 10/50] E=116 MF=4.694 e_median=420  elapsed=78s ETA=311s
+   [seed 15/50] E=124 MF=4.391 e_median=420  elapsed=116s ETA=271s
+   [seed 20/50] E=128 MF=4.254 e_median=420  elapsed=155s ETA=232s
+   [seed 25/50] E=108 MF=5.042 e_median=420  elapsed=193s ETA=193s
+   [seed 30/50] E=112 MF=4.862 e_median=420  elapsed=231s ETA=154s
+   [seed 35/50] E=120 MF=4.537 e_median=420  elapsed=269s ETA=115s
+   [seed 40/50] E=120 MF=4.537 e_median=420  elapsed=307s ETA=77s
+   [seed 45/50] E=116 MF=4.694 e_median=420  elapsed=345s ETA=38s
+   [seed 50/50] E=128 MF=4.254 e_median=420  elapsed=384s ETA=0s
+N=33 chi=32 ntrot=8  Theta_tot=-0.000809  max_bond=32  max_drop=6.55e-07  build=1413.6s
+best seed: E=88  MF=6.1875  (E*=64)
+median(e_median)=420  #reach_opt=0
+wrote dcqo_mps_seeds_n33.json
+[2026-07-02 11:21:55] [consumer] build N=33 done rc=0 -> dcqo_mps_seeds_n33.json
+[2026-07-02 11:21:55] [consumer] build N=34 theta=-0.0007872915427115638 start
+   [precompute] light alpha (build_O1 only), theta_tot=-7.87291543e-04 外部指定 — 交換子スキップ
+   [precompute] build_O1 done, n_terms(O1)=11968
+   [mps build] step 1/8  1195/95744 terms (1.2%)  bond=32/32  max_drop=6.2e-07  elapsed=20s  ETA=1583s
+   [mps build] step 1/8  2344/95744 terms (2.4%)  bond=32/32  max_drop=6.2e-07  elapsed=40s  ETA=1595s
+   [mps build] step 1/8  3624/95744 terms (3.8%)  bond=32/32  max_drop=6.2e-07  elapsed=60s  ETA=1526s
+   [mps build] step 1/8  4952/95744 terms (5.2%)  bond=32/32  max_drop=6.2e-07  elapsed=80s  ETA=1467s
+   [mps build] step 1/8  6261/95744 terms (6.5%)  bond=32/32  max_drop=6.2e-07  elapsed=100s  ETA=1430s
+   [mps build] step 1/8  7661/95744 terms (8.0%)  bond=32/32  max_drop=6.2e-07  elapsed=120s  ETA=1380s
+   [mps build] step 1/8  8905/95744 terms (9.3%)  bond=32/32  max_drop=6.2e-07  elapsed=140s  ETA=1366s
+   [mps build] step 1/8  10052/95744 terms (10.5%)  bond=32/32  max_drop=6.2e-07  elapsed=160s  ETA=1365s
+   [mps build] step 1/8  11189/95744 terms (11.7%)  bond=32/32  max_drop=6.2e-07  elapsed=180s  ETA=1361s
+   [mps build] === Trotter step 1/8 done (195s) ===
+   [mps build] step 2/8  12237/95744 terms (12.8%)  bond=32/32  max_drop=6.2e-07  elapsed=200s  ETA=1366s
+   [mps build] step 2/8  13366/95744 terms (14.0%)  bond=32/32  max_drop=6.2e-07  elapsed=220s  ETA=1357s
+   [mps build] step 2/8  14499/95744 terms (15.1%)  bond=32/32  max_drop=6.2e-07  elapsed=240s  ETA=1346s
+   [mps build] step 2/8  15754/95744 terms (16.5%)  bond=32/32  max_drop=6.2e-07  elapsed=260s  ETA=1321s
+   [mps build] step 2/8  17047/95744 terms (17.8%)  bond=32/32  max_drop=6.2e-07  elapsed=280s  ETA=1293s
+   [mps build] step 2/8  18385/95744 terms (19.2%)  bond=32/32  max_drop=6.2e-07  elapsed=300s  ETA=1263s
+   [mps build] step 2/8  19706/95744 terms (20.6%)  bond=32/32  max_drop=6.2e-07  elapsed=320s  ETA=1236s
+   [mps build] step 2/8  20943/95744 terms (21.9%)  bond=32/32  max_drop=6.2e-07  elapsed=340s  ETA=1215s
+   [mps build] step 2/8  22124/95744 terms (23.1%)  bond=32/32  max_drop=6.2e-07  elapsed=360s  ETA=1199s
+   [mps build] step 2/8  23207/95744 terms (24.2%)  bond=32/32  max_drop=6.2e-07  elapsed=380s  ETA=1188s
+   [mps build] === Trotter step 2/8 done (394s) ===
+   [mps build] step 3/8  24309/95744 terms (25.4%)  bond=32/32  max_drop=6.2e-07  elapsed=400s  ETA=1176s
+   [mps build] step 3/8  25390/95744 terms (26.5%)  bond=32/32  max_drop=6.2e-07  elapsed=420s  ETA=1164s
+   [mps build] step 3/8  26556/95744 terms (27.7%)  bond=32/32  max_drop=6.2e-07  elapsed=440s  ETA=1147s
+   [mps build] step 3/8  27801/95744 terms (29.0%)  bond=32/32  max_drop=6.2e-07  elapsed=460s  ETA=1125s
+   [mps build] step 3/8  29090/95744 terms (30.4%)  bond=32/32  max_drop=6.2e-07  elapsed=480s  ETA=1100s
+   [mps build] step 3/8  30461/95744 terms (31.8%)  bond=32/32  max_drop=6.2e-07  elapsed=500s  ETA=1072s
+   [mps build] step 3/8  31753/95744 terms (33.2%)  bond=32/32  max_drop=6.2e-07  elapsed=520s  ETA=1049s
+   [mps build] step 3/8  33001/95744 terms (34.5%)  bond=32/32  max_drop=6.2e-07  elapsed=540s  ETA=1027s
+   [mps build] step 3/8  34212/95744 terms (35.7%)  bond=32/32  max_drop=6.2e-07  elapsed=560s  ETA=1008s
+   [mps build] step 3/8  35263/95744 terms (36.8%)  bond=32/32  max_drop=6.2e-07  elapsed=580s  ETA=995s
+   [mps build] === Trotter step 3/8 done (592s) ===
+   [mps build] step 4/8  36370/95744 terms (38.0%)  bond=32/32  max_drop=6.2e-07  elapsed=600s  ETA=980s
+   [mps build] step 4/8  37478/95744 terms (39.1%)  bond=32/32  max_drop=6.2e-07  elapsed=620s  ETA=964s
+   [mps build] step 4/8  38659/95744 terms (40.4%)  bond=32/32  max_drop=6.2e-07  elapsed=640s  ETA=946s
+   [mps build] step 4/8  39910/95744 terms (41.7%)  bond=32/32  max_drop=6.2e-07  elapsed=660s  ETA=924s
+   [mps build] step 4/8  41246/95744 terms (43.1%)  bond=32/32  max_drop=6.2e-07  elapsed=680s  ETA=899s
+   [mps build] step 4/8  42547/95744 terms (44.4%)  bond=32/32  max_drop=6.2e-07  elapsed=700s  ETA=876s
+   [mps build] step 4/8  43831/95744 terms (45.8%)  bond=32/32  max_drop=6.2e-07  elapsed=721s  ETA=853s
+   [mps build] step 4/8  45103/95744 terms (47.1%)  bond=32/32  max_drop=6.2e-07  elapsed=741s  ETA=832s
+   [mps build] step 4/8  46240/95744 terms (48.3%)  bond=32/32  max_drop=6.2e-07  elapsed=761s  ETA=814s
+   [mps build] step 4/8  47295/95744 terms (49.4%)  bond=32/32  max_drop=6.2e-07  elapsed=781s  ETA=800s
+   [mps build] === Trotter step 4/8 done (791s) ===
+   [mps build] step 5/8  48393/95744 terms (50.5%)  bond=32/32  max_drop=6.2e-07  elapsed=801s  ETA=783s
+   [mps build] step 5/8  49523/95744 terms (51.7%)  bond=32/32  max_drop=6.2e-07  elapsed=821s  ETA=766s
+   [mps build] step 5/8  50683/95744 terms (52.9%)  bond=32/32  max_drop=6.2e-07  elapsed=841s  ETA=747s
+   [mps build] step 5/8  51955/95744 terms (54.3%)  bond=32/32  max_drop=6.2e-07  elapsed=861s  ETA=725s
+   [mps build] step 5/8  53271/95744 terms (55.6%)  bond=32/32  max_drop=6.2e-07  elapsed=881s  ETA=702s
+   [mps build] step 5/8  54569/95744 terms (57.0%)  bond=32/32  max_drop=6.2e-07  elapsed=901s  ETA=680s
+   [mps build] step 5/8  55936/95744 terms (58.4%)  bond=32/32  max_drop=6.2e-07  elapsed=921s  ETA=655s
+   [mps build] step 5/8  57148/95744 terms (59.7%)  bond=32/32  max_drop=6.2e-07  elapsed=941s  ETA=635s
+   [mps build] step 5/8  58269/95744 terms (60.9%)  bond=32/32  max_drop=6.2e-07  elapsed=961s  ETA=618s
+   [mps build] step 5/8  59363/95744 terms (62.0%)  bond=32/32  max_drop=6.2e-07  elapsed=981s  ETA=601s
+   [mps build] === Trotter step 5/8 done (990s) ===
+   [mps build] step 6/8  60445/95744 terms (63.1%)  bond=32/32  max_drop=6.2e-07  elapsed=1001s  ETA=584s
+   [mps build] step 6/8  61549/95744 terms (64.3%)  bond=32/32  max_drop=6.2e-07  elapsed=1021s  ETA=567s
+   [mps build] step 6/8  62726/95744 terms (65.5%)  bond=32/32  max_drop=6.2e-07  elapsed=1041s  ETA=548s
+   [mps build] step 6/8  64002/95744 terms (66.8%)  bond=32/32  max_drop=6.2e-07  elapsed=1061s  ETA=526s
+   [mps build] step 6/8  65287/95744 terms (68.2%)  bond=32/32  max_drop=6.2e-07  elapsed=1081s  ETA=504s
+   [mps build] step 6/8  66638/95744 terms (69.6%)  bond=32/32  max_drop=6.2e-07  elapsed=1101s  ETA=481s
+   [mps build] step 6/8  67953/95744 terms (71.0%)  bond=32/32  max_drop=6.2e-07  elapsed=1121s  ETA=458s
+   [mps build] step 6/8  69151/95744 terms (72.2%)  bond=32/32  max_drop=6.2e-07  elapsed=1141s  ETA=439s
+   [mps build] step 6/8  70303/95744 terms (73.4%)  bond=32/32  max_drop=6.2e-07  elapsed=1161s  ETA=420s
+   [mps build] step 6/8  71366/95744 terms (74.5%)  bond=32/32  max_drop=6.2e-07  elapsed=1181s  ETA=403s
+   [mps build] === Trotter step 6/8 done (1189s) ===
+   [mps build] step 7/8  72466/95744 terms (75.7%)  bond=32/32  max_drop=6.2e-07  elapsed=1201s  ETA=386s
+   [mps build] step 7/8  73584/95744 terms (76.9%)  bond=32/32  max_drop=6.2e-07  elapsed=1221s  ETA=368s
+   [mps build] step 7/8  74775/95744 terms (78.1%)  bond=32/32  max_drop=6.2e-07  elapsed=1241s  ETA=348s
+   [mps build] step 7/8  76019/95744 terms (79.4%)  bond=32/32  max_drop=6.2e-07  elapsed=1261s  ETA=327s
+   [mps build] step 7/8  77331/95744 terms (80.8%)  bond=32/32  max_drop=6.2e-07  elapsed=1281s  ETA=305s
+   [mps build] step 7/8  78707/95744 terms (82.2%)  bond=32/32  max_drop=6.2e-07  elapsed=1301s  ETA=282s
+   [mps build] step 7/8  79960/95744 terms (83.5%)  bond=32/32  max_drop=6.2e-07  elapsed=1321s  ETA=261s
+   [mps build] step 7/8  81188/95744 terms (84.8%)  bond=32/32  max_drop=6.2e-07  elapsed=1341s  ETA=240s
+   [mps build] step 7/8  82371/95744 terms (86.0%)  bond=32/32  max_drop=6.2e-07  elapsed=1361s  ETA=221s
+   [mps build] step 7/8  83363/95744 terms (87.1%)  bond=32/32  max_drop=6.2e-07  elapsed=1381s  ETA=205s
+   [mps build] === Trotter step 7/8 done (1388s) ===
+   [mps build] step 8/8  84496/95744 terms (88.3%)  bond=32/32  max_drop=6.2e-07  elapsed=1401s  ETA=186s
+   [mps build] step 8/8  85597/95744 terms (89.4%)  bond=32/32  max_drop=6.2e-07  elapsed=1421s  ETA=168s
+   [mps build] step 8/8  86778/95744 terms (90.6%)  bond=32/32  max_drop=6.2e-07  elapsed=1441s  ETA=149s
+   [mps build] step 8/8  88049/95744 terms (92.0%)  bond=32/32  max_drop=6.2e-07  elapsed=1461s  ETA=128s
+   [mps build] step 8/8  89385/95744 terms (93.4%)  bond=32/32  max_drop=6.2e-07  elapsed=1481s  ETA=105s
+   [mps build] step 8/8  90703/95744 terms (94.7%)  bond=32/32  max_drop=6.2e-07  elapsed=1501s  ETA=83s
+   [mps build] step 8/8  91983/95744 terms (96.1%)  bond=32/32  max_drop=6.2e-07  elapsed=1521s  ETA=62s
+   [mps build] step 8/8  93235/95744 terms (97.4%)  bond=32/32  max_drop=6.2e-07  elapsed=1541s  ETA=41s
+   [mps build] step 8/8  94318/95744 terms (98.5%)  bond=32/32  max_drop=6.2e-07  elapsed=1561s  ETA=24s
+   [mps build] step 8/8  95326/95744 terms (99.6%)  bond=32/32  max_drop=6.2e-07  elapsed=1581s  ETA=7s
+   [mps build] === Trotter step 8/8 done (1589s) ===
+   [mps] build done, sampling 50 replicates x 100000 shots ...
+   [seed 1/50] E=137 MF=4.219 e_median=449  elapsed=8s ETA=404s
+   [seed 2/50] E=137 MF=4.219 e_median=449  elapsed=16s ETA=390s
+   [seed 3/50] E=129 MF=4.481 e_median=449  elapsed=24s ETA=379s
+   [seed 5/50] E=137 MF=4.219 e_median=449  elapsed=40s ETA=363s
+   [seed 10/50] E=137 MF=4.219 e_median=449  elapsed=80s ETA=321s
+   [seed 15/50] E=121 MF=4.777 e_median=449  elapsed=120s ETA=281s
+   [seed 20/50] E=129 MF=4.481 e_median=449  elapsed=161s ETA=241s
+   [seed 25/50] E=129 MF=4.481 e_median=449  elapsed=201s ETA=201s
+   [seed 30/50] E=129 MF=4.481 e_median=449  elapsed=241s ETA=161s
+   [seed 35/50] E=137 MF=4.219 e_median=449  elapsed=281s ETA=120s
+   [seed 40/50] E=129 MF=4.481 e_median=449  elapsed=321s ETA=80s
+   [seed 45/50] E=129 MF=4.481 e_median=449  elapsed=361s ETA=40s
+   [seed 50/50] E=97 MF=5.959 e_median=449  elapsed=401s ETA=0s
+N=34 chi=32 ntrot=8  Theta_tot=-0.000787  max_bond=32  max_drop=6.20e-07  build=1588.6s
+best seed: E=97  MF=5.9588  (E*=65)
+median(e_median)=449  #reach_opt=0
+wrote dcqo_mps_seeds_n34.json
+[2026-07-02 11:55:06] [consumer] build N=34 done rc=0 -> dcqo_mps_seeds_n34.json
+[2026-07-02 11:55:06] [consumer] build N=35 theta=-0.0007665729118292128 start
+   [precompute] light alpha (build_O1 only), theta_tot=-7.66572912e-04 外部指定 — 交換子スキップ
+   [precompute] build_O1 done, n_terms(O1)=13090
+   [mps build] step 1/8  1168/104720 terms (1.1%)  bond=32/32  max_drop=5.9e-07  elapsed=20s  ETA=1774s
+   [mps build] step 1/8  2281/104720 terms (2.2%)  bond=32/32  max_drop=5.9e-07  elapsed=40s  ETA=1798s
+   [mps build] step 1/8  3441/104720 terms (3.3%)  bond=32/32  max_drop=5.9e-07  elapsed=60s  ETA=1768s
+   [mps build] step 1/8  4701/104720 terms (4.5%)  bond=32/32  max_drop=5.9e-07  elapsed=80s  ETA=1703s
+   [mps build] step 1/8  5998/104720 terms (5.7%)  bond=32/32  max_drop=5.9e-07  elapsed=100s  ETA=1647s
+   [mps build] step 1/8  7256/104720 terms (6.9%)  bond=32/32  max_drop=5.9e-07  elapsed=120s  ETA=1613s
+   [mps build] step 1/8  8453/104720 terms (8.1%)  bond=32/32  max_drop=5.9e-07  elapsed=140s  ETA=1595s
+   [mps build] step 1/8  9676/104720 terms (9.2%)  bond=32/32  max_drop=5.9e-07  elapsed=160s  ETA=1572s
+   [mps build] step 1/8  10761/104720 terms (10.3%)  bond=32/32  max_drop=5.9e-07  elapsed=180s  ETA=1572s
+   [mps build] step 1/8  11840/104720 terms (11.3%)  bond=32/32  max_drop=5.9e-07  elapsed=200s  ETA=1570s
+   [mps build] step 1/8  12859/104720 terms (12.3%)  bond=32/32  max_drop=5.9e-07  elapsed=220s  ETA=1572s
+   [mps build] === Trotter step 1/8 done (225s) ===
+   [mps build] step 2/8  13894/104720 terms (13.3%)  bond=32/32  max_drop=5.9e-07  elapsed=240s  ETA=1570s
+   [mps build] step 2/8  14961/104720 terms (14.3%)  bond=32/32  max_drop=5.9e-07  elapsed=260s  ETA=1561s
+   [mps build] step 2/8  16091/104720 terms (15.4%)  bond=32/32  max_drop=5.9e-07  elapsed=280s  ETA=1543s
+   [mps build] step 2/8  17239/104720 terms (16.5%)  bond=32/32  max_drop=5.9e-07  elapsed=300s  ETA=1523s
+   [mps build] step 2/8  18465/104720 terms (17.6%)  bond=32/32  max_drop=5.9e-07  elapsed=320s  ETA=1496s
+   [mps build] step 2/8  19746/104720 terms (18.9%)  bond=32/32  max_drop=5.9e-07  elapsed=340s  ETA=1464s
+   [mps build] step 2/8  20975/104720 terms (20.0%)  bond=32/32  max_drop=5.9e-07  elapsed=360s  ETA=1438s
+   [mps build] step 2/8  22210/104720 terms (21.2%)  bond=32/32  max_drop=5.9e-07  elapsed=380s  ETA=1412s
+   [mps build] step 2/8  23394/104720 terms (22.3%)  bond=32/32  max_drop=5.9e-07  elapsed=400s  ETA=1391s
+   [mps build] step 2/8  24470/104720 terms (23.4%)  bond=32/32  max_drop=5.9e-07  elapsed=420s  ETA=1378s
+   [mps build] step 2/8  25496/104720 terms (24.3%)  bond=32/32  max_drop=5.9e-07  elapsed=440s  ETA=1368s
+   [mps build] === Trotter step 2/8 done (453s) ===
+   [mps build] step 3/8  26570/104720 terms (25.4%)  bond=32/32  max_drop=5.9e-07  elapsed=460s  ETA=1354s
+   [mps build] step 3/8  27589/104720 terms (26.3%)  bond=32/32  max_drop=5.9e-07  elapsed=480s  ETA=1343s
+   [mps build] step 3/8  28648/104720 terms (27.4%)  bond=32/32  max_drop=5.9e-07  elapsed=500s  ETA=1328s
+   [mps build] step 3/8  29815/104720 terms (28.5%)  bond=32/32  max_drop=5.9e-07  elapsed=520s  ETA=1307s
+   [mps build] step 3/8  31001/104720 terms (29.6%)  bond=32/32  max_drop=5.9e-07  elapsed=540s  ETA=1285s
+   [mps build] step 3/8  32272/104720 terms (30.8%)  bond=32/32  max_drop=5.9e-07  elapsed=560s  ETA=1258s
+   [mps build] step 3/8  33555/104720 terms (32.0%)  bond=32/32  max_drop=5.9e-07  elapsed=580s  ETA=1231s
+   [mps build] step 3/8  34782/104720 terms (33.2%)  bond=32/32  max_drop=5.9e-07  elapsed=600s  ETA=1207s
+   [mps build] step 3/8  35993/104720 terms (34.4%)  bond=32/32  max_drop=5.9e-07  elapsed=620s  ETA=1184s
+   [mps build] step 3/8  37130/104720 terms (35.5%)  bond=32/32  max_drop=5.9e-07  elapsed=640s  ETA=1166s
+   [mps build] step 3/8  38148/104720 terms (36.4%)  bond=32/32  max_drop=5.9e-07  elapsed=660s  ETA=1152s
+   [mps build] step 3/8  39119/104720 terms (37.4%)  bond=32/32  max_drop=5.9e-07  elapsed=680s  ETA=1141s
+   [mps build] === Trotter step 3/8 done (683s) ===
+   [mps build] step 4/8  40220/104720 terms (38.4%)  bond=32/32  max_drop=5.9e-07  elapsed=700s  ETA=1123s
+   [mps build] step 4/8  41262/104720 terms (39.4%)  bond=32/32  max_drop=5.9e-07  elapsed=720s  ETA=1108s
+   [mps build] step 4/8  42411/104720 terms (40.5%)  bond=32/32  max_drop=5.9e-07  elapsed=740s  ETA=1088s
+   [mps build] step 4/8  43639/104720 terms (41.7%)  bond=32/32  max_drop=5.9e-07  elapsed=760s  ETA=1064s
+   [mps build] step 4/8  44868/104720 terms (42.8%)  bond=32/32  max_drop=5.9e-07  elapsed=780s  ETA=1041s
+   [mps build] step 4/8  46156/104720 terms (44.1%)  bond=32/32  max_drop=5.9e-07  elapsed=800s  ETA=1016s
+   [mps build] step 4/8  47427/104720 terms (45.3%)  bond=32/32  max_drop=5.9e-07  elapsed=820s  ETA=991s
+   [mps build] step 4/8  48629/104720 terms (46.4%)  bond=32/32  max_drop=5.9e-07  elapsed=840s  ETA=969s
+   [mps build] step 4/8  49799/104720 terms (47.6%)  bond=32/32  max_drop=5.9e-07  elapsed=860s  ETA=949s
+   [mps build] step 4/8  50884/104720 terms (48.6%)  bond=32/32  max_drop=5.9e-07  elapsed=880s  ETA=932s
+   [mps build] step 4/8  51849/104720 terms (49.5%)  bond=32/32  max_drop=5.9e-07  elapsed=900s  ETA=918s
+   [mps build] === Trotter step 4/8 done (911s) ===
+   [mps build] step 5/8  52886/104720 terms (50.5%)  bond=32/32  max_drop=5.9e-07  elapsed=921s  ETA=902s
+   [mps build] step 5/8  53933/104720 terms (51.5%)  bond=32/32  max_drop=5.9e-07  elapsed=941s  ETA=886s
+   [mps build] step 5/8  55017/104720 terms (52.5%)  bond=32/32  max_drop=5.9e-07  elapsed=961s  ETA=868s
+   [mps build] step 5/8  56195/104720 terms (53.7%)  bond=32/32  max_drop=5.9e-07  elapsed=981s  ETA=847s
+   [mps build] step 5/8  57430/104720 terms (54.8%)  bond=32/32  max_drop=5.9e-07  elapsed=1001s  ETA=824s
+   [mps build] step 5/8  58654/104720 terms (56.0%)  bond=32/32  max_drop=5.9e-07  elapsed=1021s  ETA=802s
+   [mps build] step 5/8  59841/104720 terms (57.1%)  bond=32/32  max_drop=5.9e-07  elapsed=1041s  ETA=780s
+   [mps build] step 5/8  60979/104720 terms (58.2%)  bond=32/32  max_drop=5.9e-07  elapsed=1061s  ETA=761s
+   [mps build] step 5/8  62177/104720 terms (59.4%)  bond=32/32  max_drop=5.9e-07  elapsed=1081s  ETA=739s
+   [mps build] step 5/8  63297/104720 terms (60.4%)  bond=32/32  max_drop=5.9e-07  elapsed=1101s  ETA=720s
+   [mps build] step 5/8  64341/104720 terms (61.4%)  bond=32/32  max_drop=5.9e-07  elapsed=1121s  ETA=703s
+   [mps build] step 5/8  65309/104720 terms (62.4%)  bond=32/32  max_drop=5.9e-07  elapsed=1141s  ETA=688s
+   [mps build] === Trotter step 5/8 done (1143s) ===
+   [mps build] step 6/8  66352/104720 terms (63.4%)  bond=32/32  max_drop=5.9e-07  elapsed=1161s  ETA=671s
+   [mps build] step 6/8  67440/104720 terms (64.4%)  bond=32/32  max_drop=5.9e-07  elapsed=1181s  ETA=653s
+   [mps build] step 6/8  68578/104720 terms (65.5%)  bond=32/32  max_drop=5.9e-07  elapsed=1201s  ETA=633s
+   [mps build] step 6/8  69738/104720 terms (66.6%)  bond=32/32  max_drop=5.9e-07  elapsed=1221s  ETA=612s
+   [mps build] step 6/8  70996/104720 terms (67.8%)  bond=32/32  max_drop=5.9e-07  elapsed=1241s  ETA=589s
+   [mps build] step 6/8  72284/104720 terms (69.0%)  bond=32/32  max_drop=5.9e-07  elapsed=1261s  ETA=566s
+   [mps build] step 6/8  73499/104720 terms (70.2%)  bond=32/32  max_drop=5.9e-07  elapsed=1281s  ETA=544s
+   [mps build] step 6/8  74732/104720 terms (71.4%)  bond=32/32  max_drop=5.9e-07  elapsed=1301s  ETA=522s
+   [mps build] step 6/8  75903/104720 terms (72.5%)  bond=32/32  max_drop=5.9e-07  elapsed=1321s  ETA=501s
+   [mps build] step 6/8  76933/104720 terms (73.5%)  bond=32/32  max_drop=5.9e-07  elapsed=1341s  ETA=484s
+   [mps build] step 6/8  77865/104720 terms (74.4%)  bond=32/32  max_drop=5.9e-07  elapsed=1361s  ETA=469s
+   [mps build] === Trotter step 6/8 done (1379s) ===
+   [mps build] step 7/8  78684/104720 terms (75.1%)  bond=32/32  max_drop=5.9e-07  elapsed=1381s  ETA=457s
+   [mps build] step 7/8  79689/104720 terms (76.1%)  bond=32/32  max_drop=5.9e-07  elapsed=1401s  ETA=440s
+   [mps build] step 7/8  80759/104720 terms (77.1%)  bond=32/32  max_drop=5.9e-07  elapsed=1421s  ETA=422s
+   [mps build] step 7/8  81914/104720 terms (78.2%)  bond=32/32  max_drop=5.9e-07  elapsed=1441s  ETA=401s
+   [mps build] step 7/8  83074/104720 terms (79.3%)  bond=32/32  max_drop=5.9e-07  elapsed=1461s  ETA=381s
+   [mps build] step 7/8  84328/104720 terms (80.5%)  bond=32/32  max_drop=5.9e-07  elapsed=1481s  ETA=358s
+   [mps build] step 7/8  85602/104720 terms (81.7%)  bond=32/32  max_drop=5.9e-07  elapsed=1501s  ETA=335s
+   [mps build] step 7/8  86819/104720 terms (82.9%)  bond=32/32  max_drop=5.9e-07  elapsed=1521s  ETA=314s
+   [mps build] step 7/8  88032/104720 terms (84.1%)  bond=32/32  max_drop=5.9e-07  elapsed=1541s  ETA=292s
+   [mps build] step 7/8  89188/104720 terms (85.2%)  bond=32/32  max_drop=5.9e-07  elapsed=1561s  ETA=272s
+   [mps build] step 7/8  90235/104720 terms (86.2%)  bond=32/32  max_drop=5.9e-07  elapsed=1581s  ETA=254s
+   [mps build] step 7/8  91235/104720 terms (87.1%)  bond=32/32  max_drop=5.9e-07  elapsed=1601s  ETA=237s
+   [mps build] === Trotter step 7/8 done (1608s) ===
+   [mps build] step 8/8  92318/104720 terms (88.2%)  bond=32/32  max_drop=5.9e-07  elapsed=1621s  ETA=218s
+   [mps build] step 8/8  93337/104720 terms (89.1%)  bond=32/32  max_drop=5.9e-07  elapsed=1641s  ETA=200s
+   [mps build] step 8/8  94457/104720 terms (90.2%)  bond=32/32  max_drop=5.9e-07  elapsed=1661s  ETA=180s
+   [mps build] step 8/8  95644/104720 terms (91.3%)  bond=32/32  max_drop=5.9e-07  elapsed=1681s  ETA=160s
+   [mps build] step 8/8  96854/104720 terms (92.5%)  bond=32/32  max_drop=5.9e-07  elapsed=1701s  ETA=138s
+   [mps build] step 8/8  98131/104720 terms (93.7%)  bond=32/32  max_drop=5.9e-07  elapsed=1721s  ETA=116s
+   [mps build] step 8/8  99405/104720 terms (94.9%)  bond=32/32  max_drop=5.9e-07  elapsed=1741s  ETA=93s
+   [mps build] step 8/8  100619/104720 terms (96.1%)  bond=32/32  max_drop=5.9e-07  elapsed=1761s  ETA=72s
+   [mps build] step 8/8  101812/104720 terms (97.2%)  bond=32/32  max_drop=5.9e-07  elapsed=1781s  ETA=51s
+   [mps build] step 8/8  102918/104720 terms (98.3%)  bond=32/32  max_drop=5.9e-07  elapsed=1801s  ETA=32s
+   [mps build] step 8/8  103911/104720 terms (99.2%)  bond=32/32  max_drop=5.9e-07  elapsed=1821s  ETA=14s
+   [mps build] === Trotter step 8/8 done (1837s) ===
+   [mps] build done, sampling 50 replicates x 100000 shots ...
+   [seed 1/50] E=133 MF=4.605 e_median=485  elapsed=8s ETA=412s
+   [seed 2/50] E=149 MF=4.111 e_median=485  elapsed=17s ETA=403s
+   [seed 3/50] E=145 MF=4.224 e_median=485  elapsed=25s ETA=392s
+   [seed 5/50] E=145 MF=4.224 e_median=485  elapsed=42s ETA=375s
+   [seed 10/50] E=149 MF=4.111 e_median=485  elapsed=83s ETA=333s
+   [seed 15/50] E=137 MF=4.471 e_median=485  elapsed=125s ETA=291s
+   [seed 20/50] E=137 MF=4.471 e_median=485  elapsed=166s ETA=249s
+   [seed 25/50] E=149 MF=4.111 e_median=485  elapsed=208s ETA=208s
+   [seed 30/50] E=121 MF=5.062 e_median=485  elapsed=250s ETA=166s
+   [seed 35/50] E=141 MF=4.344 e_median=485  elapsed=291s ETA=125s
+   [seed 40/50] E=133 MF=4.605 e_median=485  elapsed=333s ETA=83s
+   [seed 45/50] E=141 MF=4.344 e_median=485  elapsed=375s ETA=42s
+   [seed 50/50] E=133 MF=4.605 e_median=485  elapsed=416s ETA=0s
+N=35 chi=32 ntrot=8  Theta_tot=-0.000767  max_bond=32  max_drop=5.88e-07  build=1837.3s
+best seed: E=93  MF=6.5860  (E*=73)
+median(e_median)=485  #reach_opt=0
+wrote dcqo_mps_seeds_n35.json
+[2026-07-02 12:32:40] [consumer] build N=35 done rc=0 -> dcqo_mps_seeds_n35.json
+[2026-07-02 12:32:40] [consumer] build N=36 theta=-0.0007469528925265397 start
+   [precompute] light alpha (build_O1 only), theta_tot=-7.46952893e-04 外部指定 — 交換子スキップ
+   [precompute] build_O1 done, n_terms(O1)=14280
+   [mps build] step 1/8  1132/114240 terms (1.0%)  bond=32/32  max_drop=5.6e-07  elapsed=20s  ETA=1999s
+   [mps build] step 1/8  2169/114240 terms (1.9%)  bond=32/32  max_drop=5.6e-07  elapsed=40s  ETA=2072s
+   [mps build] step 1/8  3240/114240 terms (2.8%)  bond=32/32  max_drop=5.6e-07  elapsed=60s  ETA=2059s
+   [mps build] step 1/8  4262/114240 terms (3.7%)  bond=32/32  max_drop=5.6e-07  elapsed=80s  ETA=2068s
+   [mps build] step 1/8  4713/114240 terms (4.1%)  bond=32/32  max_drop=5.6e-07  elapsed=100s  ETA=2329s
+   [mps build] step 1/8  5468/114240 terms (4.8%)  bond=32/32  max_drop=5.6e-07  elapsed=120s  ETA=2391s
+   [mps build] step 1/8  6650/114240 terms (5.8%)  bond=32/32  max_drop=5.6e-07  elapsed=140s  ETA=2269s
+   [mps build] step 1/8  7864/114240 terms (6.9%)  bond=32/32  max_drop=5.6e-07  elapsed=160s  ETA=2168s
+   [mps build] step 1/8  9073/114240 terms (7.9%)  bond=32/32  max_drop=5.6e-07  elapsed=180s  ETA=2089s
+   [mps build] step 1/8  10200/114240 terms (8.9%)  bond=32/32  max_drop=5.6e-07  elapsed=200s  ETA=2043s
+   [mps build] step 1/8  11319/114240 terms (9.9%)  bond=32/32  max_drop=5.6e-07  elapsed=220s  ETA=2003s
+   [mps build] step 1/8  12386/114240 terms (10.8%)  bond=32/32  max_drop=5.6e-07  elapsed=240s  ETA=1976s
+   [mps build] step 1/8  13389/114240 terms (11.7%)  bond=32/32  max_drop=5.6e-07  elapsed=260s  ETA=1961s
+   [mps build] === Trotter step 1/8 done (279s) ===
+   [mps build] step 2/8  14360/114240 terms (12.6%)  bond=32/32  max_drop=5.6e-07  elapsed=280s  ETA=1950s
+   [mps build] step 2/8  15325/114240 terms (13.4%)  bond=32/32  max_drop=5.6e-07  elapsed=300s  ETA=1939s
+   [mps build] step 2/8  16318/114240 terms (14.3%)  bond=32/32  max_drop=5.6e-07  elapsed=320s  ETA=1922s
+   [mps build] step 2/8  17418/114240 terms (15.2%)  bond=32/32  max_drop=5.6e-07  elapsed=340s  ETA=1892s
+   [mps build] step 2/8  18521/114240 terms (16.2%)  bond=32/32  max_drop=5.6e-07  elapsed=360s  ETA=1862s
+   [mps build] step 2/8  19706/114240 terms (17.2%)  bond=32/32  max_drop=5.6e-07  elapsed=380s  ETA=1825s
+   [mps build] step 2/8  20913/114240 terms (18.3%)  bond=32/32  max_drop=5.6e-07  elapsed=400s  ETA=1787s
+   [mps build] step 2/8  22114/114240 terms (19.4%)  bond=32/32  max_drop=5.6e-07  elapsed=420s  ETA=1751s
+   [mps build] step 2/8  23353/114240 terms (20.4%)  bond=32/32  max_drop=5.6e-07  elapsed=440s  ETA=1714s
+   [mps build] step 2/8  24501/114240 terms (21.4%)  bond=32/32  max_drop=5.6e-07  elapsed=460s  ETA=1686s
+   [mps build] step 2/8  25588/114240 terms (22.4%)  bond=32/32  max_drop=5.6e-07  elapsed=480s  ETA=1665s
+   [mps build] step 2/8  26669/114240 terms (23.3%)  bond=32/32  max_drop=5.6e-07  elapsed=500s  ETA=1643s
+   [mps build] step 2/8  27668/114240 terms (24.2%)  bond=32/32  max_drop=5.6e-07  elapsed=520s  ETA=1628s
+   [mps build] === Trotter step 2/8 done (540s) ===
+   [mps build] step 3/8  28610/114240 terms (25.0%)  bond=32/32  max_drop=5.6e-07  elapsed=540s  ETA=1618s
+   [mps build] step 3/8  29619/114240 terms (25.9%)  bond=32/32  max_drop=5.6e-07  elapsed=560s  ETA=1601s
+   [mps build] step 3/8  30618/114240 terms (26.8%)  bond=32/32  max_drop=5.6e-07  elapsed=581s  ETA=1585s
+   [mps build] step 3/8  31700/114240 terms (27.7%)  bond=32/32  max_drop=5.6e-07  elapsed=601s  ETA=1564s
+   [mps build] step 3/8  32823/114240 terms (28.7%)  bond=32/32  max_drop=5.6e-07  elapsed=621s  ETA=1539s
+   [mps build] step 3/8  34038/114240 terms (29.8%)  bond=32/32  max_drop=5.6e-07  elapsed=641s  ETA=1509s
+   [mps build] step 3/8  35210/114240 terms (30.8%)  bond=32/32  max_drop=5.6e-07  elapsed=661s  ETA=1483s
+   [mps build] step 3/8  36431/114240 terms (31.9%)  bond=32/32  max_drop=5.6e-07  elapsed=681s  ETA=1454s
+   [mps build] step 3/8  37669/114240 terms (33.0%)  bond=32/32  max_drop=5.6e-07  elapsed=701s  ETA=1424s
+   [mps build] step 3/8  38792/114240 terms (34.0%)  bond=32/32  max_drop=5.6e-07  elapsed=721s  ETA=1401s
+   [mps build] step 3/8  39895/114240 terms (34.9%)  bond=32/32  max_drop=5.6e-07  elapsed=741s  ETA=1380s
+   [mps build] step 3/8  40976/114240 terms (35.9%)  bond=32/32  max_drop=5.6e-07  elapsed=761s  ETA=1360s
+   [mps build] step 3/8  41961/114240 terms (36.7%)  bond=32/32  max_drop=5.6e-07  elapsed=781s  ETA=1345s
+   [mps build] === Trotter step 3/8 done (799s) ===
+   [mps build] step 4/8  42940/114240 terms (37.6%)  bond=32/32  max_drop=5.6e-07  elapsed=801s  ETA=1329s
+   [mps build] step 4/8  43939/114240 terms (38.5%)  bond=32/32  max_drop=5.6e-07  elapsed=821s  ETA=1313s
+   [mps build] step 4/8  44904/114240 terms (39.3%)  bond=32/32  max_drop=5.6e-07  elapsed=841s  ETA=1298s
+   [mps build] step 4/8  46012/114240 terms (40.3%)  bond=32/32  max_drop=5.6e-07  elapsed=861s  ETA=1276s
+   [mps build] step 4/8  47147/114240 terms (41.3%)  bond=32/32  max_drop=5.6e-07  elapsed=881s  ETA=1253s
+   [mps build] step 4/8  48329/114240 terms (42.3%)  bond=32/32  max_drop=5.6e-07  elapsed=901s  ETA=1228s
+   [mps build] step 4/8  49534/114240 terms (43.4%)  bond=32/32  max_drop=5.6e-07  elapsed=921s  ETA=1203s
+   [mps build] step 4/8  50742/114240 terms (44.4%)  bond=32/32  max_drop=5.6e-07  elapsed=941s  ETA=1177s
+   [mps build] step 4/8  51952/114240 terms (45.5%)  bond=32/32  max_drop=5.6e-07  elapsed=961s  ETA=1152s
+   [mps build] step 4/8  53148/114240 terms (46.5%)  bond=32/32  max_drop=5.6e-07  elapsed=981s  ETA=1127s
+   [mps build] step 4/8  54212/114240 terms (47.5%)  bond=32/32  max_drop=5.6e-07  elapsed=1001s  ETA=1108s
+   [mps build] step 4/8  55261/114240 terms (48.4%)  bond=32/32  max_drop=5.6e-07  elapsed=1021s  ETA=1089s
+   [mps build] step 4/8  56262/114240 terms (49.2%)  bond=32/32  max_drop=5.6e-07  elapsed=1041s  ETA=1072s
+   [mps build] === Trotter step 4/8 done (1059s) ===
+   [mps build] step 5/8  57251/114240 terms (50.1%)  bond=32/32  max_drop=5.6e-07  elapsed=1061s  ETA=1056s
+   [mps build] step 5/8  58202/114240 terms (50.9%)  bond=32/32  max_drop=5.6e-07  elapsed=1081s  ETA=1041s
+   [mps build] step 5/8  59220/114240 terms (51.8%)  bond=32/32  max_drop=5.6e-07  elapsed=1101s  ETA=1023s
+   [mps build] step 5/8  60304/114240 terms (52.8%)  bond=32/32  max_drop=5.6e-07  elapsed=1121s  ETA=1002s
+   [mps build] step 5/8  61408/114240 terms (53.8%)  bond=32/32  max_drop=5.6e-07  elapsed=1141s  ETA=981s
+   [mps build] step 5/8  62608/114240 terms (54.8%)  bond=32/32  max_drop=5.6e-07  elapsed=1161s  ETA=957s
+   [mps build] step 5/8  63811/114240 terms (55.9%)  bond=32/32  max_drop=5.6e-07  elapsed=1181s  ETA=933s
+   [mps build] step 5/8  64991/114240 terms (56.9%)  bond=32/32  max_drop=5.6e-07  elapsed=1201s  ETA=910s
+   [mps build] step 5/8  66227/114240 terms (58.0%)  bond=32/32  max_drop=5.6e-07  elapsed=1221s  ETA=885s
+   [mps build] step 5/8  67330/114240 terms (58.9%)  bond=32/32  max_drop=5.6e-07  elapsed=1241s  ETA=864s
+   [mps build] step 5/8  68415/114240 terms (59.9%)  bond=32/32  max_drop=5.6e-07  elapsed=1261s  ETA=845s
+   [mps build] step 5/8  69498/114240 terms (60.8%)  bond=32/32  max_drop=5.6e-07  elapsed=1281s  ETA=825s
+   [mps build] step 5/8  70499/114240 terms (61.7%)  bond=32/32  max_drop=5.6e-07  elapsed=1301s  ETA=807s
+   [mps build] === Trotter step 5/8 done (1321s) ===
+   [mps build] step 6/8  71437/114240 terms (62.5%)  bond=32/32  max_drop=5.6e-07  elapsed=1321s  ETA=791s
+   [mps build] step 6/8  72430/114240 terms (63.4%)  bond=32/32  max_drop=5.6e-07  elapsed=1341s  ETA=774s
+   [mps build] step 6/8  73435/114240 terms (64.3%)  bond=32/32  max_drop=5.6e-07  elapsed=1361s  ETA=756s
+   [mps build] step 6/8  74507/114240 terms (65.2%)  bond=32/32  max_drop=5.6e-07  elapsed=1381s  ETA=736s
+   [mps build] step 6/8  75633/114240 terms (66.2%)  bond=32/32  max_drop=5.6e-07  elapsed=1401s  ETA=715s
+   [mps build] step 6/8  76821/114240 terms (67.2%)  bond=32/32  max_drop=5.6e-07  elapsed=1421s  ETA=692s
+   [mps build] step 6/8  77993/114240 terms (68.3%)  bond=32/32  max_drop=5.6e-07  elapsed=1441s  ETA=670s
+   [mps build] step 6/8  79232/114240 terms (69.4%)  bond=32/32  max_drop=5.6e-07  elapsed=1461s  ETA=645s
+   [mps build] step 6/8  80430/114240 terms (70.4%)  bond=32/32  max_drop=5.6e-07  elapsed=1481s  ETA=623s
+   [mps build] step 6/8  81513/114240 terms (71.4%)  bond=32/32  max_drop=5.6e-07  elapsed=1501s  ETA=603s
+   [mps build] step 6/8  82663/114240 terms (72.4%)  bond=32/32  max_drop=5.6e-07  elapsed=1521s  ETA=581s
+   [mps build] step 6/8  83759/114240 terms (73.3%)  bond=32/32  max_drop=5.6e-07  elapsed=1541s  ETA=561s
+   [mps build] step 6/8  84698/114240 terms (74.1%)  bond=32/32  max_drop=5.6e-07  elapsed=1561s  ETA=544s
+   [mps build] step 6/8  85661/114240 terms (75.0%)  bond=32/32  max_drop=5.6e-07  elapsed=1581s  ETA=527s
+   [mps build] === Trotter step 6/8 done (1581s) ===
+   [mps build] step 7/8  86682/114240 terms (75.9%)  bond=32/32  max_drop=5.6e-07  elapsed=1601s  ETA=509s
+   [mps build] step 7/8  87676/114240 terms (76.7%)  bond=32/32  max_drop=5.6e-07  elapsed=1621s  ETA=491s
+   [mps build] step 7/8  88748/114240 terms (77.7%)  bond=32/32  max_drop=5.6e-07  elapsed=1641s  ETA=471s
+   [mps build] step 7/8  89887/114240 terms (78.7%)  bond=32/32  max_drop=5.6e-07  elapsed=1661s  ETA=450s
+   [mps build] step 7/8  91048/114240 terms (79.7%)  bond=32/32  max_drop=5.6e-07  elapsed=1681s  ETA=428s
+   [mps build] step 7/8  92243/114240 terms (80.7%)  bond=32/32  max_drop=5.6e-07  elapsed=1701s  ETA=406s
+   [mps build] step 7/8  93489/114240 terms (81.8%)  bond=32/32  max_drop=5.6e-07  elapsed=1721s  ETA=382s
+   [mps build] step 7/8  94718/114240 terms (82.9%)  bond=32/32  max_drop=5.6e-07  elapsed=1741s  ETA=359s
+   [mps build] step 7/8  95848/114240 terms (83.9%)  bond=32/32  max_drop=5.6e-07  elapsed=1761s  ETA=338s
+   [mps build] step 7/8  96963/114240 terms (84.9%)  bond=32/32  max_drop=5.6e-07  elapsed=1781s  ETA=317s
+   [mps build] step 7/8  98034/114240 terms (85.8%)  bond=32/32  max_drop=5.6e-07  elapsed=1801s  ETA=298s
+   [mps build] step 7/8  99011/114240 terms (86.7%)  bond=32/32  max_drop=5.6e-07  elapsed=1821s  ETA=280s
+   [mps build] === Trotter step 7/8 done (1841s) ===
+   [mps build] step 8/8  99996/114240 terms (87.5%)  bond=32/32  max_drop=5.6e-07  elapsed=1841s  ETA=262s
+   [mps build] step 8/8  100966/114240 terms (88.4%)  bond=32/32  max_drop=5.6e-07  elapsed=1861s  ETA=245s
+   [mps build] step 8/8  101980/114240 terms (89.3%)  bond=32/32  max_drop=5.6e-07  elapsed=1881s  ETA=226s
+   [mps build] step 8/8  103064/114240 terms (90.2%)  bond=32/32  max_drop=5.6e-07  elapsed=1901s  ETA=206s
+   [mps build] step 8/8  104174/114240 terms (91.2%)  bond=32/32  max_drop=5.6e-07  elapsed=1921s  ETA=186s
+   [mps build] step 8/8  105365/114240 terms (92.2%)  bond=32/32  max_drop=5.6e-07  elapsed=1941s  ETA=164s
+   [mps build] step 8/8  106558/114240 terms (93.3%)  bond=32/32  max_drop=5.6e-07  elapsed=1961s  ETA=141s
+   [mps build] step 8/8  107793/114240 terms (94.4%)  bond=32/32  max_drop=5.6e-07  elapsed=1981s  ETA=118s
+   [mps build] step 8/8  109014/114240 terms (95.4%)  bond=32/32  max_drop=5.6e-07  elapsed=2001s  ETA=96s
+   [mps build] step 8/8  110146/114240 terms (96.4%)  bond=32/32  max_drop=5.6e-07  elapsed=2021s  ETA=75s
+   [mps build] step 8/8  111278/114240 terms (97.4%)  bond=32/32  max_drop=5.6e-07  elapsed=2041s  ETA=54s
+   [mps build] step 8/8  112344/114240 terms (98.3%)  bond=32/32  max_drop=5.6e-07  elapsed=2061s  ETA=35s
+   [mps build] step 8/8  113341/114240 terms (99.2%)  bond=32/32  max_drop=5.6e-07  elapsed=2081s  ETA=17s
+   [mps build] === Trotter step 8/8 done (2100s) ===
+   [mps] build done, sampling 50 replicates x 100000 shots ...
+   [seed 1/50] E=150 MF=4.320 e_median=518  elapsed=9s ETA=436s
+   [seed 2/50] E=162 MF=4.000 e_median=518  elapsed=18s ETA=423s
+   [seed 3/50] E=150 MF=4.320 e_median=518  elapsed=26s ETA=411s
+   [seed 5/50] E=150 MF=4.320 e_median=518  elapsed=44s ETA=392s
+   [seed 10/50] E=182 MF=3.560 e_median=518  elapsed=87s ETA=349s
+   [seed 15/50] E=154 MF=4.208 e_median=518  elapsed=131s ETA=305s
+   [seed 20/50] E=154 MF=4.208 e_median=518  elapsed=174s ETA=261s
+   [seed 25/50] E=162 MF=4.000 e_median=518  elapsed=217s ETA=217s
+   [seed 30/50] E=134 MF=4.836 e_median=518  elapsed=260s ETA=174s
+   [seed 35/50] E=154 MF=4.208 e_median=518  elapsed=304s ETA=130s
+   [seed 40/50] E=158 MF=4.101 e_median=518  elapsed=347s ETA=87s
+   [seed 45/50] E=166 MF=3.904 e_median=518  elapsed=390s ETA=43s
+   [seed 50/50] E=162 MF=4.000 e_median=518  elapsed=434s ETA=0s
+N=36 chi=32 ntrot=8  Theta_tot=-0.000747  max_bond=32  max_drop=5.58e-07  build=2100.3s
+best seed: E=134  MF=4.8358  (E*=82)
+median(e_median)=518  #reach_opt=0
+wrote dcqo_mps_seeds_n36.json
+[2026-07-02 13:14:54] [consumer] build N=36 done rc=0 -> dcqo_mps_seeds_n36.json
+[2026-07-02 13:14:54] [consumer] build N=37 theta=-0.0007283636938642214 start
+   [precompute] light alpha (build_O1 only), theta_tot=-7.28363694e-04 外部指定 — 交換子スキップ
+   [precompute] build_O1 done, n_terms(O1)=15540
+   [mps build] step 1/8  1095/124320 terms (0.9%)  bond=32/32  max_drop=5.3e-07  elapsed=20s  ETA=2251s
+   [mps build] step 1/8  2119/124320 terms (1.7%)  bond=32/32  max_drop=5.3e-07  elapsed=40s  ETA=2308s
+   [mps build] step 1/8  3159/124320 terms (2.5%)  bond=32/32  max_drop=5.3e-07  elapsed=60s  ETA=2303s
+   [mps build] step 1/8  4295/124320 terms (3.5%)  bond=32/32  max_drop=5.3e-07  elapsed=80s  ETA=2237s
+   [mps build] step 1/8  5453/124320 terms (4.4%)  bond=32/32  max_drop=5.3e-07  elapsed=100s  ETA=2181s
+   [mps build] step 1/8  6639/124320 terms (5.3%)  bond=32/32  max_drop=5.3e-07  elapsed=120s  ETA=2128s
+   [mps build] step 1/8  7841/124320 terms (6.3%)  bond=32/32  max_drop=5.3e-07  elapsed=140s  ETA=2081s
+   [mps build] step 1/8  9099/124320 terms (7.3%)  bond=32/32  max_drop=5.3e-07  elapsed=160s  ETA=2027s
+   [mps build] step 1/8  10196/124320 terms (8.2%)  bond=32/32  max_drop=5.3e-07  elapsed=180s  ETA=2016s
+   [mps build] step 1/8  11402/124320 terms (9.2%)  bond=32/32  max_drop=5.3e-07  elapsed=200s  ETA=1982s
+   [mps build] step 1/8  12445/124320 terms (10.0%)  bond=32/32  max_drop=5.3e-07  elapsed=220s  ETA=1979s
+   [mps build] step 1/8  13435/124320 terms (10.8%)  bond=32/32  max_drop=5.3e-07  elapsed=240s  ETA=1982s
+   [mps build] step 1/8  14043/124320 terms (11.3%)  bond=32/32  max_drop=5.3e-07  elapsed=260s  ETA=2043s
+   [mps build] step 1/8  14993/124320 terms (12.1%)  bond=32/32  max_drop=5.3e-07  elapsed=280s  ETA=2043s
+   [mps build] === Trotter step 1/8 done (292s) ===
+   [mps build] step 2/8  15964/124320 terms (12.8%)  bond=32/32  max_drop=5.3e-07  elapsed=300s  ETA=2038s
+   [mps build] step 2/8  16921/124320 terms (13.6%)  bond=32/32  max_drop=5.3e-07  elapsed=320s  ETA=2032s
+   [mps build] step 2/8  17968/124320 terms (14.5%)  bond=32/32  max_drop=5.3e-07  elapsed=340s  ETA=2014s
+   [mps build] step 2/8  18979/124320 terms (15.3%)  bond=32/32  max_drop=5.3e-07  elapsed=360s  ETA=2000s
+   [mps build] step 2/8  20128/124320 terms (16.2%)  bond=32/32  max_drop=5.3e-07  elapsed=380s  ETA=1968s
+   [mps build] step 2/8  21305/124320 terms (17.1%)  bond=32/32  max_drop=5.3e-07  elapsed=400s  ETA=1935s
+   [mps build] step 2/8  22435/124320 terms (18.0%)  bond=32/32  max_drop=5.3e-07  elapsed=420s  ETA=1909s
+   [mps build] step 2/8  23683/124320 terms (19.1%)  bond=32/32  max_drop=5.3e-07  elapsed=440s  ETA=1871s
+   [mps build] step 2/8  24818/124320 terms (20.0%)  bond=32/32  max_drop=5.3e-07  elapsed=460s  ETA=1845s
+   [mps build] step 2/8  26019/124320 terms (20.9%)  bond=32/32  max_drop=5.3e-07  elapsed=480s  ETA=1815s
+   [mps build] step 2/8  27097/124320 terms (21.8%)  bond=32/32  max_drop=5.3e-07  elapsed=500s  ETA=1795s
+   [mps build] step 2/8  28234/124320 terms (22.7%)  bond=32/32  max_drop=5.3e-07  elapsed=520s  ETA=1771s
+   [mps build] step 2/8  29176/124320 terms (23.5%)  bond=32/32  max_drop=5.3e-07  elapsed=540s  ETA=1762s
+   [mps build] step 2/8  30169/124320 terms (24.3%)  bond=32/32  max_drop=5.3e-07  elapsed=560s  ETA=1749s
+   [mps build] step 2/8  31034/124320 terms (25.0%)  bond=32/32  max_drop=5.3e-07  elapsed=580s  ETA=1745s
+   [mps build] === Trotter step 2/8 done (581s) ===
+   [mps build] step 3/8  32026/124320 terms (25.8%)  bond=32/32  max_drop=5.3e-07  elapsed=600s  ETA=1730s
+   [mps build] step 3/8  33024/124320 terms (26.6%)  bond=32/32  max_drop=5.3e-07  elapsed=620s  ETA=1715s
+   [mps build] step 3/8  34049/124320 terms (27.4%)  bond=32/32  max_drop=5.3e-07  elapsed=640s  ETA=1698s
+   [mps build] step 3/8  35118/124320 terms (28.2%)  bond=32/32  max_drop=5.3e-07  elapsed=660s  ETA=1677s
+   [mps build] step 3/8  36268/124320 terms (29.2%)  bond=32/32  max_drop=5.3e-07  elapsed=680s  ETA=1652s
+   [mps build] step 3/8  37438/124320 terms (30.1%)  bond=32/32  max_drop=5.3e-07  elapsed=700s  ETA=1625s
+   [mps build] step 3/8  38637/124320 terms (31.1%)  bond=32/32  max_drop=5.3e-07  elapsed=720s  ETA=1598s
+   [mps build] step 3/8  39813/124320 terms (32.0%)  bond=32/32  max_drop=5.3e-07  elapsed=740s  ETA=1572s
+   [mps build] step 3/8  41039/124320 terms (33.0%)  bond=32/32  max_drop=5.3e-07  elapsed=760s  ETA=1543s
+   [mps build] step 3/8  42159/124320 terms (33.9%)  bond=32/32  max_drop=5.3e-07  elapsed=780s  ETA=1521s
+   [mps build] step 3/8  43289/124320 terms (34.8%)  bond=32/32  max_drop=5.3e-07  elapsed=800s  ETA=1498s
+   [mps build] step 3/8  44299/124320 terms (35.6%)  bond=32/32  max_drop=5.3e-07  elapsed=821s  ETA=1482s
+   [mps build] step 3/8  45297/124320 terms (36.4%)  bond=32/32  max_drop=5.3e-07  elapsed=841s  ETA=1466s
+   [mps build] step 3/8  46149/124320 terms (37.1%)  bond=32/32  max_drop=5.3e-07  elapsed=861s  ETA=1458s
+   [mps build] === Trotter step 3/8 done (870s) ===
+   [mps build] step 4/8  47169/124320 terms (37.9%)  bond=32/32  max_drop=5.3e-07  elapsed=881s  ETA=1440s
+   [mps build] step 4/8  48154/124320 terms (38.7%)  bond=32/32  max_drop=5.3e-07  elapsed=901s  ETA=1424s
+   [mps build] step 4/8  49134/124320 terms (39.5%)  bond=32/32  max_drop=5.3e-07  elapsed=921s  ETA=1409s
+   [mps build] step 4/8  50211/124320 terms (40.4%)  bond=32/32  max_drop=5.3e-07  elapsed=941s  ETA=1388s
+   [mps build] step 4/8  51342/124320 terms (41.3%)  bond=32/32  max_drop=5.3e-07  elapsed=961s  ETA=1365s
+   [mps build] step 4/8  52469/124320 terms (42.2%)  bond=32/32  max_drop=5.3e-07  elapsed=981s  ETA=1343s
+   [mps build] step 4/8  53668/124320 terms (43.2%)  bond=32/32  max_drop=5.3e-07  elapsed=1001s  ETA=1317s
+   [mps build] step 4/8  54878/124320 terms (44.1%)  bond=32/32  max_drop=5.3e-07  elapsed=1021s  ETA=1292s
+   [mps build] step 4/8  56041/124320 terms (45.1%)  bond=32/32  max_drop=5.3e-07  elapsed=1041s  ETA=1268s
+   [mps build] step 4/8  57213/124320 terms (46.0%)  bond=32/32  max_drop=5.3e-07  elapsed=1061s  ETA=1244s
+   [mps build] step 4/8  58370/124320 terms (47.0%)  bond=32/32  max_drop=5.3e-07  elapsed=1081s  ETA=1221s
+   [mps build] step 4/8  59384/124320 terms (47.8%)  bond=32/32  max_drop=5.3e-07  elapsed=1101s  ETA=1204s
+   [mps build] step 4/8  60385/124320 terms (48.6%)  bond=32/32  max_drop=5.3e-07  elapsed=1121s  ETA=1187s
+   [mps build] step 4/8  61331/124320 terms (49.3%)  bond=32/32  max_drop=5.3e-07  elapsed=1141s  ETA=1172s
+   [mps build] === Trotter step 4/8 done (1159s) ===
+   [mps build] step 5/8  62258/124320 terms (50.1%)  bond=32/32  max_drop=5.3e-07  elapsed=1161s  ETA=1157s
+   [mps build] step 5/8  63228/124320 terms (50.9%)  bond=32/32  max_drop=5.3e-07  elapsed=1181s  ETA=1141s
+   [mps build] step 5/8  64235/124320 terms (51.7%)  bond=32/32  max_drop=5.3e-07  elapsed=1201s  ETA=1123s
+   [mps build] step 5/8  65246/124320 terms (52.5%)  bond=32/32  max_drop=5.3e-07  elapsed=1221s  ETA=1105s
+   [mps build] step 5/8  66358/124320 terms (53.4%)  bond=32/32  max_drop=5.3e-07  elapsed=1241s  ETA=1084s
+   [mps build] step 5/8  67521/124320 terms (54.3%)  bond=32/32  max_drop=5.3e-07  elapsed=1261s  ETA=1061s
+   [mps build] step 5/8  68663/124320 terms (55.2%)  bond=32/32  max_drop=5.3e-07  elapsed=1281s  ETA=1038s
+   [mps build] step 5/8  69895/124320 terms (56.2%)  bond=32/32  max_drop=5.3e-07  elapsed=1301s  ETA=1013s
+   [mps build] step 5/8  71090/124320 terms (57.2%)  bond=32/32  max_drop=5.3e-07  elapsed=1321s  ETA=989s
+   [mps build] step 5/8  72257/124320 terms (58.1%)  bond=32/32  max_drop=5.3e-07  elapsed=1341s  ETA=966s
+   [mps build] step 5/8  73379/124320 terms (59.0%)  bond=32/32  max_drop=5.3e-07  elapsed=1361s  ETA=945s
+   [mps build] step 5/8  74504/124320 terms (59.9%)  bond=32/32  max_drop=5.3e-07  elapsed=1381s  ETA=923s
+   [mps build] step 5/8  75497/124320 terms (60.7%)  bond=32/32  max_drop=5.3e-07  elapsed=1401s  ETA=906s
+   [mps build] step 5/8  76486/124320 terms (61.5%)  bond=32/32  max_drop=5.3e-07  elapsed=1421s  ETA=889s
+   [mps build] step 5/8  77439/124320 terms (62.3%)  bond=32/32  max_drop=5.3e-07  elapsed=1441s  ETA=872s
+   [mps build] === Trotter step 5/8 done (1446s) ===
+   [mps build] step 6/8  78399/124320 terms (63.1%)  bond=32/32  max_drop=5.3e-07  elapsed=1461s  ETA=856s
+   [mps build] step 6/8  79398/124320 terms (63.9%)  bond=32/32  max_drop=5.3e-07  elapsed=1481s  ETA=838s
+   [mps build] step 6/8  80424/124320 terms (64.7%)  bond=32/32  max_drop=5.3e-07  elapsed=1501s  ETA=819s
+   [mps build] step 6/8  81475/124320 terms (65.5%)  bond=32/32  max_drop=5.3e-07  elapsed=1521s  ETA=800s
+   [mps build] step 6/8  82610/124320 terms (66.4%)  bond=32/32  max_drop=5.3e-07  elapsed=1541s  ETA=778s
+   [mps build] step 6/8  83780/124320 terms (67.4%)  bond=32/32  max_drop=5.3e-07  elapsed=1561s  ETA=755s
+   [mps build] step 6/8  84953/124320 terms (68.3%)  bond=32/32  max_drop=5.3e-07  elapsed=1581s  ETA=733s
+   [mps build] step 6/8  86148/124320 terms (69.3%)  bond=32/32  max_drop=5.3e-07  elapsed=1601s  ETA=709s
+   [mps build] step 6/8  87352/124320 terms (70.3%)  bond=32/32  max_drop=5.3e-07  elapsed=1621s  ETA=686s
+   [mps build] step 6/8  88455/124320 terms (71.2%)  bond=32/32  max_drop=5.3e-07  elapsed=1641s  ETA=665s
+   [mps build] step 6/8  89611/124320 terms (72.1%)  bond=32/32  max_drop=5.3e-07  elapsed=1661s  ETA=643s
+   [mps build] step 6/8  90663/124320 terms (72.9%)  bond=32/32  max_drop=5.3e-07  elapsed=1681s  ETA=624s
+   [mps build] step 6/8  91630/124320 terms (73.7%)  bond=32/32  max_drop=5.3e-07  elapsed=1701s  ETA=607s
+   [mps build] step 6/8  92571/124320 terms (74.5%)  bond=32/32  max_drop=5.3e-07  elapsed=1721s  ETA=590s
+   [mps build] === Trotter step 6/8 done (1735s) ===
+   [mps build] step 7/8  93536/124320 terms (75.2%)  bond=32/32  max_drop=5.3e-07  elapsed=1741s  ETA=573s
+   [mps build] step 7/8  94508/124320 terms (76.0%)  bond=32/32  max_drop=5.3e-07  elapsed=1761s  ETA=555s
+   [mps build] step 7/8  95494/124320 terms (76.8%)  bond=32/32  max_drop=5.3e-07  elapsed=1781s  ETA=538s
+   [mps build] step 7/8  96561/124320 terms (77.7%)  bond=32/32  max_drop=5.3e-07  elapsed=1801s  ETA=518s
+   [mps build] step 7/8  97639/124320 terms (78.5%)  bond=32/32  max_drop=5.3e-07  elapsed=1821s  ETA=498s
+   [mps build] step 7/8  98782/124320 terms (79.5%)  bond=32/32  max_drop=5.3e-07  elapsed=1841s  ETA=476s
+   [mps build] step 7/8  99996/124320 terms (80.4%)  bond=32/32  max_drop=5.3e-07  elapsed=1861s  ETA=453s
+   [mps build] step 7/8  101124/124320 terms (81.3%)  bond=32/32  max_drop=5.3e-07  elapsed=1881s  ETA=431s
+   [mps build] step 7/8  102372/124320 terms (82.3%)  bond=32/32  max_drop=5.3e-07  elapsed=1901s  ETA=408s
+   [mps build] step 7/8  103512/124320 terms (83.3%)  bond=32/32  max_drop=5.3e-07  elapsed=1921s  ETA=386s
+   [mps build] step 7/8  104665/124320 terms (84.2%)  bond=32/32  max_drop=5.3e-07  elapsed=1941s  ETA=365s
+   [mps build] step 7/8  105712/124320 terms (85.0%)  bond=32/32  max_drop=5.3e-07  elapsed=1961s  ETA=345s
+   [mps build] step 7/8  106782/124320 terms (85.9%)  bond=32/32  max_drop=5.3e-07  elapsed=1981s  ETA=325s
+   [mps build] step 7/8  107686/124320 terms (86.6%)  bond=32/32  max_drop=5.3e-07  elapsed=2001s  ETA=309s
+   [mps build] step 7/8  108616/124320 terms (87.4%)  bond=32/32  max_drop=5.3e-07  elapsed=2021s  ETA=292s
+   [mps build] === Trotter step 7/8 done (2024s) ===
+   [mps build] step 8/8  109662/124320 terms (88.2%)  bond=32/32  max_drop=5.3e-07  elapsed=2041s  ETA=273s
+   [mps build] step 8/8  110607/124320 terms (89.0%)  bond=32/32  max_drop=5.3e-07  elapsed=2061s  ETA=256s
+   [mps build] step 8/8  111660/124320 terms (89.8%)  bond=32/32  max_drop=5.3e-07  elapsed=2081s  ETA=236s
+   [mps build] step 8/8  112753/124320 terms (90.7%)  bond=32/32  max_drop=5.3e-07  elapsed=2101s  ETA=216s
+   [mps build] step 8/8  113853/124320 terms (91.6%)  bond=32/32  max_drop=5.3e-07  elapsed=2121s  ETA=195s
+   [mps build] step 8/8  115045/124320 terms (92.5%)  bond=32/32  max_drop=5.3e-07  elapsed=2141s  ETA=173s
+   [mps build] step 8/8  116219/124320 terms (93.5%)  bond=32/32  max_drop=5.3e-07  elapsed=2161s  ETA=151s
+   [mps build] step 8/8  117432/124320 terms (94.5%)  bond=32/32  max_drop=5.3e-07  elapsed=2181s  ETA=128s
+   [mps build] step 8/8  118590/124320 terms (95.4%)  bond=32/32  max_drop=5.3e-07  elapsed=2201s  ETA=106s
+   [mps build] step 8/8  119784/124320 terms (96.4%)  bond=32/32  max_drop=5.3e-07  elapsed=2221s  ETA=84s
+   [mps build] step 8/8  120833/124320 terms (97.2%)  bond=32/32  max_drop=5.3e-07  elapsed=2241s  ETA=65s
+   [mps build] step 8/8  121930/124320 terms (98.1%)  bond=32/32  max_drop=5.3e-07  elapsed=2261s  ETA=44s
+   [mps build] step 8/8  122897/124320 terms (98.9%)  bond=32/32  max_drop=5.3e-07  elapsed=2281s  ETA=26s
+   [mps build] step 8/8  123815/124320 terms (99.6%)  bond=32/32  max_drop=5.3e-07  elapsed=2301s  ETA=9s
+   [mps build] === Trotter step 8/8 done (2312s) ===
+   [mps] build done, sampling 50 replicates x 100000 shots ...
+   [seed 1/50] E=166 MF=4.123 e_median=558  elapsed=9s ETA=440s
+   [seed 2/50] E=162 MF=4.225 e_median=558  elapsed=18s ETA=431s
+   [seed 3/50] E=170 MF=4.026 e_median=558  elapsed=27s ETA=422s
+   [seed 5/50] E=158 MF=4.332 e_median=558  elapsed=45s ETA=404s
+   [seed 10/50] E=178 MF=3.846 e_median=558  elapsed=90s ETA=360s
+   [seed 15/50] E=134 MF=5.108 e_median=558  elapsed=135s ETA=315s
+   [seed 20/50] E=174 MF=3.934 e_median=558  elapsed=180s ETA=270s
+   [seed 25/50] E=162 MF=4.225 e_median=558  elapsed=225s ETA=225s
+   [seed 30/50] E=190 MF=3.603 e_median=558  elapsed=270s ETA=180s
+   [seed 35/50] E=150 MF=4.563 e_median=558  elapsed=316s ETA=135s
+   [seed 40/50] E=170 MF=4.026 e_median=558  elapsed=361s ETA=90s
+   [seed 45/50] E=174 MF=3.934 e_median=558  elapsed=406s ETA=45s
+   [seed 50/50] E=154 MF=4.445 e_median=558  elapsed=451s ETA=0s
+N=37 chi=32 ntrot=8  Theta_tot=-0.000728  max_bond=32  max_drop=5.30e-07  build=2311.7s
+best seed: E=134  MF=5.1082  (E*=86)
+median(e_median)=558  #reach_opt=0
+wrote dcqo_mps_seeds_n37.json
+[2026-07-02 14:00:57] [consumer] build N=37 done rc=0 -> dcqo_mps_seeds_n37.json
+[2026-07-02 14:00:57] [consumer] ALL BUILDS DONE

@@ -1,0 +1,485 @@
+{
+  "ns": [
+    18,
+    20
+  ],
+  "n_inst": 3,
+  "n_seeds": 60,
+  "K": 4,
+  "inner": 2,
+  "budget": 600000,
+  "B": 1500,
+  "note": "計測器は _bench_structure_transfer.py と同一プロトコル。 overlap: NPP/SK=商化 max(agree,n-agree)/n, QUBO=有向 agree/n(場が対称を破る), TSP=共有無向辺率。SK は near-opt 二次 overlap も併記。 retrodiction: β_ovl<0 ⇔ 構造シードが energy-matched を上回る。",
+  "known_warmstart_sign": {
+    "NPP": "NEGATIVE",
+    "DenseQUBO": "NEGATIVE",
+    "SK": "TIE(Pareto等価, 多ファンネル)",
+    "TSP": "既知なし(表現一般性デモ)"
+  },
+  "prediction": {
+    "NPP": "β_ovl≈0(golf)",
+    "DenseQUBO": "β_ovl≈0?",
+    "SK": "中間 or ≈0(単一 s* overlap は多最適で無情報化しうる)",
+    "TSP": "ビット列固有でないことの 1 例"
+  },
+  "result": {
+    "NPP": {
+      "18": {
+        "b_energy": 0.197,
+        "b_overlap": -1.7716,
+        "b_overlap_CI": [
+          -2.4636,
+          -1.0434
+        ],
+        "partial_r_overlap": -0.5901,
+        "sig": "SIG",
+        "reach_frac": 0.425,
+        "overlap_mode": "sym",
+        "ovl_range": [
+          0.5,
+          1.0
+        ],
+        "per_graph": [
+          {
+            "graph": 0,
+            "e_star": 36.0,
+            "b_energy": 0.0645,
+            "b_overlap": -2.1076,
+            "partial_r_overlap": -0.6214,
+            "reach_frac": 0.642,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 1,
+            "e_star": 49.0,
+            "b_energy": 0.3939,
+            "b_overlap": -1.6918,
+            "partial_r_overlap": -0.6103,
+            "reach_frac": 0.292,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 2,
+            "e_star": 4.0,
+            "b_energy": 0.0648,
+            "b_overlap": -1.4678,
+            "partial_r_overlap": -0.525,
+            "reach_frac": 0.342,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          }
+        ],
+        "npp_bits": 18
+      },
+      "20": {
+        "b_energy": 0.0351,
+        "b_overlap": -2.2567,
+        "b_overlap_CI": [
+          -3.0208,
+          -1.4016
+        ],
+        "partial_r_overlap": -0.6896,
+        "sig": "SIG",
+        "reach_frac": 0.206,
+        "overlap_mode": "sym",
+        "ovl_range": [
+          0.5,
+          1.0
+        ],
+        "per_graph": [
+          {
+            "graph": 0,
+            "e_star": 484.0,
+            "b_energy": -0.059,
+            "b_overlap": -2.664,
+            "partial_r_overlap": -0.7427,
+            "reach_frac": 0.35,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 1,
+            "e_star": 0.0,
+            "b_energy": -0.0478,
+            "b_overlap": -1.1712,
+            "partial_r_overlap": -0.5178,
+            "reach_frac": 0.125,
+            "ovl_range": [
+              0.5,
+              0.95
+            ]
+          },
+          {
+            "graph": 2,
+            "e_star": 16.0,
+            "b_energy": 0.2279,
+            "b_overlap": -2.847,
+            "partial_r_overlap": -0.7691,
+            "reach_frac": 0.142,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          }
+        ],
+        "npp_bits": 20
+      }
+    },
+    "DenseQUBO": {
+      "18": {
+        "b_energy": -0.3786,
+        "b_overlap": -2.8757,
+        "b_overlap_CI": [
+          -3.2452,
+          -2.4638
+        ],
+        "partial_r_overlap": -0.7397,
+        "sig": "SIG",
+        "reach_frac": 0.939,
+        "overlap_mode": "dir",
+        "ovl_range": [
+          0.0,
+          1.0
+        ],
+        "per_graph": [
+          {
+            "graph": 0,
+            "e_star": -51.5156,
+            "b_energy": -0.2419,
+            "b_overlap": -3.1309,
+            "partial_r_overlap": -0.7983,
+            "reach_frac": 0.817,
+            "ovl_range": [
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "graph": 1,
+            "e_star": -53.8343,
+            "b_energy": -0.4422,
+            "b_overlap": -3.0517,
+            "partial_r_overlap": -0.7675,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "graph": 2,
+            "e_star": -55.5171,
+            "b_energy": -0.3788,
+            "b_overlap": -2.5314,
+            "partial_r_overlap": -0.6739,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      "20": {
+        "b_energy": 0.2773,
+        "b_overlap": -2.7901,
+        "b_overlap_CI": [
+          -3.1431,
+          -2.3795
+        ],
+        "partial_r_overlap": -0.7281,
+        "sig": "SIG",
+        "reach_frac": 0.65,
+        "overlap_mode": "dir",
+        "ovl_range": [
+          0.0,
+          1.0
+        ],
+        "per_graph": [
+          {
+            "graph": 0,
+            "e_star": -53.9079,
+            "b_energy": 0.1449,
+            "b_overlap": -2.9989,
+            "partial_r_overlap": -0.7547,
+            "reach_frac": 0.667,
+            "ovl_range": [
+              0.05,
+              1.0
+            ]
+          },
+          {
+            "graph": 1,
+            "e_star": -73.2387,
+            "b_energy": 0.6715,
+            "b_overlap": -3.0761,
+            "partial_r_overlap": -0.8363,
+            "reach_frac": 0.658,
+            "ovl_range": [
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "graph": 2,
+            "e_star": -59.5519,
+            "b_energy": 0.0073,
+            "b_overlap": -2.202,
+            "partial_r_overlap": -0.6017,
+            "reach_frac": 0.625,
+            "ovl_range": [
+              0.0,
+              0.95
+            ]
+          }
+        ]
+      }
+    },
+    "SK": {
+      "18": {
+        "b_energy": -0.0317,
+        "b_overlap": -1.7286,
+        "b_overlap_CI": [
+          -2.1702,
+          -1.2935
+        ],
+        "partial_r_overlap": -0.5388,
+        "sig": "SIG",
+        "reach_frac": 1.0,
+        "overlap_mode": "sym",
+        "ovl_range": [
+          0.5,
+          1.0
+        ],
+        "per_graph": [
+          {
+            "graph": 0,
+            "e_star": -12.5862,
+            "b_energy": 0.2189,
+            "b_overlap": -1.1123,
+            "partial_r_overlap": -0.5241,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 1,
+            "e_star": -12.5824,
+            "b_energy": 0.31,
+            "b_overlap": -2.5897,
+            "partial_r_overlap": -0.7068,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 2,
+            "e_star": -13.0429,
+            "b_energy": -0.5766,
+            "b_overlap": -1.5676,
+            "partial_r_overlap": -0.6913,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          }
+        ],
+        "second_overlap_nearopt": {
+          "b_overlap": -1.4272,
+          "b_overlap_CI": [
+            -1.9522,
+            -0.9318
+          ],
+          "partial_r_overlap": -0.3652,
+          "sig": "SIG",
+          "note": "overlap = 最低エネ帯 near-optimum 群への最近接商化一致(多ファンネル縮退防止)"
+        },
+        "near_M": 32
+      },
+      "20": {
+        "b_energy": -0.4197,
+        "b_overlap": -2.7824,
+        "b_overlap_CI": [
+          -3.1931,
+          -2.3244
+        ],
+        "partial_r_overlap": -0.6489,
+        "sig": "SIG",
+        "reach_frac": 1.0,
+        "overlap_mode": "sym",
+        "ovl_range": [
+          0.5,
+          1.0
+        ],
+        "per_graph": [
+          {
+            "graph": 0,
+            "e_star": -13.4896,
+            "b_energy": -0.3344,
+            "b_overlap": -2.4058,
+            "partial_r_overlap": -0.4978,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 1,
+            "e_star": -14.7233,
+            "b_energy": -0.3638,
+            "b_overlap": -2.51,
+            "partial_r_overlap": -0.702,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "graph": 2,
+            "e_star": -12.284,
+            "b_energy": -0.4264,
+            "b_overlap": -3.3347,
+            "partial_r_overlap": -0.8623,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.5,
+              0.95
+            ]
+          }
+        ],
+        "second_overlap_nearopt": {
+          "b_overlap": -2.1859,
+          "b_overlap_CI": [
+            -2.7657,
+            -1.5184
+          ],
+          "partial_r_overlap": -0.4417,
+          "sig": "SIG",
+          "note": "overlap = 最低エネ帯 near-optimum 群への最近接商化一致(多ファンネル縮退防止)"
+        },
+        "near_M": 32
+      }
+    },
+    "TSP": {
+      "10": {
+        "b_energy": -0.072,
+        "b_overlap": -0.5218,
+        "b_overlap_CI": [
+          -0.6743,
+          -0.3749
+        ],
+        "partial_r_overlap": -0.5455,
+        "sig": "SIG",
+        "reach_frac": 1.0,
+        "overlap_mode": "adjacency(shared-edge)",
+        "ovl_range": [
+          0.0,
+          0.8
+        ],
+        "per_graph": [
+          {
+            "inst": 0,
+            "opt_len": 3.2198,
+            "b_overlap": -0.8766,
+            "partial_r_overlap": -0.5911,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.0,
+              0.8
+            ]
+          },
+          {
+            "inst": 1,
+            "opt_len": 2.6765,
+            "b_overlap": -0.3835,
+            "partial_r_overlap": -0.6298,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.0,
+              0.8
+            ]
+          },
+          {
+            "inst": 2,
+            "opt_len": 2.7039,
+            "b_overlap": -0.288,
+            "partial_r_overlap": -0.5404,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.0,
+              0.8
+            ]
+          }
+        ]
+      },
+      "11": {
+        "b_energy": -0.167,
+        "b_overlap": -0.6334,
+        "b_overlap_CI": [
+          -0.8008,
+          -0.4712
+        ],
+        "partial_r_overlap": -0.5119,
+        "sig": "SIG",
+        "reach_frac": 1.0,
+        "overlap_mode": "adjacency(shared-edge)",
+        "ovl_range": [
+          0.0,
+          0.818
+        ],
+        "per_graph": [
+          {
+            "inst": 0,
+            "opt_len": 2.9539,
+            "b_overlap": -0.8107,
+            "partial_r_overlap": -0.7749,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.0,
+              0.818
+            ]
+          },
+          {
+            "inst": 1,
+            "opt_len": 3.2063,
+            "b_overlap": -0.5048,
+            "partial_r_overlap": -0.5055,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.0,
+              0.636
+            ]
+          },
+          {
+            "inst": 2,
+            "opt_len": 2.7182,
+            "b_overlap": -0.6813,
+            "partial_r_overlap": -0.4179,
+            "reach_frac": 1.0,
+            "ovl_range": [
+              0.0,
+              0.636
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

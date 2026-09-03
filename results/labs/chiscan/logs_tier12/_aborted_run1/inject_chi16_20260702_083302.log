@@ -1,0 +1,4 @@
+[chi16] QD start Thu Jul  2 08:33:02 JST 2026
+[warmup/JIT 11.1s]
+=== condition QD (replicate=50, seed=50, budget=200000000) ===
+  N    E*        Q50eval     Q50step  reach% seedE_med  seedMF  fbk      sec

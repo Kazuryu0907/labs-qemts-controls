@@ -1,0 +1,96 @@
+[warmup/JIT 0.2s]
+=== condition EM (replicate=50, seed=50, budget=50000000) ===
+  N    E*        Q50eval     Q50step  reach% seedE_med  seedMF  fbk      sec
+  [progress N=30 EM] runs 250/2500 (10%)  reach so far 100.0%  elapsed=1s  ETA=5s
+  [progress N=30 EM] runs 500/2500 (20%)  reach so far 100.0%  elapsed=1s  ETA=6s
+  [progress N=30 EM] runs 750/2500 (30%)  reach so far 100.0%  elapsed=2s  ETA=5s
+  [progress N=30 EM] runs 1000/2500 (40%)  reach so far 100.0%  elapsed=3s  ETA=4s
+  [progress N=30 EM] runs 1250/2500 (50%)  reach so far 100.0%  elapsed=4s  ETA=4s
+  [progress N=30 EM] runs 1500/2500 (60%)  reach so far 100.0%  elapsed=4s  ETA=3s
+  [progress N=30 EM] runs 1750/2500 (70%)  reach so far 100.0%  elapsed=5s  ETA=2s
+  [progress N=30 EM] runs 2000/2500 (80%)  reach so far 100.0%  elapsed=6s  ETA=1s
+  [progress N=30 EM] runs 2250/2500 (90%)  reach so far 100.0%  elapsed=7s  ETA=1s
+  [progress N=30 EM] runs 2500/2500 (100%)  reach so far 100.0%  elapsed=7s  ETA=0s
+ 30    59         294090        9803  100.0%      87.0   5.183    0      7.3
+  [progress N=31 EM] runs 250/2500 (10%)  reach so far 100.0%  elapsed=1s  ETA=8s
+  [progress N=31 EM] runs 500/2500 (20%)  reach so far 100.0%  elapsed=2s  ETA=7s
+  [progress N=31 EM] runs 750/2500 (30%)  reach so far 100.0%  elapsed=3s  ETA=7s
+  [progress N=31 EM] runs 1000/2500 (40%)  reach so far 100.0%  elapsed=4s  ETA=6s
+  [progress N=31 EM] runs 1250/2500 (50%)  reach so far 100.0%  elapsed=5s  ETA=5s
+  [progress N=31 EM] runs 1500/2500 (60%)  reach so far 100.0%  elapsed=5s  ETA=4s
+  [progress N=31 EM] runs 1750/2500 (70%)  reach so far 100.0%  elapsed=6s  ETA=3s
+  [progress N=31 EM] runs 2000/2500 (80%)  reach so far 100.0%  elapsed=7s  ETA=2s
+  [progress N=31 EM] runs 2250/2500 (90%)  reach so far 100.0%  elapsed=8s  ETA=1s
+  [progress N=31 EM] runs 2500/2500 (100%)  reach so far 100.0%  elapsed=9s  ETA=0s
+ 31    67         353694       11410  100.0%      95.0   5.058    0      8.7
+  [progress N=32 EM] runs 250/2500 (10%)  reach so far 100.0%  elapsed=3s  ETA=25s
+  [progress N=32 EM] runs 500/2500 (20%)  reach so far 100.0%  elapsed=5s  ETA=20s
+  [progress N=32 EM] runs 750/2500 (30%)  reach so far 100.0%  elapsed=8s  ETA=18s
+  [progress N=32 EM] runs 1000/2500 (40%)  reach so far 100.0%  elapsed=10s  ETA=15s
+  [progress N=32 EM] runs 1250/2500 (50%)  reach so far 100.0%  elapsed=13s  ETA=13s
+  [progress N=32 EM] runs 1500/2500 (60%)  reach so far 100.0%  elapsed=15s  ETA=10s
+  [progress N=32 EM] runs 1750/2500 (70%)  reach so far 100.0%  elapsed=18s  ETA=8s
+  [progress N=32 EM] runs 2000/2500 (80%)  reach so far 100.0%  elapsed=20s  ETA=5s
+  [progress N=32 EM] runs 2250/2500 (90%)  reach so far 100.0%  elapsed=22s  ETA=2s
+  [progress N=32 EM] runs 2500/2500 (100%)  reach so far 100.0%  elapsed=24s  ETA=0s
+ 32    64         928512       29016  100.0%     108.0   4.741    0     24.5
+  [progress N=33 EM] runs 250/2500 (10%)  reach so far 100.0%  elapsed=6s  ETA=53s
+  [progress N=33 EM] runs 500/2500 (20%)  reach so far 100.0%  elapsed=12s  ETA=47s
+  [progress N=33 EM] runs 750/2500 (30%)  reach so far 100.0%  elapsed=17s  ETA=41s
+  [progress N=33 EM] runs 1000/2500 (40%)  reach so far 100.0%  elapsed=23s  ETA=34s
+  [progress N=33 EM] runs 1250/2500 (50%)  reach so far 100.0%  elapsed=29s  ETA=29s
+  [progress N=33 EM] runs 1500/2500 (60%)  reach so far 100.0%  elapsed=34s  ETA=23s
+  [progress N=33 EM] runs 1750/2500 (70%)  reach so far 100.0%  elapsed=40s  ETA=17s
+  [progress N=33 EM] runs 2000/2500 (80%)  reach so far 100.0%  elapsed=46s  ETA=11s
+  [progress N=33 EM] runs 2250/2500 (90%)  reach so far 100.0%  elapsed=53s  ETA=6s
+  [progress N=33 EM] runs 2500/2500 (100%)  reach so far 100.0%  elapsed=59s  ETA=0s
+ 33    64        1984686       60142  100.0%     116.0   4.694    0     58.9
+  [progress N=34 EM] runs 250/2500 (10%)  reach so far 100.0%  elapsed=6s  ETA=55s
+  [progress N=34 EM] runs 500/2500 (20%)  reach so far 100.0%  elapsed=13s  ETA=53s
+  [progress N=34 EM] runs 750/2500 (30%)  reach so far 100.0%  elapsed=20s  ETA=47s
+  [progress N=34 EM] runs 1000/2500 (40%)  reach so far 100.0%  elapsed=27s  ETA=40s
+  [progress N=34 EM] runs 1250/2500 (50%)  reach so far 100.0%  elapsed=33s  ETA=33s
+  [progress N=34 EM] runs 1500/2500 (60%)  reach so far 100.0%  elapsed=40s  ETA=27s
+  [progress N=34 EM] runs 1750/2500 (70%)  reach so far 100.0%  elapsed=47s  ETA=20s
+  [progress N=34 EM] runs 2000/2500 (80%)  reach so far 100.0%  elapsed=53s  ETA=13s
+  [progress N=34 EM] runs 2250/2500 (90%)  reach so far 100.0%  elapsed=60s  ETA=7s
+  [progress N=34 EM] runs 2500/2500 (100%)  reach so far 100.0%  elapsed=67s  ETA=0s
+ 34    65        2113440       62160  100.0%     129.0   4.481    0     66.8
+  [progress N=35 EM] runs 250/2500 (10%)  reach so far 100.0%  elapsed=11s  ETA=100s
+  [progress N=35 EM] runs 500/2500 (20%)  reach so far 100.0%  elapsed=23s  ETA=92s
+  [progress N=35 EM] runs 750/2500 (30%)  reach so far 100.0%  elapsed=35s  ETA=81s
+  [progress N=35 EM] runs 1000/2500 (40%)  reach so far 100.0%  elapsed=47s  ETA=70s
+  [progress N=35 EM] runs 1250/2500 (50%)  reach so far 100.0%  elapsed=59s  ETA=59s
+  [progress N=35 EM] runs 1500/2500 (60%)  reach so far 100.0%  elapsed=70s  ETA=46s
+  [progress N=35 EM] runs 1750/2500 (70%)  reach so far 100.0%  elapsed=81s  ETA=35s
+  [progress N=35 EM] runs 2000/2500 (80%)  reach so far 100.0%  elapsed=93s  ETA=23s
+  [progress N=35 EM] runs 2250/2500 (90%)  reach so far 100.0%  elapsed=104s  ETA=12s
+  [progress N=35 EM] runs 2500/2500 (100%)  reach so far 100.0%  elapsed=116s  ETA=0s
+ 35    73        3517028      100486  100.0%     133.0   4.605    0    116.5
+  [progress N=36 EM] runs 250/2500 (10%)  reach so far 100.0%  elapsed=10s  ETA=93s
+  [progress N=36 EM] runs 500/2500 (20%)  reach so far 100.0%  elapsed=21s  ETA=85s
+  [progress N=36 EM] runs 750/2500 (30%)  reach so far 100.0%  elapsed=33s  ETA=77s
+  [progress N=36 EM] runs 1000/2500 (40%)  reach so far 100.0%  elapsed=44s  ETA=66s
+  [progress N=36 EM] runs 1250/2500 (50%)  reach so far 100.0%  elapsed=54s  ETA=54s
+  [progress N=36 EM] runs 1500/2500 (60%)  reach so far 100.0%  elapsed=64s  ETA=43s
+  [progress N=36 EM] runs 1750/2500 (70%)  reach so far 100.0%  elapsed=75s  ETA=32s
+  [progress N=36 EM] runs 2000/2500 (80%)  reach so far 100.0%  elapsed=87s  ETA=22s
+  [progress N=36 EM] runs 2250/2500 (90%)  reach so far 100.0%  elapsed=97s  ETA=11s
+  [progress N=36 EM] runs 2500/2500 (100%)  reach so far 100.0%  elapsed=108s  ETA=0s
+ 36    82        3338640       92740  100.0%     142.0   4.563    0    108.3
+  [progress N=37 EM] runs 250/2500 (10%)  reach so far 99.6%  elapsed=19s  ETA=173s
+  [progress N=37 EM] runs 500/2500 (20%)  reach so far 99.8%  elapsed=37s  ETA=149s
+  [progress N=37 EM] runs 750/2500 (30%)  reach so far 99.9%  elapsed=54s  ETA=126s
+  [progress N=37 EM] runs 1000/2500 (40%)  reach so far 99.8%  elapsed=73s  ETA=110s
+  [progress N=37 EM] runs 1250/2500 (50%)  reach so far 99.8%  elapsed=94s  ETA=94s
+  [progress N=37 EM] runs 1500/2500 (60%)  reach so far 99.8%  elapsed=110s  ETA=73s
+  [progress N=37 EM] runs 1750/2500 (70%)  reach so far 99.8%  elapsed=128s  ETA=55s
+  [progress N=37 EM] runs 2000/2500 (80%)  reach so far 99.9%  elapsed=149s  ETA=37s
+  [progress N=37 EM] runs 2250/2500 (90%)  reach so far 99.8%  elapsed=166s  ETA=18s
+  [progress N=37 EM] runs 2500/2500 (100%)  reach so far 99.8%  elapsed=185s  ETA=0s
+ 37    86        5531093      149489   99.8%     162.0   4.225    0    185.3
+
+[EM] eval-TTS  kappa=1.5318 R^2=0.9273
+[EM] step-TTS  kappa=1.4866 R^2=0.9177
+wall 576s
+wrote inject_mps_EM_n30-37.json

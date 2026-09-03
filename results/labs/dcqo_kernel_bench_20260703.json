@@ -1,0 +1,46 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "cupy_version": "14.1.1",
+  "note": "fused RawKernel (apply_O1_fused_step_raw) vs per-term CuPy loop (apply_O1_fused_step, backend=cupy_slow); same |+>^N init, same Trotter product; complex64; per-Trotter-step time, best of reps.",
+  "results": [
+    {
+      "n": 20,
+      "dim": 1048576,
+      "n_terms_total": 2280,
+      "n_trot": 8,
+      "reps": 2,
+      "per_step_raw_ms": 3.131732373731211,
+      "per_step_slow_ms": 659.7980047226883,
+      "throughput_raw_amps_per_s": 334822990.8773159,
+      "throughput_slow_amps_per_s": 1589237.906896542,
+      "speedup_raw_over_slow": 210.6814778481826,
+      "max_abs_state_diff": 1.909211277961731e-07
+    },
+    {
+      "n": 22,
+      "dim": 4194304,
+      "n_terms_total": 3080,
+      "n_trot": 8,
+      "reps": 2,
+      "per_step_raw_ms": 15.624699648469687,
+      "per_step_slow_ms": 4972.773587505799,
+      "throughput_raw_amps_per_s": 268440616.09919,
+      "throughput_slow_amps_per_s": 843453.6433627864,
+      "speedup_raw_over_slow": 318.26362742229367,
+      "max_abs_state_diff": 1.1827796697616577e-07
+    },
+    {
+      "n": 24,
+      "dim": 16777216,
+      "n_terms_total": 4048,
+      "n_trot": 8,
+      "reps": 2,
+      "per_step_raw_ms": 81.803815002786,
+      "per_step_slow_ms": 38233.3089633903,
+      "throughput_raw_amps_per_s": 205090875.0335008,
+      "throughput_slow_amps_per_s": 438811.50899245363,
+      "speedup_raw_over_slow": 467.378067417616,
+      "max_abs_state_diff": 7.078051567077637e-08
+    }
+  ]
+}

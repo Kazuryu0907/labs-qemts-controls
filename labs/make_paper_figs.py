@@ -265,6 +265,19 @@ def fig_quality_plateau():
     ax.text(1.0, 1.353, "plateau\n1.371–1.384", fontsize=6,
             color=C_GREEN, va="center", ha="left")
 
+    # QD full-window measured point (red star) — from committed Tier-1 JSON
+    tier11 = load("tier11_kappa_qd_fullwindow.json")
+    qd = tier11["kappa_fullwindow"]["eval"]["kappa"]["QD_sv"]
+    kqd, loqd, hiqd = qd["kappa"], qd["ci95"][0], qd["ci95"][1]
+    ax.errorbar([6.0], [kqd], yerr=[[kqd - loqd], [hiqd - kqd]], fmt="*",
+                color=C_RED, mfc=C_RED, mec=C_RED, ms=11, capsize=2.5,
+                lw=1.2, zorder=6)
+    ax.annotate("DCQO (measured,\nfull window)", xy=(6.0, kqd),
+                xytext=(4.55, 1.462), fontsize=6, color=C_RED,
+                ha="center", va="center",
+                arrowprops=dict(arrowstyle="->", lw=0.6, color=C_RED))
+    rec["QD_fullwindow"] = round(kqd, 4)
+
     ax.set_xlabel("seed quality (median merit factor; random $\\approx$ 1)")
     ax.set_ylabel("scaling exponent $\\kappa$")
     ax.set_xlim(0.4, 7.0)
@@ -275,8 +288,9 @@ def fig_quality_plateau():
         Line2D([], [], marker="o", color=C_ORANGE, ls="", ms=4.5, label="greedy best-of-$M$"),
         Line2D([], [], marker="^", color=C_BLUE, ls="", ms=4.5, label="SA best-of-100"),
         Line2D([], [], marker="^", color=C_BLUE, mfc="white", ls="", ms=5.5, label="SA $m{=}200$ (contam.)"),
+        Line2D([], [], marker="*", color=C_RED, ls="", ms=9, label="DCQO measured $[27,37]$"),
     ]
-    ax.legend(handles=handles, loc="center", bbox_to_anchor=(0.5, 0.33),
+    ax.legend(handles=handles, loc="center", bbox_to_anchor=(0.5, 0.30),
               framealpha=0.9, handlelength=1.2, ncol=2, columnspacing=1.0)
     savefig(fig, "fig_quality_plateau")
     return rec
@@ -327,6 +341,96 @@ def fig_smalln_penalty():
     savefig(fig, "fig_smalln_penalty")
     return dict(repl=dict(zip(x1.tolist(), np.round(r1, 3).tolist())),
                 distinct=dict(zip(x3.tolist(), np.round(r3, 3).tolist())))
+
+
+# ===========================================================================
+# 図 3b: fig_repl_penalty — 複製ペナルティの N 依存 (IPSJ labs_hpc 専用)
+#   上段は図 3 と同じ cond/C0 プロファイル、下段が本題の C1/C3。
+#   C1 と C3 はシード品質が同じで複製の有無だけが違うので、この比が
+#   「複製そのものの効果」になる。共通乱数なので paired bootstrap。
+# ===========================================================================
+REPL_BANDS = [(27, 32), (33, 40), (41, 44)]
+
+
+def fig_repl_penalty():
+    c0 = load("seedabl_wide_C0.json")
+    c1 = load("seedabl_wide_C1_merged.json")
+    c3 = load("seedabl_wide_C3.json")
+    ns = ns_of(c0)  # 27..44
+
+    def repl_effect(nlist, B=B_BOOT, seed=BOOT_SEED):
+        rng = np.random.default_rng(seed)
+        pairs = [(rep_medians(c1, n), rep_medians(c3, n)) for n in nlist]
+        R = len(pairs[0][0])
+        pt = [float(np.median(a) / np.median(b)) for a, b in pairs]
+        gm = float(np.exp(np.mean(np.log(pt))))
+        boot = np.empty(B)
+        for b in range(B):
+            idx = rng.integers(0, R, R)   # paired: 同じ replicate を両条件で引く
+            lg = sum(np.log(np.median(a[idx]) / np.median(bb[idx]))
+                     for a, bb in pairs)
+            boot[b] = np.exp(lg / len(pairs))
+        lo, hi = np.percentile(boot, [2.5, 97.5])
+        return pt, gm, float(lo), float(hi)
+
+    def cond_over_c0(dcond):
+        xs, r, lo_e, hi_e = [], [], [], []
+        for n in ns:
+            rc, r0 = rep_medians(dcond, n), rep_medians(c0, n)
+            pt = np.median(rc) / np.median(r0)
+            rng = np.random.default_rng(BOOT_SEED + n)
+            boots = np.empty(B_BOOT)
+            for b in range(B_BOOT):
+                ic = rng.integers(0, len(rc), len(rc))
+                i0 = rng.integers(0, len(r0), len(r0))
+                boots[b] = np.median(rc[ic]) / np.median(r0[i0])
+            lo, hi = np.percentile(boots, [2.5, 97.5])
+            xs.append(n); r.append(pt); lo_e.append(pt - lo); hi_e.append(hi - pt)
+        return np.array(xs), np.array(r), np.array([lo_e, hi_e])
+
+    x1, r1, e1 = cond_over_c0(c1)
+    x3, r3, e3 = cond_over_c0(c3)
+    per_n, _, _, _ = repl_effect(ns)
+    bands = []
+    for lo_n, hi_n in REPL_BANDS:
+        _, gm, lo, hi = repl_effect([n for n in ns if lo_n <= n <= hi_n])
+        bands.append((lo_n, hi_n, gm, lo, hi))
+
+    fig, (ax, ax2) = plt.subplots(
+        2, 1, figsize=(SINGLE[0], SINGLE[1] * 1.62), sharex=True,
+        gridspec_kw=dict(height_ratios=[1.0, 0.85], hspace=0.12))
+
+    ax.axhline(1.0, color=C_GREY, lw=0.8, zorder=1)
+    ax.errorbar(x1, r1, yerr=e1, color=C_ORANGE, marker="o", ms=3.5,
+                capsize=1.5, lw=1.0, label="replicated greedy ($\\times$100)")
+    ax.errorbar(x3 + 0.12, r3, yerr=e3, color=C_BLUE, marker="s", ms=3,
+                capsize=1.5, lw=1.0, label="distinct pool (100 seeds)")
+    ax.set_ylabel("median TTS ratio\n(cond / C0)")
+    ax.set_ylim(0.8, 2.0)
+    ax.legend(loc="upper right", framealpha=0.9, handlelength=1.6)
+
+    ax2.axhline(1.0, color=C_GREY, lw=0.8, zorder=1)
+    ax2.plot(ns, per_n, color=C_PINK, marker="D", ms=3, lw=1.0, zorder=3,
+             label="replication effect (C1 / C3)")
+    for lo_n, hi_n, gm, lo, hi in bands:
+        ax2.fill_between([lo_n - 0.4, hi_n + 0.4], [lo, lo], [hi, hi],
+                         color=C_BLACK, alpha=0.13, lw=0, zorder=1)
+        ax2.plot([lo_n - 0.4, hi_n + 0.4], [gm, gm], color=C_BLACK,
+                 lw=1.3, zorder=2)
+        ax2.annotate(f"{gm:.2f}", xy=((lo_n + hi_n) / 2, hi),
+                     xytext=(0, 2.5), textcoords="offset points",
+                     ha="center", va="bottom", fontsize=7)
+    ax2.set_xlabel("problem size $N$")
+    ax2.set_ylabel("TTS ratio\n(C1 / C3)")
+    ax2.set_ylim(0.8, 1.75)
+    ax2.set_xticks(range(27, 45, 2))
+    ax2.legend(loc="upper right", framealpha=0.9, handlelength=1.6)
+
+    savefig(fig, "fig_repl_penalty")
+    return dict(per_n=dict(zip(ns, [round(v, 3) for v in per_n])),
+                bands=[dict(n_lo=a, n_hi=b, gm=round(g, 3),
+                            ci=[round(lo, 3), round(hi, 3)])
+                       for a, b, g, lo, hi in bands])
 
 
 # ===========================================================================
@@ -483,6 +587,8 @@ if __name__ == "__main__":
     print("[fig2] κ by quality:", r2)
     r3 = fig_smalln_penalty()
     print("[fig3] small-N TTS ratio replicated:", r3["repl"])
+    r3b = fig_repl_penalty()
+    print("[fig3b] replication effect C1/C3 by band:", r3b["bands"])
     r4 = fig_softness()
     print("[fig4] forest κ:", r4)
     r5 = fig_mps_crossover()
